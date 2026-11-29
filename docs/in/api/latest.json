@@ -1,41 +1,10 @@
 {
   "version": "2.0.0",
   "country": "in",
-  "updated_at": "2026-11-28T03:25:42Z",
-  "new_count": 2,
+  "updated_at": "2026-11-29T02:25:05Z",
+  "new_count": 0,
   "reopened_count": 0,
   "total_active": 28,
-  "new_jobs": [
-    {
-      "company": "CloudSEK",
-      "title": "Customer Threat Advisor - Intern (Offensive)",
-      "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6272366004",
-      "locations": [
-        "Bengaluru, Karnataka, India"
-      ],
-      "city_tag": "Bengaluru",
-      "country": "in",
-      "region": "APAC",
-      "category": "Security",
-      "posted": "2026-11-27",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28"
-    },
-    {
-      "company": "CloudSEK",
-      "title": "SDE Intern - Frontend",
-      "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6200261004",
-      "locations": [
-        "Bengaluru, Karnataka, India"
-      ],
-      "city_tag": "Bengaluru",
-      "country": "in",
-      "region": "APAC",
-      "category": "Software",
-      "posted": "2026-11-27",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28"
-    }
-  ],
+  "new_jobs": [],
   "reopened_jobs": []
 }

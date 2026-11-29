@@ -1,53 +1,41 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-11-28 03:24:24 UTC
+SCRAPE RUN SUMMARY — 2026-11-29 02:23:55 UTC
 ========================================================================
-Runtime:            78.3 seconds
+Runtime:            69.7 seconds
 Companies Scraped:  65 total
-  - Succeeded:      47
-  - Failed:         18
-Active India Roles: 549
+  - Succeeded:      45
+  - Failed:         20
+Active India Roles: 398
 Changes Detected:
-  - New Additions:  +5
-  - Closed Roles:   -5
-  - Reopened Roles: ~4
+  - New Additions:  +0
+  - Closed Roles:   -3
+  - Reopened Roles: ~0
 ------------------------------------------------------------------------
 
-[NEW INTERNSHIPS ADDED]
-  + AMD — Summer 2027 Hardware Engineering Intern (UK (Other)) [Hardware/Silicon]
-    Apply: https://careers.amd.com/careers-home/jobs/102333
-  + Microsoft — Cambridge Research Intern - Distributed AI systems for agentic workflows (Cambridge / Oxford) [Backend/Infra]
-    Apply: https://apply.careers.microsoft.com/careers/job/1970393557106762
-  + Microsoft — Solution Engineering INTERN - Security (Europe (Other)) [Software]
-    Apply: https://apply.careers.microsoft.com/careers/job/1970393557106744
-  + CloudSEK — Customer Threat Advisor - Intern (Offensive) (Bengaluru) [Security]
-    Apply: https://job-boards.greenhouse.io/cloudsek/jobs/6272366004
-  + CloudSEK — SDE Intern - Frontend (Bengaluru) [Software]
-    Apply: https://job-boards.greenhouse.io/cloudsek/jobs/6200261004
-
 [INTERNSHIPS CLOSED]
-  - Amazon — Operations Engineering Intern -  start date Q3 2027 (Berlin)
-  - Apple — Software Engineering Intern, Apple Services - Dublin, Ireland (Dublin)
-  - Cisco — Hardware Engineer PhD (Intern) - United States (SF Bay Area)
-  - Microsoft — Cloud Solution Architecture INTERN (Europe (Other))
-  - Microsoft — Cloud Solution Architecture INTERN (Europe (Other))
+  - Adobe — 2027 Intern- Security Engineer (Europe (Other))
+  - Cisco — Software Engineer Data & AI PhD (Intern) - United States (SF Bay Area)
+  - Microsoft — Applied Science: Internship Opportunities - Redmond (Seattle)
 
 [FAILED SCRAPERS]
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
-  × Adobe: request failed after 3 attempts: POST https://adobe.wd5.myworkdayjobs.com/wday/c
+  × Autodesk: request failed after 3 attempts: POST https://autodesk.wd1.myworkdayjobs.com/wda
   × Barclays: request failed after 3 attempts: POST https://barclays.wd3.myworkdayjobs.com/wda
   × Broadcom (VMware): request failed after 3 attempts: POST https://broadcom.wd1.myworkdayjobs.com/wda
   × CrowdStrike: request failed after 3 attempts: POST https://crowdstrike.wd5.myworkdayjobs.com/
   × Intel: request failed after 3 attempts: POST https://intel.wd1.myworkdayjobs.com/wday/c
-  × JPMorgan Chase: request failed after 3 attempts: GET https://jpmc.fa.oraclecloud.com/hcmRestApi/
   × Mastercard: request failed after 3 attempts: POST https://mastercard.wd1.myworkdayjobs.com/w
+  × Meta: meta graphql response missing all_jobs (doc_id likely rotated): {'errors': [{'me
   × Micron: request failed after 3 attempts: POST https://micron.wd1.myworkdayjobs.com/wday/
   × Morgan Stanley: request failed after 3 attempts: POST https://ms.wd5.myworkdayjobs.com/wday/cxs/
   × NVIDIA: request failed after 3 attempts: POST https://nvidia.wd5.myworkdayjobs.com/wday/
   × Palo Alto Networks: request failed after 3 attempts: POST https://paloaltonetworks.wd5.myworkdayjobs
   × PayPal: request failed after 3 attempts: POST https://paypal.wd1.myworkdayjobs.com/wday/
   × Red Hat: request failed after 3 attempts: POST https://redhat.wd5.myworkdayjobs.com/wday/
+  × Salesforce: request failed after 3 attempts: POST https://salesforce.wd12.myworkdayjobs.com/
   × Target: request failed after 3 attempts: POST https://target.wd5.myworkdayjobs.com/wday/
   × Visa: request failed after 3 attempts: POST https://visa.wd5.myworkdayjobs.com/wday/cx
+  × Walmart Global Tech: request failed after 3 attempts: POST https://walmart.wd504.myworkdayjobs.com/wd
   × Wells Fargo: request failed after 3 attempts: POST https://wf.wd1.myworkdayjobs.com/wday/cxs/
   × Workday: request failed after 3 attempts: POST https://workday.wd5.myworkdayjobs.com/wday
 

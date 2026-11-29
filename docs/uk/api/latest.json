@@ -1,41 +1,10 @@
 {
   "version": "2.0.0",
   "country": "uk",
-  "updated_at": "2026-11-28T03:25:42Z",
-  "new_count": 2,
+  "updated_at": "2026-11-29T02:25:05Z",
+  "new_count": 0,
   "reopened_count": 0,
   "total_active": 51,
-  "new_jobs": [
-    {
-      "company": "AMD",
-      "title": "Summer 2027 Hardware Engineering Intern",
-      "url": "https://careers.amd.com/careers-home/jobs/102333",
-      "locations": [
-        "Belfast, United Kingdom"
-      ],
-      "city_tag": "UK (Other)",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "Hardware/Silicon",
-      "posted": "2026-11-26",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Cambridge Research Intern - Distributed AI systems for agentic workflows",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557106762",
-      "locations": [
-        "United Kingdom, Cambridgeshire, Cambridge"
-      ],
-      "city_tag": "Cambridge / Oxford",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "Backend/Infra",
-      "posted": "2026-11-27",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28"
-    }
-  ],
+  "new_jobs": [],
   "reopened_jobs": []
 }
