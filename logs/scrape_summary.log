@@ -1,31 +1,29 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-11-29 02:23:55 UTC
+SCRAPE RUN SUMMARY — 2026-11-30 02:49:36 UTC
 ========================================================================
-Runtime:            69.7 seconds
+Runtime:            78.5 seconds
 Companies Scraped:  65 total
-  - Succeeded:      45
-  - Failed:         20
-Active India Roles: 398
+  - Succeeded:      49
+  - Failed:         16
+Active India Roles: 547
 Changes Detected:
-  - New Additions:  +0
-  - Closed Roles:   -3
+  - New Additions:  +1
+  - Closed Roles:   -0
   - Reopened Roles: ~0
 ------------------------------------------------------------------------
 
-[INTERNSHIPS CLOSED]
-  - Adobe — 2027 Intern- Security Engineer (Europe (Other))
-  - Cisco — Software Engineer Data & AI PhD (Intern) - United States (SF Bay Area)
-  - Microsoft — Applied Science: Internship Opportunities - Redmond (Seattle)
+[NEW INTERNSHIPS ADDED]
+  + Meta — Research Scientist Intern, PyTorch On-Device (PhD) (SF Bay Area) [AI/ML]
+    Apply: https://www.metacareers.com/jobs/1446699654285629
 
 [FAILED SCRAPERS]
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
-  × Autodesk: request failed after 3 attempts: POST https://autodesk.wd1.myworkdayjobs.com/wda
+  × Adobe: request failed after 3 attempts: POST https://adobe.wd5.myworkdayjobs.com/wday/c
   × Barclays: request failed after 3 attempts: POST https://barclays.wd3.myworkdayjobs.com/wda
   × Broadcom (VMware): request failed after 3 attempts: POST https://broadcom.wd1.myworkdayjobs.com/wda
   × CrowdStrike: request failed after 3 attempts: POST https://crowdstrike.wd5.myworkdayjobs.com/
   × Intel: request failed after 3 attempts: POST https://intel.wd1.myworkdayjobs.com/wday/c
   × Mastercard: request failed after 3 attempts: POST https://mastercard.wd1.myworkdayjobs.com/w
-  × Meta: meta graphql response missing all_jobs (doc_id likely rotated): {'errors': [{'me
   × Micron: request failed after 3 attempts: POST https://micron.wd1.myworkdayjobs.com/wday/
   × Morgan Stanley: request failed after 3 attempts: POST https://ms.wd5.myworkdayjobs.com/wday/cxs/
   × NVIDIA: request failed after 3 attempts: POST https://nvidia.wd5.myworkdayjobs.com/wday/
@@ -33,10 +31,7 @@ Changes Detected:
   × PayPal: request failed after 3 attempts: POST https://paypal.wd1.myworkdayjobs.com/wday/
   × Red Hat: request failed after 3 attempts: POST https://redhat.wd5.myworkdayjobs.com/wday/
   × Salesforce: request failed after 3 attempts: POST https://salesforce.wd12.myworkdayjobs.com/
-  × Target: request failed after 3 attempts: POST https://target.wd5.myworkdayjobs.com/wday/
   × Visa: request failed after 3 attempts: POST https://visa.wd5.myworkdayjobs.com/wday/cx
-  × Walmart Global Tech: request failed after 3 attempts: POST https://walmart.wd504.myworkdayjobs.com/wd
   × Wells Fargo: request failed after 3 attempts: POST https://wf.wd1.myworkdayjobs.com/wday/cxs/
-  × Workday: request failed after 3 attempts: POST https://workday.wd5.myworkdayjobs.com/wday
 
 ========================================================================

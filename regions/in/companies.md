@@ -2,20 +2,20 @@
 
 # 🇮🇳 India — Tracked Employers & ATS Coverage
 
-> 🕐 Last updated: **2026-11-29 07:55:05 IST**
+> 🕐 Last updated: **2026-11-30 08:20:55 IST**
 
 [💼 **View Active Openings (jobs.md)**](jobs.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/)
 
 This registry tracks employer coverage, ATS integrations, fallback adapters, and campus recruitment policies for **India**.
 
-## 🟢 Directly Scraped Employers (45)
+## 🟢 Directly Scraped Employers (49)
 
 Official careers portals synced automatically via direct API adapters (Workday, Greenhouse, Lever, SmartRecruiters, Oracle HCM, Eightfold, custom APIs):
 
 - AMD
-- Adobe
 - Amazon
 - Apple
+- Autodesk
 - Bloomberg
 - CRED
 - Cisco
@@ -37,6 +37,7 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - JPMorgan Chase
 - Jane Street
 - Meesho
+- Meta
 - Micoworks
 - Microsoft
 - MongoDB
@@ -53,8 +54,11 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - Snowflake
 - Stripe
 - Swiggy
+- Target
 - Teachmint
 - Twilio
+- Walmart Global Tech
+- Workday
 - Zeta
 - Zomato
 
