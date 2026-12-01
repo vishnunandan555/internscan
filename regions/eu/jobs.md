@@ -2,14 +2,14 @@
 
 # 🇪🇺 Europe — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-11-30 08:20:55 IST** · 📌 **138** open verified internships
+> 🕐 Last updated: **2026-12-01 15:34:22 IST** · 📌 **140** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/eu/) · [⚡ **REST API**](https://internscan.vercel.app/eu/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **Europe**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (138)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (140)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -18,8 +18,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Accenture](#accenture) | **8** |
 | [Adobe](#adobe) | **1** |
 | [Amazon](#amazon) | **18** |
-| [Apple](#apple) | **9** |
-| [Cisco](#cisco) | **2** |
+| [Apple](#apple) | **13** |
+| [Cisco](#cisco) | **1** |
 | [Databricks](#databricks) | **3** |
 | [Datadog](#datadog) | **3** |
 | [Google](#google) | **5** |
@@ -32,7 +32,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [NVIDIA](#nvidia) | **14** |
 | [Nokia](#nokia) | **1** |
 | [Oracle](#oracle) | **1** |
-| [Qualcomm](#qualcomm) | **17** |
+| [Qualcomm](#qualcomm) | **16** |
 | [Salesforce](#salesforce) | **1** |
 | [Snowflake](#snowflake) | **5** |
 | [Stripe](#stripe) | **2** |
@@ -96,6 +96,10 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [Software Engineering Intern, Creativity Apps - Copenhagen, Denmark](https://jobs.apple.com/en-us/details/200695425/software-engineering-intern-creativity-apps-copenhagen-denmark) ✨ | Software | Copenhagen | 2026-11-30 | 2026-12-01 |
+| [Internship - Machine Learning Research](https://jobs.apple.com/en-us/details/200697022/internship-machine-learning-research) ✨ | AI/ML | Paris | 2026-11-30 | 2026-12-01 |
+| [Internship - Machine Learning Research](https://jobs.apple.com/en-us/details/200697019/internship-machine-learning-research) ✨ | AI/ML | Paris | 2026-11-30 | 2026-12-01 |
+| [Internship - Cellular RF Transmitter Systems Engineering](https://jobs.apple.com/en-us/details/200697040/internship-cellular-rf-transmitter-systems-engineering) ✨ | Software | Munich | 2026-11-30 | 2026-12-01 |
 | [Internship - Agentic Data Generation for High-Fidelity Personal Data, Global Siri](https://jobs.apple.com/en-us/details/200696800/internship-agentic-data-generation-for-high-fidelity-personal-data-global-siri) ✨ | Data | Barcelona | 2026-11-25 | 2026-11-26 |
 | [Creative Apps, Colour and Imaging Science Engineering Intern - Copenhagen, Denmark](https://jobs.apple.com/en-us/details/200693402/creative-apps-colour-and-imaging-science-engineering-intern-copenhagen-denmark) ✨ | Software | Copenhagen | 2026-11-24 | 2026-11-25 |
 | [Graphics Tooling and Rendering Engineering Intern](https://jobs.apple.com/en-us/details/200694482/graphics-tooling-and-rendering-engineering-intern) | Software | Paris | 2026-11-20 | 2026-11-21 |
@@ -113,7 +117,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Technical Intern I](https://careers.cisco.com/global/en/job/2028373) ✨ | Software | Prague, Praha | 2026-11-24 | 2026-11-25 |
-| [Software Engineer Intern](https://careers.cisco.com/global/en/job/2024810) | Software | Galway, Ireland | 2026-09-04 | 2026-10-15 |
 
 [⬆️ Back to Top](#top) · [📋 View Europe Companies](companies.md)
 
@@ -286,7 +289,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [FY27 Intern - Software Engineering Internship 2027 - 6 months, Cork](https://careers.qualcomm.com/careers/job/446718630683?domain=qualcomm.com) | Software | Cork, Ireland | 2026-11-19 | 2026-10-15 |
 | [FY27 Intern - Product Validation Engineer - 6 months, Colombes](https://careers.qualcomm.com/careers/job/446722172701?domain=qualcomm.com) | QA | Colombes, France | 2026-11-18 | 2026-11-19 |
 | [FY27 Intern - Multimedia R&D Intern – Video & AI - 6 months, Stockholm (Bromma) - Sweden](https://careers.qualcomm.com/careers/job/446722110729?domain=qualcomm.com) | AI/ML | Stockholm, Sweden | 2026-11-13 | 2026-11-14 |
-| [FY27 Intern - Hardware Design for Post-Quantum Cryptography - 6 months, Sophia](https://careers.qualcomm.com/careers/job/446722029766?domain=qualcomm.com) | Hardware/Silicon | Sophia Antipolis, France | 2026-11-09 | 2026-11-10 |
 | [FY27 Intern - Engineering Internship 2027 - 6 months, Cork](https://careers.qualcomm.com/careers/job/446718345493?domain=qualcomm.com) | Software | Cork, Ireland | 2026-11-09 | 2026-10-15 |
 | [FY27 Intern - ML Compiler Research Intern - 6 months, Strasbourg](https://careers.qualcomm.com/careers/job/446721901932?domain=qualcomm.com) | AI/ML | Strasbourg, France | 2026-11-05 | 2026-11-03 |
 | [FY27 Intern - HW/FW Architecture for Post-Quantum Cryptography - 6 months, Sophia](https://careers.qualcomm.com/careers/job/446721986592?domain=qualcomm.com) | Hardware/Silicon | Sophia Antipolis, France | 2026-11-05 | 2026-11-06 |
@@ -303,7 +305,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Data Science & Analytics Intern, Alliances & Channels - February 2027](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Science---Analytics-Intern--Alliances---Channels---February-2027_JR368786-1) | Data | France - Paris; Paris, France | 2026-11-20 | 2026-11-20 |
+| [Data Science & Analytics Intern, Alliances & Channels - February 2027](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Science---Analytics-Intern--Alliances---Channels---February-2027_JR368786-1) | Data | France - Paris; Paris, France | 2026-11-19 | 2026-11-20 |
 
 [⬆️ Back to Top](#top) · [📋 View Europe Companies](companies.md)
 

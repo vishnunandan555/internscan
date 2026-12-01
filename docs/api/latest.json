@@ -1,25 +1,334 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-11-30T02:50:55Z",
-  "new_count": 1,
-  "reopened_count": 0,
-  "total_active": 685,
+  "updated_at": "2026-12-01T10:04:22Z",
+  "new_count": 17,
+  "reopened_count": 4,
+  "total_active": 687,
   "new_jobs": [
     {
-      "company": "Meta",
-      "title": "Research Scientist Intern, PyTorch On-Device (PhD)",
-      "url": "https://www.metacareers.com/jobs/1446699654285629",
+      "company": "Apple",
+      "title": "Internship - Machine Learning Research",
+      "url": "https://jobs.apple.com/en-us/details/200697022/internship-machine-learning-research",
       "locations": [
-        "Menlo Park, CA"
+        "Paris"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Apple",
+      "title": "Internship - Machine Learning Research",
+      "url": "https://jobs.apple.com/en-us/details/200697019/internship-machine-learning-research",
+      "locations": [
+        "Paris"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Apple",
+      "title": "Software Engineering Intern, Creativity Apps - Copenhagen, Denmark",
+      "url": "https://jobs.apple.com/en-us/details/200695425/software-engineering-intern-creativity-apps-copenhagen-denmark",
+      "locations": [
+        "Copenhagen"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Apple",
+      "title": "Internship - Cellular RF Transmitter Systems Engineering",
+      "url": "https://jobs.apple.com/en-us/details/200697040/internship-cellular-rf-transmitter-systems-engineering",
+      "locations": [
+        "Munich"
+      ],
+      "city_tag": "Munich",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Apple",
+      "title": "iOS Software Engineering Intern, Wallet & Apple Pay - London, UK",
+      "url": "https://jobs.apple.com/en-us/details/200696753/ios-software-engineering-intern-wallet-apple-pay-london-uk",
+      "locations": [
+        "London"
+      ],
+      "city_tag": "London",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Mobile",
+      "posted": "2026-11-27",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)",
+      "url": "https://careers.qualcomm.com/careers/job/446722433802?domain=qualcomm.com",
+      "locations": [
+        "Markham, Ontario, Canada"
+      ],
+      "city_tag": "Canada (Other)",
+      "country": "ca",
+      "region": "AMER",
+      "category": "Backend/Infra",
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Cisco",
+      "title": "Data Engineer I (Intern) - United States",
+      "url": "https://careers.cisco.com/global/en/job/2030131",
+      "locations": [
+        "Research Triangle Park, North Carolina, United States of America"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Data",
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Amazon",
+      "title": "Software Dev Engineer Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
+      "locations": [
+        "San Jose, San Jose, CRI"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556922923",
+      "locations": [
+        "United States, Washington, Redmond"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556922929",
+      "locations": [
+        "United States, Washington, Redmond"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Microsoft",
+      "title": "AI for Science Internship - AI for biomolecular modelling and simulation",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557106763",
+      "locations": [
+        "Germany, Berlin, Berlin",
+        "United Kingdom, Cambridgeshire, Cambridge"
+      ],
+      "city_tag": "Cambridge / Oxford",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Software Engineer Apprenticeship",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557022190",
+      "locations": [
+        "India, Multiple Locations, Multiple Locations"
+      ],
+      "city_tag": "India (Multiple/Other)",
+      "country": "in",
+      "region": "APAC",
+      "category": "Software",
+      "posted": "2026-11-23",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Meta",
+      "title": "Business Analytics, Intern",
+      "url": "https://www.metacareers.com/jobs/1848532899621521",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Data",
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Scientist Intern, Optical Metrology (PhD)",
+      "url": "https://www.metacareers.com/jobs/1454731929468335",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-11-20",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD)",
+      "url": "https://www.metacareers.com/jobs/4748097332169551",
+      "locations": [
+        "Menlo Park, CA",
+        "New York, NY"
       ],
       "city_tag": "SF Bay Area",
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-11-29",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Scientist Intern, AI Core Machine Learning (PhD)",
+      "url": "https://www.metacareers.com/jobs/2725531314532977",
+      "locations": [
+        "New York, NY"
+      ],
+      "city_tag": "New York",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Datadog",
+      "title": "Research Science Intern (PhD)",
+      "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
+      "locations": [
+        "New York, New York, USA"
+      ],
+      "city_tag": "New York",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     }
   ],
-  "reopened_jobs": []
+  "reopened_jobs": [
+    {
+      "company": "Cisco",
+      "title": "AI Researcher II (Intern) - United States",
+      "url": "https://careers.cisco.com/global/en/job/2032589",
+      "locations": [
+        "Milpitas, California, United States of America",
+        "San Francisco, California, United States of America",
+        "San Jose, California, United States of America"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-11-30",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students,",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556922922",
+      "locations": [
+        "United States, Washington, Redmond"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-01",
+      "first_seen": "2026-10-23",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Walmart Global Tech",
+      "title": "Summer 2027 Intern:: Software Engineer II",
+      "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1",
+      "locations": [
+        "(USA) ISD Office - DGTC AR BENTONVILLE Home Office",
+        "USA ISD Office, DGTC AR BENTONVILLE Home Office"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-11-30",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Meta",
+      "title": "Software Engineer Intern, Machine Learning (PhD)",
+      "url": "https://www.metacareers.com/jobs/2180490782513668",
+      "locations": [
+        "Bellevue, WA",
+        "Menlo Park, CA",
+        "New York, NY",
+        "Sunnyvale, CA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-09-10",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-01"
+    }
+  ]
 }

@@ -1,20 +1,73 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-11-30 02:49:36 UTC
+SCRAPE RUN SUMMARY — 2026-12-01 10:02:58 UTC
 ========================================================================
-Runtime:            78.5 seconds
+Runtime:            84.1 seconds
 Companies Scraped:  65 total
-  - Succeeded:      49
-  - Failed:         16
-Active India Roles: 547
+  - Succeeded:      48
+  - Failed:         17
+Active India Roles: 554
 Changes Detected:
-  - New Additions:  +1
-  - Closed Roles:   -0
-  - Reopened Roles: ~0
+  - New Additions:  +17
+  - Closed Roles:   -19
+  - Reopened Roles: ~4
 ------------------------------------------------------------------------
 
 [NEW INTERNSHIPS ADDED]
-  + Meta — Research Scientist Intern, PyTorch On-Device (PhD) (SF Bay Area) [AI/ML]
-    Apply: https://www.metacareers.com/jobs/1446699654285629
+  + Apple — Internship - Machine Learning Research (Europe (Other)) [AI/ML]
+    Apply: https://jobs.apple.com/en-us/details/200697022/internship-machine-learning-research
+  + Apple — Internship - Machine Learning Research (Europe (Other)) [AI/ML]
+    Apply: https://jobs.apple.com/en-us/details/200697019/internship-machine-learning-research
+  + Apple — Software Engineering Intern, Creativity Apps - Copenhagen, Denmark (Europe (Other)) [Software]
+    Apply: https://jobs.apple.com/en-us/details/200695425/software-engineering-intern-creativity-apps-copenhagen-denmark
+  + Apple — Internship - Cellular RF Transmitter Systems Engineering (Munich) [Software]
+    Apply: https://jobs.apple.com/en-us/details/200697040/internship-cellular-rf-transmitter-systems-engineering
+  + Apple — iOS Software Engineering Intern, Wallet & Apple Pay - London, UK (London) [Mobile]
+    Apply: https://jobs.apple.com/en-us/details/200696753/ios-software-engineering-intern-wallet-apple-pay-london-uk
+  + Qualcomm — FY27 Intern - Embedded Software Engineering Intern - Canada (16 months) (Canada (Other)) [Backend/Infra]
+    Apply: https://careers.qualcomm.com/careers/job/446722433802?domain=qualcomm.com
+  + Cisco — Data Engineer I (Intern) - United States (US (Other)) [Data]
+    Apply: https://careers.cisco.com/global/en/job/2030131
+  + Amazon — Software Dev Engineer Intern (SF Bay Area) [Software]
+    Apply: https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern
+  + Microsoft — Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond (Seattle) [Software]
+    Apply: https://apply.careers.microsoft.com/careers/job/1970393556922923
+  + Microsoft — Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond (Seattle) [Software]
+    Apply: https://apply.careers.microsoft.com/careers/job/1970393556922929
+  + Microsoft — AI for Science Internship - AI for biomolecular modelling and simulation (Cambridge / Oxford) [AI/ML]
+    Apply: https://apply.careers.microsoft.com/careers/job/1970393557106763
+  + Microsoft — Software Engineer Apprenticeship (India (Multiple/Other)) [Software]
+    Apply: https://apply.careers.microsoft.com/careers/job/1970393557022190
+  + Meta — Business Analytics, Intern (SF Bay Area) [Data]
+    Apply: https://www.metacareers.com/jobs/1848532899621521
+  + Meta — Research Scientist Intern, Optical Metrology (PhD) (Seattle) [AI/ML]
+    Apply: https://www.metacareers.com/jobs/1454731929468335
+  + Meta — Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD) (SF Bay Area) [AI/ML]
+    Apply: https://www.metacareers.com/jobs/4748097332169551
+  + Meta — Research Scientist Intern, AI Core Machine Learning (PhD) (New York) [AI/ML]
+    Apply: https://www.metacareers.com/jobs/2725531314532977
+  + Datadog — Research Science Intern (PhD) (New York) [AI/ML]
+    Apply: https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916
+
+[INTERNSHIPS CLOSED]
+  - Cisco — Software Engineer Intern (Europe (Other))
+  - Cisco — Security Engineer I (Intern) - United States (US (Other))
+  - Dell Technologies — Services Analytics Graduate Intern (US (Other))
+  - Dell Technologies — Services Data Science Graduate Intern (US (Other))
+  - Meta — Research Scientist Intern, MSL - Agentic Post-Training (PhD) (SF Bay Area)
+  - Meta — Research Scientist Intern, FAIR - World Model Foundations (PhD) | Stagiaire chercheur·se scientifique, FAIR - World Model Foundations (Doctorat) (Montreal)
+  - Meta — Research Scientist Intern, Foundation Model Optimization (PhD) (Seattle)
+  - Meta — Research Scientist Intern, Policy Learning for Robotics (PhD) (Seattle)
+  - Microsoft — Applied Science: PhD Internship Opportunities - Multiple Locations (SF Bay Area)
+  - Microsoft — Software Engineer, Teamwork Experiences Internship Opportunities (Seattle)
+  - Microsoft — Solution Engineering Internship Opportunities (Toronto)
+  - Microsoft — Cambridge Internship Program Azure Research, Security and Privacy (Cambridge / Oxford)
+  - Microsoft — Applied Scientist: Internship Opportunities, Turing (Seattle)
+  - Microsoft — Applied Science: PhD Internship Opportunities, Turing (Seattle)
+  - Qualcomm — FY27 Intern - Low Power AI Software Development Internship - Canada (16 months) (Canada (Other))
+  - Qualcomm — FY27 Intern - Display IP FPGA Emulation Intern - Canada (4 months) (Canada (Other))
+  - Qualcomm — FY27 Intern - Hardware Design for Post-Quantum Cryptography - 6 months, Sophia (Europe (Other))
+  - Rubrik — Software Engineer (CPD) - Winter Intern (Bengaluru)
+  - Walmart Global Tech — Summer 2027 Intern: Cybersecurity Undergrad (US (Other))
 
 [FAILED SCRAPERS]
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
@@ -30,8 +83,9 @@ Changes Detected:
   × Palo Alto Networks: request failed after 3 attempts: POST https://paloaltonetworks.wd5.myworkdayjobs
   × PayPal: request failed after 3 attempts: POST https://paypal.wd1.myworkdayjobs.com/wday/
   × Red Hat: request failed after 3 attempts: POST https://redhat.wd5.myworkdayjobs.com/wday/
-  × Salesforce: request failed after 3 attempts: POST https://salesforce.wd12.myworkdayjobs.com/
+  × Target: request failed after 3 attempts: POST https://target.wd5.myworkdayjobs.com/wday/
   × Visa: request failed after 3 attempts: POST https://visa.wd5.myworkdayjobs.com/wday/cx
   × Wells Fargo: request failed after 3 attempts: POST https://wf.wd1.myworkdayjobs.com/wday/cxs/
+  × Workday: request failed after 3 attempts: POST https://workday.wd5.myworkdayjobs.com/wday
 
 ========================================================================

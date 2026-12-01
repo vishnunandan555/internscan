@@ -2,14 +2,14 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-11-30 08:20:55 IST** · 📌 **51** open verified internships
+> 🕐 Last updated: **2026-12-01 15:34:22 IST** · 📌 **52** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **United Kingdom**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (51)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (52)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -18,7 +18,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [AMD](#amd) | **1** |
 | [Adobe](#adobe) | **1** |
 | [Amazon](#amazon) | **11** |
-| [Apple](#apple) | **1** |
+| [Apple](#apple) | **2** |
 | [Barclays](#barclays) | **2** |
 | [Cisco](#cisco) | **1** |
 | [Databricks](#databricks) | **1** |
@@ -75,6 +75,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [iOS Software Engineering Intern, Wallet & Apple Pay - London, UK](https://jobs.apple.com/en-us/details/200696753/ios-software-engineering-intern-wallet-apple-pay-london-uk) ✨ | Mobile | London | 2026-11-27 | 2026-12-01 |
 | [Virtualization Software Engineering Internship, CoreOS](https://jobs.apple.com/en-us/details/200694316/virtualization-software-engineering-internship-coreos) | Backend/Infra | London | 2026-11-10 | 2026-11-11 |
 
 [⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
@@ -156,10 +157,10 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [AI for Science Internship - AI for biomolecular modelling and simulation](https://apply.careers.microsoft.com/careers/job/1970393557106763) ✨ | AI/ML | Cambridge / Oxford | 2026-11-30 | 2026-12-01 |
 | [Cambridge Research Intern - Distributed AI systems for agentic workflows](https://apply.careers.microsoft.com/careers/job/1970393557106762) ✨ | Backend/Infra | Cambridge / Oxford | 2026-11-27 | 2026-11-28 |
 | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557075448) | AI/ML | Cambridge / Oxford | 2026-11-19 | 2026-11-20 |
 | [Cambridge Internship Program: MSRC AI Security Research](https://apply.careers.microsoft.com/careers/job/1970393557070382) | AI/ML | Cambridge / Oxford | 2026-11-11 | 2026-11-12 |
-| [Cambridge Internship Program Azure Research, Security and Privacy](https://apply.careers.microsoft.com/careers/job/1970393557050102) | Security | Cambridge / Oxford | 2026-10-30 | 2026-10-31 |
 
 [⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
 

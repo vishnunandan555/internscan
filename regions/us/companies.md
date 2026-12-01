@@ -2,7 +2,7 @@
 
 # 🇺🇸 United States — Tracked Employers & ATS Coverage
 
-> 🕐 Last updated: **2026-11-30 08:20:55 IST**
+> 🕐 Last updated: **2026-12-01 15:34:22 IST**
 
 [💼 **View Active Openings (jobs.md)**](jobs.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/us/)
 
@@ -39,12 +39,12 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - Pure Storage
 - Qualcomm
 - Rubrik
+- Salesforce
 - ServiceNow
 - Snowflake
 - Stripe
 - Twilio
 - Walmart Global Tech
-- Workday
 
 ## 🟡 Bot-Protected Employers (Google Jobs Fallback) (4)
 

@@ -1,10 +1,42 @@
 {
   "version": "2.0.0",
   "country": "uk",
-  "updated_at": "2026-11-30T02:50:55Z",
-  "new_count": 0,
+  "updated_at": "2026-12-01T10:04:22Z",
+  "new_count": 2,
   "reopened_count": 0,
-  "total_active": 51,
-  "new_jobs": [],
+  "total_active": 52,
+  "new_jobs": [
+    {
+      "company": "Apple",
+      "title": "iOS Software Engineering Intern, Wallet & Apple Pay - London, UK",
+      "url": "https://jobs.apple.com/en-us/details/200696753/ios-software-engineering-intern-wallet-apple-pay-london-uk",
+      "locations": [
+        "London"
+      ],
+      "city_tag": "London",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Mobile",
+      "posted": "2026-11-27",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "company": "Microsoft",
+      "title": "AI for Science Internship - AI for biomolecular modelling and simulation",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557106763",
+      "locations": [
+        "Germany, Berlin, Berlin",
+        "United Kingdom, Cambridgeshire, Cambridge"
+      ],
+      "city_tag": "Cambridge / Oxford",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    }
+  ],
   "reopened_jobs": []
 }

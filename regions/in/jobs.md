@@ -2,7 +2,7 @@
 
 # 🇮🇳 India — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-11-30 08:20:55 IST** · 📌 **28** open verified internships
+> 🕐 Last updated: **2026-12-01 15:34:22 IST** · 📌 **28** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (70)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/) · [⚡ **REST API**](https://internscan.vercel.app/in/api/active.json)
@@ -22,11 +22,11 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [HPE](#hpe) | **2** |
 | [HackerRank](#hackerrank) | **2** |
 | [Meta](#meta) | **5** |
-| [Microsoft](#microsoft) | **2** |
+| [Microsoft](#microsoft) | **3** |
 | [NVIDIA](#nvidia) | **1** |
 | [PayPal](#paypal) | **1** |
 | [Qualcomm](#qualcomm) | **1** |
-| [Rubrik](#rubrik) | **2** |
+| [Rubrik](#rubrik) | **1** |
 | [Walmart Global Tech](#walmart-global-tech) | **1** |
 
 ---
@@ -108,6 +108,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [Software Engineer Apprenticeship](https://apply.careers.microsoft.com/careers/job/1970393557022190) ✨ | Software | Multiple Locations | 2026-11-23 | 2026-12-01 |
 | [Applied Sciences INTERN](https://apply.careers.microsoft.com/careers/job/1970393556917519) | AI/ML | Multiple Locations | 2026-11-23 | 2026-10-27 |
 | [Security Research INTERN](https://apply.careers.microsoft.com/careers/job/1970393557043380) | Security | Multiple Locations | 2026-10-23 | 2026-10-23 |
 
@@ -142,7 +143,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Software Engineer (UI) - Winter Intern](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) ✨ | Software | Bengaluru | 2026-11-26 | 2026-11-27 |
-| [Software Engineer (CPD) - Winter Intern](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) | Software | Bengaluru | 2026-11-03 | 2026-09-17 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 
@@ -150,7 +150,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [(IND) Grad Intern - No Work Experience](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935) | Software | Bengaluru | 2026-10-31 | 2026-09-17 |
+| [(IND) Grad Intern - No Work Experience](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935) | Software | Bengaluru | 2026-11-01 | 2026-09-17 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 
