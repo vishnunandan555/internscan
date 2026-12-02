@@ -2,14 +2,14 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-01 15:34:22 IST** · 📌 **52** open verified internships
+> 🕐 Last updated: **2026-12-02 22:27:11 IST** · 📌 **51** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **United Kingdom**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (52)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (51)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -17,7 +17,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|:---:|
 | [AMD](#amd) | **1** |
 | [Adobe](#adobe) | **1** |
-| [Amazon](#amazon) | **11** |
+| [Amazon](#amazon) | **10** |
 | [Apple](#apple) | **2** |
 | [Barclays](#barclays) | **2** |
 | [Cisco](#cisco) | **1** |
@@ -57,7 +57,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Ring - ASIC DV Engineer Intern](https://www.amazon.jobs/en/jobs/10606931/ring-asic-dv-engineer-intern) | Hardware/Silicon | Cambridge / Oxford | 2026-11-17 | 2026-11-18 |
 | [System Dev Engineer Internship 2027](https://www.amazon.jobs/en/jobs/10535149/system-dev-engineer-internship-2027) ✨ | Software | Cambridge / Oxford | 2026-11-14 | 2026-11-27 |
 | [Data Engineer Internship](https://www.amazon.jobs/en/jobs/10602219/data-engineer-internship) | Data | London | 2026-11-11 | 2026-11-12 |
 | [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10593322/business-developer-intern-early-careers-2027) | Software | London | 2026-10-30 | 2026-10-31 |
@@ -75,8 +74,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [iOS Software Engineering Intern, Wallet & Apple Pay - London, UK](https://jobs.apple.com/en-us/details/200696753/ios-software-engineering-intern-wallet-apple-pay-london-uk) ✨ | Mobile | London | 2026-11-27 | 2026-12-01 |
 | [Virtualization Software Engineering Internship, CoreOS](https://jobs.apple.com/en-us/details/200694316/virtualization-software-engineering-internship-coreos) | Backend/Infra | London | 2026-11-10 | 2026-11-11 |
+| [Internship - Compiler Engineering](https://jobs.apple.com/en-us/details/200690664/internship-compiler-engineering) ✨ | Backend/Infra | London | 2026-10-22 | 2026-12-02 |
 
 [⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
 
@@ -130,7 +129,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [2027 Machine Learning Center of Excellence - Time Series and Reinforcement Learning (TSRL) - Internship](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806784) ✨ | AI/ML | London | 2026-11-23 | 2026-11-24 |
+| [2027 Machine Learning Center of Excellence - Time Series and Reinforcement Learning (TSRL) - Internship](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806784) | AI/ML | London | 2026-11-23 | 2026-11-24 |
 | [2027 Machine Learning Center of Excellence (NLP) - Internship](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806793) | AI/ML | London | 2026-11-05 | 2026-11-06 |
 | [2027 AI Research Associate Program - Internship](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800615) | AI/ML | London | 2026-10-15 | 2026-10-16 |
 

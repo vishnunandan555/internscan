@@ -1,60 +1,15 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-01T10:04:22Z",
+  "updated_at": "2026-12-02T16:57:11Z",
   "new_count": 4,
   "reopened_count": 0,
-  "total_active": 140,
+  "total_active": 142,
   "new_jobs": [
     {
       "company": "Apple",
-      "title": "Internship - Machine Learning Research",
-      "url": "https://jobs.apple.com/en-us/details/200697022/internship-machine-learning-research",
-      "locations": [
-        "Paris"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-11-30",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
-    },
-    {
-      "company": "Apple",
-      "title": "Internship - Machine Learning Research",
-      "url": "https://jobs.apple.com/en-us/details/200697019/internship-machine-learning-research",
-      "locations": [
-        "Paris"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-11-30",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
-    },
-    {
-      "company": "Apple",
-      "title": "Software Engineering Intern, Creativity Apps - Copenhagen, Denmark",
-      "url": "https://jobs.apple.com/en-us/details/200695425/software-engineering-intern-creativity-apps-copenhagen-denmark",
-      "locations": [
-        "Copenhagen"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-11-30",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
-    },
-    {
-      "company": "Apple",
-      "title": "Internship - Cellular RF Transmitter Systems Engineering",
-      "url": "https://jobs.apple.com/en-us/details/200697040/internship-cellular-rf-transmitter-systems-engineering",
+      "title": "Internship - Software Development Engineer",
+      "url": "https://jobs.apple.com/en-us/details/200695453/internship-software-development-engineer",
       "locations": [
         "Munich"
       ],
@@ -63,8 +18,53 @@
       "region": "EMEA",
       "category": "Software",
       "posted": "2026-11-30",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Linköping, Sweden",
+      "url": "https://careers.qualcomm.com/careers/job/446722444291?domain=qualcomm.com",
+      "locations": [
+        "Linkoping, Sweden"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-01",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "company": "Cisco",
+      "title": "Solutions Engineering Intern - Czechia",
+      "url": "https://careers.cisco.com/global/en/job/2032943",
+      "locations": [
+        "Prague, Praha, Czechia"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-12-01",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Scientist Intern, AI Core Machine Learning (MSc)",
+      "url": "https://www.metacareers.com/jobs/2381366716034460",
+      "locations": [
+        "Paris, France"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-01",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
     }
   ],
   "reopened_jobs": []

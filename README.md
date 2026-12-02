@@ -22,7 +22,7 @@
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contributing-Join_Us-14b8a6?style=for-the-badge&logo=github&logoColor=white" alt="Contributing"></a>
 </p>
 
-> 🕐 Last synchronized: **2026-12-01 15:34:22 IST** · 📌 **687** active verified tech internships worldwide across **5** supported regions.
+> 🕐 Last synchronized: **2026-12-02 22:27:11 IST** · 📌 **687** active verified tech internships worldwide across **5** supported regions.
 
 ---
 
@@ -32,11 +32,11 @@ InternScan partitions verified listings into dedicated regional portals. Each re
 
 | Region | Flag | Active Roles | Markdown Job Directory | Tracked Employers | Live Web Portal |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **India** | 🇮🇳 | **28** | [🇮🇳 **View India Jobs**](regions/in/jobs.md) | [Tracked Companies](regions/in/companies.md) | [Open India Dashboard](https://internscan.vercel.app/in/) |
-| **United States** | 🇺🇸 | **417** | [🇺🇸 **View US Jobs**](regions/us/jobs.md) | [Tracked Companies](regions/us/companies.md) | [Open US Dashboard](https://internscan.vercel.app/us/) |
-| **Canada** | 🇨🇦 | **49** | [🇨🇦 **View Canada Jobs**](regions/ca/jobs.md) | [Tracked Companies](regions/ca/companies.md) | [Open Canada Dashboard](https://internscan.vercel.app/ca/) |
-| **United Kingdom** | 🇬🇧 | **52** | [🇬🇧 **View UK Jobs**](regions/uk/jobs.md) | [Tracked Companies](regions/uk/companies.md) | [Open UK Dashboard](https://internscan.vercel.app/uk/) |
-| **Europe** | 🇪🇺 | **140** | [🇪🇺 **View Europe Jobs**](regions/eu/jobs.md) | [Tracked Companies](regions/eu/companies.md) | [Open Europe Dashboard](https://internscan.vercel.app/eu/) |
+| **India** | 🇮🇳 | **26** | [🇮🇳 **View India Jobs**](regions/in/jobs.md) | [Tracked Companies](regions/in/companies.md) | [Open India Dashboard](https://internscan.vercel.app/in/) |
+| **United States** | 🇺🇸 | **422** | [🇺🇸 **View US Jobs**](regions/us/jobs.md) | [Tracked Companies](regions/us/companies.md) | [Open US Dashboard](https://internscan.vercel.app/us/) |
+| **Canada** | 🇨🇦 | **45** | [🇨🇦 **View Canada Jobs**](regions/ca/jobs.md) | [Tracked Companies](regions/ca/companies.md) | [Open Canada Dashboard](https://internscan.vercel.app/ca/) |
+| **United Kingdom** | 🇬🇧 | **51** | [🇬🇧 **View UK Jobs**](regions/uk/jobs.md) | [Tracked Companies](regions/uk/companies.md) | [Open UK Dashboard](https://internscan.vercel.app/uk/) |
+| **Europe** | 🇪🇺 | **142** | [🇪🇺 **View Europe Jobs**](regions/eu/jobs.md) | [Tracked Companies](regions/eu/companies.md) | [Open Europe Dashboard](https://internscan.vercel.app/eu/) |
 
 ---
 
