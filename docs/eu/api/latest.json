@@ -1,70 +1,41 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-02T16:57:11Z",
-  "new_count": 4,
+  "updated_at": "2026-12-03T21:05:56Z",
+  "new_count": 2,
   "reopened_count": 0,
-  "total_active": 142,
+  "total_active": 143,
   "new_jobs": [
     {
-      "company": "Apple",
-      "title": "Internship - Software Development Engineer",
-      "url": "https://jobs.apple.com/en-us/details/200695453/internship-software-development-engineer",
+      "company": "AMD",
+      "title": "Intern: Contamination Detection for LLM Evaluation",
+      "url": "https://careers.amd.com/careers-home/jobs/105441",
       "locations": [
-        "Munich"
-      ],
-      "city_tag": "Munich",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-11-30",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Linköping, Sweden",
-      "url": "https://careers.qualcomm.com/careers/job/446722444291?domain=qualcomm.com",
-      "locations": [
-        "Linkoping, Sweden"
+        "Helsinki, Finland"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
       "category": "AI/ML",
-      "posted": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "posted": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
     },
     {
-      "company": "Cisco",
-      "title": "Solutions Engineering Intern - Czechia",
-      "url": "https://careers.cisco.com/global/en/job/2032943",
+      "company": "HPE",
+      "title": "Telecommunications Software Engineering Intern (5G/6G Networks)",
+      "url": "https://careers.hpe.com/us/en/job/1213977",
       "locations": [
-        "Prague, Praha, Czechia"
+        "Bolzano Vicentino, Vicenza, 36050",
+        "Bolzano Vicentino, Vicenza, Italy"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
       "category": "Software",
-      "posted": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Scientist Intern, AI Core Machine Learning (MSc)",
-      "url": "https://www.metacareers.com/jobs/2381366716034460",
-      "locations": [
-        "Paris, France"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "posted": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
     }
   ],
   "reopened_jobs": []

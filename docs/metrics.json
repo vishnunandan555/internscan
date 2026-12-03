@@ -1,13 +1,13 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-02T16:57:11Z",
-  "total_active_global": 687,
+  "updated_at": "2026-12-03T21:05:56Z",
+  "total_active_global": 675,
   "countries": {
     "in": {
       "name": "India",
       "flag": "🇮🇳",
       "currency": "INR",
-      "active_count": 26,
+      "active_count": 24,
       "tracked_companies": 70,
       "hubs": [
         "Bengaluru",
@@ -23,7 +23,7 @@
       "name": "United States",
       "flag": "🇺🇸",
       "currency": "USD",
-      "active_count": 422,
+      "active_count": 413,
       "tracked_companies": 58,
       "hubs": [
         "SF Bay Area",
@@ -38,7 +38,7 @@
       "name": "Canada",
       "flag": "🇨🇦",
       "currency": "CAD",
-      "active_count": 45,
+      "active_count": 44,
       "tracked_companies": 53,
       "hubs": [
         "Toronto",
@@ -52,7 +52,7 @@
       "name": "United Kingdom",
       "flag": "🇬🇧",
       "currency": "GBP",
-      "active_count": 51,
+      "active_count": 50,
       "tracked_companies": 53,
       "hubs": [
         "London",
@@ -64,7 +64,7 @@
       "name": "Europe",
       "flag": "🇪🇺",
       "currency": "EUR",
-      "active_count": 142,
+      "active_count": 143,
       "tracked_companies": 53,
       "hubs": [
         "Berlin",

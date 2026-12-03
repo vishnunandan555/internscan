@@ -1,26 +1,10 @@
 {
   "version": "2.0.0",
   "country": "uk",
-  "updated_at": "2026-12-02T16:57:11Z",
-  "new_count": 1,
+  "updated_at": "2026-12-03T21:05:56Z",
+  "new_count": 0,
   "reopened_count": 0,
-  "total_active": 51,
-  "new_jobs": [
-    {
-      "company": "Apple",
-      "title": "Internship - Compiler Engineering",
-      "url": "https://jobs.apple.com/en-us/details/200690664/internship-compiler-engineering",
-      "locations": [
-        "London"
-      ],
-      "city_tag": "London",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "Backend/Infra",
-      "posted": "2026-10-22",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
-    }
-  ],
+  "total_active": 50,
+  "new_jobs": [],
   "reopened_jobs": []
 }

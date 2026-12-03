@@ -1,65 +1,62 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-02 16:55:44 UTC
+SCRAPE RUN SUMMARY — 2026-12-03 21:04:33 UTC
 ========================================================================
-Runtime:            87.0 seconds
+Runtime:            83.3 seconds
 Companies Scraped:  65 total
-  - Succeeded:      47
-  - Failed:         18
-Active India Roles: 555
+  - Succeeded:      48
+  - Failed:         17
+Active India Roles: 542
 Changes Detected:
-  - New Additions:  +12
-  - Closed Roles:   -16
-  - Reopened Roles: ~4
+  - New Additions:  +8
+  - Closed Roles:   -22
+  - Reopened Roles: ~2
 ------------------------------------------------------------------------
 
 [NEW INTERNSHIPS ADDED]
-  + Apple — Machine Learning Research Intern (PhD), Science of Training, Cambridge UK (Boston) [AI/ML]
-    Apply: https://jobs.apple.com/en-us/details/200697050/machine-learning-research-intern-phd-science-of-training-cambridge-uk
-  + Apple — Internship - Software Development Engineer (Munich) [Software]
-    Apply: https://jobs.apple.com/en-us/details/200695453/internship-software-development-engineer
-  + Apple — Internship - Compiler Engineering (London) [Backend/Infra]
-    Apply: https://jobs.apple.com/en-us/details/200690664/internship-compiler-engineering
-  + Netflix — Machine Learning/AI Scientist Intern (PhD), Summer 2027 (New York) [AI/ML]
-    Apply: https://explore.jobs.netflix.net/careers/job/790319819645
-  + Netflix — Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027 (New York) [AI/ML]
-    Apply: https://explore.jobs.netflix.net/careers/job/790319819644
-  + Qualcomm — FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Linköping, Sweden (Europe (Other)) [AI/ML]
-    Apply: https://careers.qualcomm.com/careers/job/446722444291?domain=qualcomm.com
-  + Cisco — Solutions Engineering Intern - Czechia (Europe (Other)) [Software]
-    Apply: https://careers.cisco.com/global/en/job/2032943
-  + Cisco — Antenna Hardware Engineer PhD (Intern) - United States (SF Bay Area) [Hardware/Silicon]
-    Apply: https://careers.cisco.com/global/en/job/2033167
-  + Microsoft — Research Intern - AI-Assisted Hardware Design and Security (Seattle) [AI/ML]
-    Apply: https://apply.careers.microsoft.com/careers/job/1970393557113289
-  + Microsoft — Research Intern - Crypto Agility for Hardware Root of Trust (Seattle) [Hardware/Silicon]
-    Apply: https://apply.careers.microsoft.com/careers/job/1970393557113294
-  + Meta — Research Scientist Intern, Applied Perception Science (PhD) (Seattle) [AI/ML]
-    Apply: https://www.metacareers.com/jobs/1416472113892601
-  + Meta — Research Scientist Intern, AI Core Machine Learning (MSc) (Europe (Other)) [AI/ML]
-    Apply: https://www.metacareers.com/jobs/2381366716034460
+  + Qualcomm — FY27 Intern - AI/ML Research - Autonomous Agents - Canada (4 Months) (Canada (Other)) [AI/ML]
+    Apply: https://careers.qualcomm.com/careers/job/446722470696?domain=qualcomm.com
+  + AMD — Intern: Contamination Detection for LLM Evaluation (Europe (Other)) [AI/ML]
+    Apply: https://careers.amd.com/careers-home/jobs/105441
+  + HPE — HPC and AI Sales Specialist Intern (US (Other)) [AI/ML]
+    Apply: https://careers.hpe.com/us/en/job/1216636
+  + HPE — Telecommunications Software Engineering Intern (5G/6G Networks) (Europe (Other)) [Software]
+    Apply: https://careers.hpe.com/us/en/job/1213977
+  + Microsoft — Research Intern - Cryptography (Seattle) [Security]
+    Apply: https://apply.careers.microsoft.com/careers/job/1970393557114581
+  + Oracle — OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027 (US (Other)) [Software]
+    Apply: https://careers.oracle.com/jobs/#en/sites/jobsearch/job/352642
+  + Meta — Research Scientist Intern, Robotics Sim-to-Real Learning (PhD) (Seattle) [AI/ML]
+    Apply: https://www.metacareers.com/jobs/2080894872740181
+  + Meta — Research Scientist Intern, Agentic Robot Policy (PhD) (Seattle) [AI/ML]
+    Apply: https://www.metacareers.com/jobs/2145755106044175
 
 [INTERNSHIPS CLOSED]
-  - Amazon — Data Scientist I 6M Intern (Chennai)
-  - Amazon — Business Intelligence Engineer Intern Germany (Munich)
-  - Amazon — Ring - ASIC DV Engineer Intern (Cambridge / Oxford)
-  - Apple — iOS Software Engineering Intern, Wallet & Apple Pay - London, UK (London)
-  - Google — Student Researcher, BS/MS, Fall 2026 (Waterloo)
-  - Google — Student Researcher, 2027 (India (Multiple/Other))
-  - Google — Student Researcher, PhD, Fall 2026 (Waterloo)
-  - Google — Student Researcher, BS/MS, Fall 2026 (SF Bay Area)
-  - Google — Student Researcher, PhD, Fall 2026 (SF Bay Area)
-  - Meta — Business Analytics, Intern (SF Bay Area)
-  - Meta — Research Intern, Embedded AI on Wearables (PhD) (Seattle)
-  - Microsoft — Data Science - Forward Deployed Engineer: PhD Internship Opportunities (Seattle)
-  - Qualcomm — FY27 Intern - High-Speed Electrical and Optical Systems Validation Co-Op - Canada (4 months) (Canada (Other))
-  - Qualcomm — FY27 Intern - RF/Analog Verification Engineering Internship - Canada (4 or 16 months) (Canada (Other))
-  - Salesforce — Data Science & Analytics Intern, Alliances & Channels - February 2027 (Europe (Other))
-  - Walmart Global Tech — Summer 2027 Intern: Cybersecurity Masters (US (Other))
+  - Amazon — Robotics - Software Development Engineer Intern - 2026 - Toronto (Toronto)
+  - AMD — Summer 2027 Hardware Engineering Intern (UK (Other))
+  - Apple — Internship -  Machine Learning Research (recurrent models | generative models |  interpretability) (Europe (Other))
+  - Cisco — Data Engineer I (Intern) - United States (US (Other))
+  - HPE — Cloud Security Engagement Intern (US (Other))
+  - Meta — ASIC Engineer Intern, Implementation (Bengaluru)
+  - Meta — ASIC Engineer Intern, Design (Bengaluru)
+  - Qualcomm — FY27 Intern - Machine Learning Compiler & Performance Engineering Intern - Canada (16 months) (Canada (Other))
+  - ServiceNow — AI Engineering - Software Engineer Internships - Summer 2027 (Masters) (SF Bay Area)
+  - ServiceNow — AI Engineering - Assoc Software Engineer Internships - Summer 2027 (Bachelors) (SF Bay Area)
+  - ServiceNow — Staff Research Scientist (SF Bay Area)
+  - ServiceNow — Assoc Information Security Engineer Intern (US (Other))
+  - ServiceNow — Assoc AI Engineering (Cloud Security Automation) Intern (SF Bay Area)
+  - ServiceNow — Assoc Security Engineering & Automation Intern (SF Bay Area)
+  - ServiceNow — Assoc Detection Engineering Intern (Seattle)
+  - ServiceNow — Product Security Intern (US (Other))
+  - ServiceNow — AI Security Engineer Intern (US (Other))
+  - ServiceNow — Information Security Analyst Intern (US (Other))
+  - ServiceNow — Security Engineer Intern (Seattle)
+  - ServiceNow — AI Identity Intern (Seattle)
+  - ServiceNow — Security Software Engineer Intern (Seattle)
+  - Walmart Global Tech — Summer 2027 Intern:: Software Engineer II (US (Other))
 
 [FAILED SCRAPERS]
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
   × Adobe: request failed after 3 attempts: POST https://adobe.wd5.myworkdayjobs.com/wday/c
-  × Autodesk: request failed after 3 attempts: POST https://autodesk.wd1.myworkdayjobs.com/wda
   × Barclays: request failed after 3 attempts: POST https://barclays.wd3.myworkdayjobs.com/wda
   × Broadcom (VMware): request failed after 3 attempts: POST https://broadcom.wd1.myworkdayjobs.com/wda
   × CrowdStrike: request failed after 3 attempts: POST https://crowdstrike.wd5.myworkdayjobs.com/

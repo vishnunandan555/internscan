@@ -2,20 +2,19 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-02 22:27:11 IST** · 📌 **51** open verified internships
+> 🕐 Last updated: **2026-12-04 02:35:56 IST** · 📌 **50** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **United Kingdom**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (51)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (50)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
 | Company | Open Internships in United Kingdom |
 |---|:---:|
-| [AMD](#amd) | **1** |
 | [Adobe](#adobe) | **1** |
 | [Amazon](#amazon) | **10** |
 | [Apple](#apple) | **2** |
@@ -36,14 +35,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 <a id="open-internships"></a>
 
 ## 💼 Open Internship Postings
-
-### AMD
-
-| Role | Category | Hub / Location | Posted | First seen |
-|---|---|---|---|---|
-| [Summer 2027 Hardware Engineering Intern](https://careers.amd.com/careers-home/jobs/102333) ✨ | Hardware/Silicon | Belfast | 2026-11-26 | 2026-11-28 |
-
-[⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
 
 ### Adobe
 

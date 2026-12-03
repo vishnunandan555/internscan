@@ -1,169 +1,106 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-02T16:57:11Z",
-  "new_count": 12,
-  "reopened_count": 4,
-  "total_active": 687,
+  "updated_at": "2026-12-03T21:05:56Z",
+  "new_count": 8,
+  "reopened_count": 2,
+  "total_active": 675,
   "new_jobs": [
     {
-      "company": "Apple",
-      "title": "Machine Learning Research Intern (PhD), Science of Training, Cambridge UK",
-      "url": "https://jobs.apple.com/en-us/details/200697050/machine-learning-research-intern-phd-science-of-training-cambridge-uk",
-      "locations": [
-        "Cambridge"
-      ],
-      "city_tag": "Boston",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "company": "Apple",
-      "title": "Internship - Software Development Engineer",
-      "url": "https://jobs.apple.com/en-us/details/200695453/internship-software-development-engineer",
-      "locations": [
-        "Munich"
-      ],
-      "city_tag": "Munich",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-11-30",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "company": "Apple",
-      "title": "Internship - Compiler Engineering",
-      "url": "https://jobs.apple.com/en-us/details/200690664/internship-compiler-engineering",
-      "locations": [
-        "London"
-      ],
-      "city_tag": "London",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "Backend/Infra",
-      "posted": "2026-10-22",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "company": "Netflix",
-      "title": "Machine Learning/AI Scientist Intern (PhD), Summer 2027",
-      "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
-      "locations": [
-        "Los Angeles,California,United States of America",
-        "Los Gatos,California,United States of America",
-        "New York,New York,United States of America"
-      ],
-      "city_tag": "New York",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-11-30",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "company": "Netflix",
-      "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
-      "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
-      "locations": [
-        "Los Angeles,California,United States of America",
-        "Los Gatos,California,United States of America",
-        "New York,New York,United States of America"
-      ],
-      "city_tag": "New York",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-11-30",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
-    },
-    {
       "company": "Qualcomm",
-      "title": "FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Linköping, Sweden",
-      "url": "https://careers.qualcomm.com/careers/job/446722444291?domain=qualcomm.com",
+      "title": "FY27 Intern - AI/ML Research - Autonomous Agents - Canada (4 Months)",
+      "url": "https://careers.qualcomm.com/careers/job/446722470696?domain=qualcomm.com",
       "locations": [
-        "Linkoping, Sweden"
+        "Markham, Ontario, Canada"
+      ],
+      "city_tag": "Canada (Other)",
+      "country": "ca",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "company": "AMD",
+      "title": "Intern: Contamination Detection for LLM Evaluation",
+      "url": "https://careers.amd.com/careers-home/jobs/105441",
+      "locations": [
+        "Helsinki, Finland"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
       "category": "AI/ML",
-      "posted": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "posted": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
     },
     {
-      "company": "Cisco",
-      "title": "Solutions Engineering Intern - Czechia",
-      "url": "https://careers.cisco.com/global/en/job/2032943",
+      "company": "HPE",
+      "title": "HPC and AI Sales Specialist Intern",
+      "url": "https://careers.hpe.com/us/en/job/1216636",
       "locations": [
-        "Prague, Praha, Czechia"
+        "Spring, Texas, 77389-1767",
+        "Spring, Texas, United States of America"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "company": "HPE",
+      "title": "Telecommunications Software Engineering Intern (5G/6G Networks)",
+      "url": "https://careers.hpe.com/us/en/job/1213977",
+      "locations": [
+        "Bolzano Vicentino, Vicenza, 36050",
+        "Bolzano Vicentino, Vicenza, Italy"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
       "category": "Software",
-      "posted": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "company": "Cisco",
-      "title": "Antenna Hardware Engineer PhD (Intern) - United States",
-      "url": "https://careers.cisco.com/global/en/job/2033167",
-      "locations": [
-        "San Francisco, California, United States of America",
-        "San Jose, California, United States of America"
-      ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "Hardware/Silicon",
-      "posted": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "posted": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
     },
     {
       "company": "Microsoft",
-      "title": "Research Intern - AI-Assisted Hardware Design and Security",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
+      "title": "Research Intern - Cryptography",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
       "locations": [
         "United States, Washington, Redmond"
       ],
       "city_tag": "Seattle",
       "country": "us",
       "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-02",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "category": "Security",
+      "posted": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
     },
     {
-      "company": "Microsoft",
-      "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
+      "company": "Oracle",
+      "title": "OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/352642",
       "locations": [
-        "United States, Washington, Redmond"
+        "Nashville, TN, United States"
       ],
-      "city_tag": "Seattle",
+      "city_tag": "US (Other)",
       "country": "us",
       "region": "AMER",
-      "category": "Hardware/Silicon",
-      "posted": "2026-12-02",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "category": "Software",
+      "posted": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
     },
     {
       "company": "Meta",
-      "title": "Research Scientist Intern, Applied Perception Science (PhD)",
-      "url": "https://www.metacareers.com/jobs/1416472113892601",
+      "title": "Research Scientist Intern, Robotics Sim-to-Real Learning (PhD)",
+      "url": "https://www.metacareers.com/jobs/2080894872740181",
       "locations": [
         "Redmond, WA"
       ],
@@ -171,88 +108,61 @@
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "posted": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
     },
     {
       "company": "Meta",
-      "title": "Research Scientist Intern, AI Core Machine Learning (MSc)",
-      "url": "https://www.metacareers.com/jobs/2381366716034460",
+      "title": "Research Scientist Intern, Agentic Robot Policy (PhD)",
+      "url": "https://www.metacareers.com/jobs/2145755106044175",
       "locations": [
-        "Paris, France"
+        "Redmond, WA"
       ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "posted": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
     }
   ],
   "reopened_jobs": [
     {
       "company": "Cisco",
-      "title": "Software Engineer Data & AI PhD (Intern) - United States",
-      "url": "https://careers.cisco.com/global/en/job/2025611",
+      "title": "Hardware Engineer I (Intern) - United States",
+      "url": "https://careers.cisco.com/global/en/job/2024535",
       "locations": [
-        "Chicago, Illinois, United States of America",
-        "San Jose, California, United States of America",
-        "Santa Monica, California, United States of America"
+        "Austin, Texas, United States of America",
+        "Research Triangle Park, North Carolina, United States of America",
+        "San Jose, California, United States of America"
       ],
       "city_tag": "SF Bay Area",
       "country": "us",
       "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-01",
-      "first_seen": "2026-10-16",
-      "last_seen": "2026-12-02"
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-03",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-12-03"
     },
     {
-      "company": "Microsoft",
-      "title": "Applied Science: PhD Internship Opportunities, Turing",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557050154",
+      "company": "JPMorgan Chase",
+      "title": "2027 Focused Analytics Solutions Team (FAST) Intern Associate Program – Analytics Solutions",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774454",
       "locations": [
-        "United States, Washington, Redmond"
+        "Columbus, OH, United States",
+        "New York, NY, United States",
+        "Plano, TX, United States",
+        "Wilmington, DE, United States"
       ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-01",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Applied Scientist: Internship Opportunities, Turing",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557050150",
-      "locations": [
-        "United States, Washington, Redmond"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-01",
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Data Science: PhD Internship Opportunities - Redmond",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556982928",
-      "locations": [
-        "United States, Washington, Redmond"
-      ],
-      "city_tag": "Seattle",
+      "city_tag": "New York",
       "country": "us",
       "region": "AMER",
       "category": "Data",
-      "posted": "2026-12-01",
+      "posted": "2026-12-03",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     }
   ]
 }

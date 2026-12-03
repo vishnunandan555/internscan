@@ -2,14 +2,14 @@
 
 # 🇮🇳 India — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-02 22:27:11 IST** · 📌 **26** open verified internships
+> 🕐 Last updated: **2026-12-04 02:35:56 IST** · 📌 **24** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (70)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/) · [⚡ **REST API**](https://internscan.vercel.app/in/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **India**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (26)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (24)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -20,7 +20,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Google](#google) | **2** |
 | [HPE](#hpe) | **2** |
 | [HackerRank](#hackerrank) | **2** |
-| [Meta](#meta) | **5** |
+| [Meta](#meta) | **3** |
 | [Microsoft](#microsoft) | **3** |
 | [NVIDIA](#nvidia) | **1** |
 | [PayPal](#paypal) | **1** |
@@ -87,9 +87,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [ASIC Engineer Intern, Physical Design](https://www.metacareers.com/jobs/1823027662342331) | Hardware/Silicon | Bengaluru | 2026-10-27 | 2026-10-30 |
-| [ASIC Engineer Intern, Implementation](https://www.metacareers.com/jobs/1046140895105013) | Hardware/Silicon | Bengaluru | 2026-10-13 | 2026-10-15 |
 | [ASIC Engineer Intern, Design Verification](https://www.metacareers.com/jobs/1123459746795309) | Hardware/Silicon | Bengaluru | 2026-10-13 | 2026-10-15 |
-| [ASIC Engineer Intern, Design](https://www.metacareers.com/jobs/1631077978652493) | Hardware/Silicon | Bengaluru | 2026-10-05 | 2026-10-07 |
 | [ASIC Engineer Intern - Infra Silicon Enablement](https://www.metacareers.com/jobs/939474918844068) | Hardware/Silicon | Bengaluru | 2026-10-05 | 2026-10-07 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
@@ -140,7 +138,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [(IND) Grad Intern - No Work Experience](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935) | Software | Bengaluru | 2026-11-02 | 2026-09-17 |
+| [(IND) Grad Intern - No Work Experience](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935) | Software | Bengaluru | 2026-11-03 | 2026-09-17 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 
