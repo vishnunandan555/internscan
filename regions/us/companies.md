@@ -2,20 +2,19 @@
 
 # 🇺🇸 United States — Tracked Employers & ATS Coverage
 
-> 🕐 Last updated: **2026-12-04 02:35:56 IST**
+> 🕐 Last updated: **2026-12-04 16:15:15 IST**
 
 [💼 **View Active Openings (jobs.md)**](jobs.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/us/)
 
 This registry tracks employer coverage, ATS integrations, fallback adapters, and campus recruitment policies for **United States**.
 
-## 🟢 Directly Scraped Employers (33)
+## 🟢 Directly Scraped Employers (30)
 
 Official careers portals synced automatically via direct API adapters (Workday, Greenhouse, Lever, SmartRecruiters, Oracle HCM, Eightfold, custom APIs):
 
 - AMD
 - Amazon
 - Apple
-- Autodesk
 - Bloomberg
 - Cisco
 - Cloudflare
@@ -29,7 +28,6 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - HPE
 - JPMorgan Chase
 - Jane Street
-- Meta
 - Microsoft
 - MongoDB
 - Netflix
@@ -44,7 +42,6 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - Snowflake
 - Stripe
 - Twilio
-- Walmart Global Tech
 
 ## 🟡 Bot-Protected Employers (Google Jobs Fallback) (4)
 

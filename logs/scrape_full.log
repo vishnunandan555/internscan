@@ -1,73 +1,73 @@
 ========================================================================
 INDIA TECH INTERNSHIPS TRACKER — DETAILED SCRAPE LOG
-Started:  2026-12-03 21:04:33 UTC
-Finished: 2026-12-03 21:05:56 UTC (83.3s)
-Result:   48 succeeded, 17 failed, 542 active India listings
+Started:  2026-12-04 10:43:57 UTC
+Finished: 2026-12-04 10:45:15 UTC (78.1s)
+Result:   45 succeeded, 20 failed, 388 active India listings
 ========================================================================
 
-[21:04:33] [INFO ] Starting scrape for 65 companies with 8 workers (country=None, dry_run=False, keyword=None)
-[21:04:34] [INFO ] [OK]   Google                   ( 1.9s) ->   55 postings, 55 interns, 23 matched
-[21:04:38] [INFO ] [OK]   Apple                    ( 5.9s) ->  184 postings, 132 interns, 36 matched
-[21:04:41] [INFO ] [OK]   Qualcomm                 ( 6.9s) ->  100 postings, 96 interns, 45 matched
-[21:04:42] [INFO ] [OK]   Netflix                  ( 0.3s) ->    6 postings,  4 interns, 3 matched
-[21:04:43] [INFO ] [OK]   Amazon                   (10.9s) ->  773 postings, 478 interns, 73 matched
-[21:04:46] [ERROR] [FAIL] NVIDIA                   (13.0s) -> ERROR: request failed after 3 attempts: POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs (HTTP 429)
-[21:04:46] [INFO ] [OK]   Cisco                    ( 0.4s) ->   35 postings, 28 interns, 11 matched
-[21:04:47] [INFO ] [OK]   Salesforce               (14.7s) ->   47 postings, 14 interns, 4 matched
-[21:04:48] [INFO ] [OK]   AMD                      ( 0.6s) ->   10 postings,  9 interns, 1 matched
-[21:04:49] [INFO ] [OK]   Dell Technologies        ( 5.1s) ->  210 postings, 15 interns, 0 matched
-[21:04:51] [INFO ] [OK]   HPE                      ( 2.5s) ->  210 postings, 189 interns, 72 matched
-[21:04:53] [INFO ] [OK]   Microsoft                (20.5s) ->  146 postings, 100 interns, 57 matched
-[21:04:59] [ERROR] [FAIL] Adobe                    (26.2s) -> ERROR: request failed after 3 attempts: POST https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs (HTTP 429)
-[21:04:59] [INFO ] [OK]   ServiceNow               ( 0.3s) ->    0 postings,  0 interns, 0 matched
-[21:05:01] [ERROR] [FAIL] Red Hat                  (12.7s) -> ERROR: request failed after 3 attempts: POST https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/Jobs/jobs (HTTP 429)
-[21:05:02] [INFO ] [OK]   Oracle                   (29.8s) -> 1000 postings,  2 interns, 2 matched
-[21:05:08] [ERROR] [FAIL] Broadcom (VMware)        (16.6s) -> ERROR: request failed after 3 attempts: POST https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs (HTTP 429)
-[21:05:08] [ERROR] [FAIL] PayPal                   (15.0s) -> ERROR: request failed after 3 attempts: POST https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs (HTTP 429)
-[21:05:08] [ERROR] [FAIL] Intel                    (22.3s) -> ERROR: request failed after 3 attempts: POST https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs (HTTP 429)
-[21:05:09] [INFO ] [OK]   Snowflake                ( 0.3s) ->   15 postings, 11 interns, 5 matched
-[21:05:10] [INFO ] [OK]   GitHub                   ( 1.1s) ->  104 postings,  0 interns, 0 matched
-[21:05:12] [ERROR] [FAIL] CrowdStrike              (12.8s) -> ERROR: request failed after 3 attempts: POST https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs (HTTP 429)
-[21:05:14] [INFO ] [OK]   Nokia                    ( 5.9s) ->  239 postings, 23 interns, 2 matched
-[21:05:17] [INFO ] [OK]   Meta                     (39.0s) ->  642 postings, 164 interns, 146 matched
-[21:05:21] [ERROR] [FAIL] Micron                   (13.1s) -> ERROR: request failed after 3 attempts: POST https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs (HTTP 429)
-[21:05:23] [ERROR] [FAIL] Palo Alto Networks       (22.2s) -> ERROR: request failed after 3 attempts: POST https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/panwexternalcareers/jobs (HTTP 429)
-[21:05:24] [ERROR] [FAIL] Workday                  (22.0s) -> ERROR: request failed after 3 attempts: POST https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs (HTTP 429)
-[21:05:25] [ERROR] [FAIL] Wells Fargo              (10.8s) -> ERROR: request failed after 3 attempts: POST https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs (HTTP 429)
-[21:05:27] [ERROR] [FAIL] Accenture                (15.3s) -> ERROR: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs (HTTP 429)
-[21:05:28] [INFO ] [OK]   Jane Street              ( 0.6s) ->  221 postings, 41 interns, 7 matched
-[21:05:28] [INFO ] [OK]   Stripe                   ( 0.2s) ->  759 postings, 19 interns, 14 matched
-[21:05:28] [INFO ] [OK]   MongoDB                  ( 0.1s) ->  433 postings,  6 interns, 4 matched
-[21:05:28] [INFO ] [OK]   Rubrik                   ( 0.1s) ->  229 postings,  6 interns, 1 matched
-[21:05:28] [INFO ] [OK]   Cloudflare               ( 0.1s) ->  543 postings,  7 interns, 0 matched
-[21:05:28] [INFO ] [OK]   Datadog                  ( 0.1s) ->  386 postings,  5 interns, 5 matched
-[21:05:28] [INFO ] [OK]   Walmart Global Tech      (46.8s) ->  300 postings, 293 interns, 9 matched
-[21:05:29] [INFO ] [OK]   Elastic                  ( 0.1s) ->  359 postings,  0 interns, 0 matched
-[21:05:29] [INFO ] [OK]   GitLab                   ( 0.1s) ->  238 postings,  0 interns, 0 matched
-[21:05:29] [INFO ] [OK]   Databricks               ( 0.4s) ->  864 postings, 13 interns, 7 matched
-[21:05:29] [INFO ] [OK]   Twilio                   ( 0.1s) ->  110 postings,  0 interns, 0 matched
-[21:05:29] [INFO ] [OK]   Okta                     ( 0.1s) ->  366 postings,  0 interns, 0 matched
-[21:05:29] [INFO ] [OK]   Pure Storage             ( 0.1s) ->  426 postings,  1 interns, 1 matched
-[21:05:29] [INFO ] [OK]   JPMorgan Chase           (19.7s) -> 1000 postings, 21 interns, 5 matched
-[21:05:29] [INFO ] [OK]   Razorpay                 ( 0.1s) ->   21 postings,  0 interns, 0 matched
-[21:05:31] [INFO ] [OK]   Freshworks               ( 1.3s) ->  114 postings,  0 interns, 0 matched
-[21:05:31] [INFO ] [OK]   PhonePe                  ( 2.4s) ->  178 postings,  1 interns, 0 matched
-[21:05:32] [ERROR] [FAIL] Morgan Stanley           (14.2s) -> ERROR: request failed after 3 attempts: POST https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs (HTTP 429)
-[21:05:32] [INFO ] [OK]   CRED                     ( 0.1s) ->   12 postings,  0 interns, 0 matched
-[21:05:32] [INFO ] [OK]   Groww                    ( 0.1s) ->    9 postings,  1 interns, 0 matched
-[21:05:32] [INFO ] [OK]   Swiggy                   ( 1.1s) ->  145 postings,  1 interns, 0 matched
-[21:05:32] [INFO ] [OK]   InMobi                   ( 0.1s) ->   65 postings,  0 interns, 0 matched
-[21:05:32] [INFO ] [OK]   Zeta                     ( 0.2s) ->   36 postings,  1 interns, 0 matched
-[21:05:32] [INFO ] [OK]   Meesho                   ( 0.8s) ->   62 postings,  0 interns, 0 matched
-[21:05:32] [INFO ] [OK]   HackerRank               ( 0.1s) ->   31 postings,  2 interns, 2 matched
-[21:05:32] [INFO ] [OK]   CloudSEK                 ( 0.1s) ->   18 postings,  4 interns, 3 matched
-[21:05:32] [INFO ] [OK]   Micoworks                ( 0.1s) ->    4 postings,  0 interns, 0 matched
-[21:05:32] [INFO ] [OK]   Zomato                   ( 0.2s) ->    3 postings,  1 interns, 0 matched
-[21:05:33] [INFO ] [OK]   Discover Dollar          ( 0.9s) ->   10 postings,  5 interns, 4 matched
-[21:05:33] [ERROR] [FAIL] Barclays                 (12.7s) -> ERROR: request failed after 3 attempts: POST https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs (HTTP 429)
-[21:05:33] [INFO ] [OK]   Teachmint                ( 1.4s) ->   43 postings,  6 interns, 0 matched
-[21:05:34] [INFO ] [OK]   Autodesk                 ( 5.1s) ->    4 postings,  1 interns, 0 matched
-[21:05:36] [ERROR] [FAIL] Visa                     (13.1s) -> ERROR: request failed after 3 attempts: POST https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs (HTTP 429)
-[21:05:38] [ERROR] [FAIL] Mastercard               (13.4s) -> ERROR: request failed after 3 attempts: POST https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs (HTTP 429)
-[21:05:44] [ERROR] [FAIL] Target                   (12.2s) -> ERROR: request failed after 3 attempts: POST https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs (HTTP 429)
-[21:05:56] [INFO ] [OK]   Bloomberg                (31.2s) ->  173 postings,  7 interns, 0 matched
+[10:43:57] [INFO ] Starting scrape for 65 companies with 8 workers (country=None, dry_run=False, keyword=None)
+[10:43:59] [INFO ] [OK]   Google                   ( 2.0s) ->   55 postings, 55 interns, 23 matched
+[10:44:01] [INFO ] [OK]   Salesforce               ( 3.6s) ->   47 postings, 14 interns, 4 matched
+[10:44:02] [ERROR] [FAIL] Meta                     ( 1.6s) -> ERROR: meta graphql response missing all_jobs (doc_id likely rotated): {'errors': [{'message': 'A server error missing_required_variable_value occured. Check server logs for details.', 'severity': 'CRITICAL', 'mids': ['5dd0881ecb3d703975bbf8a467d8d257'], 'debug_link': 'h
+[10:44:03] [INFO ] [OK]   Netflix                  ( 0.3s) ->    6 postings,  4 interns, 3 matched
+[10:44:03] [INFO ] [OK]   Apple                    ( 5.9s) ->  184 postings, 133 interns, 36 matched
+[10:44:06] [INFO ] [OK]   Qualcomm                 ( 7.1s) ->  100 postings, 97 interns, 45 matched
+[10:44:07] [INFO ] [OK]   Cisco                    ( 0.6s) ->   30 postings, 24 interns, 10 matched
+[10:44:08] [INFO ] [OK]   Dell Technologies        ( 4.8s) ->  209 postings, 15 interns, 0 matched
+[10:44:08] [ERROR] [FAIL] NVIDIA                   (10.9s) -> ERROR: request failed after 3 attempts: POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs (HTTP 429)
+[10:44:09] [INFO ] [OK]   AMD                      ( 0.6s) ->   10 postings,  9 interns, 1 matched
+[10:44:09] [ERROR] [FAIL] Adobe                    (12.1s) -> ERROR: request failed after 3 attempts: POST https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs (HTTP 429)
+[10:44:09] [INFO ] [OK]   Amazon                   (12.2s) ->  775 postings, 479 interns, 75 matched
+[10:44:11] [INFO ] [OK]   HPE                      ( 2.5s) ->  211 postings, 190 interns, 73 matched
+[10:44:11] [INFO ] [OK]   ServiceNow               ( 0.2s) ->    0 postings,  0 interns, 0 matched
+[10:44:18] [INFO ] [OK]   Microsoft                (20.8s) ->  145 postings, 100 interns, 57 matched
+[10:44:19] [ERROR] [FAIL] Intel                    (11.9s) -> ERROR: request failed after 3 attempts: POST https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs (HTTP 429)
+[10:44:19] [ERROR] [FAIL] Red Hat                  (11.3s) -> ERROR: request failed after 3 attempts: POST https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/Jobs/jobs (HTTP 429)
+[10:44:21] [ERROR] [FAIL] Broadcom (VMware)        (11.7s) -> ERROR: request failed after 3 attempts: POST https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs (HTTP 429)
+[10:44:21] [ERROR] [FAIL] PayPal                   (11.7s) -> ERROR: request failed after 3 attempts: POST https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs (HTTP 429)
+[10:44:21] [INFO ] [OK]   Snowflake                ( 0.3s) ->   15 postings, 11 interns, 5 matched
+[10:44:23] [INFO ] [OK]   GitHub                   ( 1.5s) ->  107 postings,  0 interns, 0 matched
+[10:44:25] [INFO ] [OK]   Oracle                   (27.7s) -> 1000 postings,  3 interns, 3 matched
+[10:44:26] [INFO ] [OK]   Nokia                    ( 5.4s) ->  239 postings, 23 interns, 2 matched
+[10:44:32] [ERROR] [FAIL] Palo Alto Networks       (13.4s) -> ERROR: request failed after 3 attempts: POST https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/panwexternalcareers/jobs (HTTP 429)
+[10:44:33] [ERROR] [FAIL] Walmart Global Tech      (30.1s) -> ERROR: request failed after 3 attempts: POST https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs (HTTP 429)
+[10:44:33] [ERROR] [FAIL] CrowdStrike              (21.7s) -> ERROR: request failed after 3 attempts: POST https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs (HTTP 429)
+[10:44:35] [ERROR] [FAIL] Micron                   (15.5s) -> ERROR: request failed after 3 attempts: POST https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs (HTTP 429)
+[10:44:37] [ERROR] [FAIL] Accenture                (11.8s) -> ERROR: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs (HTTP 429)
+[10:44:41] [INFO ] [OK]   JPMorgan Chase           (18.0s) -> 1000 postings, 19 interns, 3 matched
+[10:44:41] [INFO ] [OK]   Jane Street              ( 0.6s) ->  222 postings, 41 interns, 7 matched
+[10:44:42] [INFO ] [OK]   Stripe                   ( 0.2s) ->  759 postings, 19 interns, 14 matched
+[10:44:42] [INFO ] [OK]   MongoDB                  ( 0.1s) ->  428 postings,  6 interns, 4 matched
+[10:44:42] [INFO ] [OK]   Rubrik                   ( 0.1s) ->  227 postings,  6 interns, 1 matched
+[10:44:42] [INFO ] [OK]   Cloudflare               ( 0.1s) ->  539 postings,  7 interns, 0 matched
+[10:44:42] [INFO ] [OK]   Datadog                  ( 0.1s) ->  387 postings,  5 interns, 5 matched
+[10:44:42] [INFO ] [OK]   Databricks               ( 0.1s) ->  858 postings, 13 interns, 7 matched
+[10:44:42] [INFO ] [OK]   Elastic                  ( 0.1s) ->  368 postings,  0 interns, 0 matched
+[10:44:42] [INFO ] [OK]   GitLab                   ( 0.1s) ->  235 postings,  0 interns, 0 matched
+[10:44:42] [INFO ] [OK]   Twilio                   ( 0.1s) ->  105 postings,  0 interns, 0 matched
+[10:44:43] [INFO ] [OK]   Okta                     ( 0.1s) ->  366 postings,  0 interns, 0 matched
+[10:44:43] [INFO ] [OK]   Pure Storage             ( 0.1s) ->  435 postings,  1 interns, 1 matched
+[10:44:45] [ERROR] [FAIL] Morgan Stanley           (13.8s) -> ERROR: request failed after 3 attempts: POST https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs (HTTP 429)
+[10:44:47] [ERROR] [FAIL] Mastercard               (11.7s) -> ERROR: request failed after 3 attempts: POST https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs (HTTP 429)
+[10:44:47] [INFO ] [OK]   Razorpay                 ( 0.1s) ->   15 postings,  0 interns, 0 matched
+[10:44:48] [INFO ] [OK]   PhonePe                  ( 2.3s) ->  175 postings,  1 interns, 0 matched
+[10:44:48] [ERROR] [FAIL] Barclays                 (14.7s) -> ERROR: request failed after 3 attempts: POST https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs (HTTP 429)
+[10:44:48] [INFO ] [OK]   Freshworks               ( 1.0s) ->  114 postings,  0 interns, 0 matched
+[10:44:48] [INFO ] [OK]   CRED                     ( 0.1s) ->   11 postings,  0 interns, 0 matched
+[10:44:48] [INFO ] [OK]   Groww                    ( 0.1s) ->    9 postings,  1 interns, 0 matched
+[10:44:48] [INFO ] [OK]   Meesho                   ( 0.5s) ->   60 postings,  0 interns, 0 matched
+[10:44:48] [INFO ] [OK]   InMobi                   ( 0.1s) ->   64 postings,  0 interns, 0 matched
+[10:44:48] [INFO ] [OK]   Zeta                     ( 0.5s) ->   37 postings,  1 interns, 0 matched
+[10:44:48] [INFO ] [OK]   HackerRank               ( 0.1s) ->   31 postings,  2 interns, 2 matched
+[10:44:48] [INFO ] [OK]   CloudSEK                 ( 0.1s) ->   18 postings,  4 interns, 3 matched
+[10:44:49] [INFO ] [OK]   Zomato                   ( 0.3s) ->    3 postings,  1 interns, 0 matched
+[10:44:49] [INFO ] [OK]   Micoworks                ( 0.1s) ->    4 postings,  0 interns, 0 matched
+[10:44:49] [INFO ] [OK]   Swiggy                   ( 1.1s) ->  142 postings,  1 interns, 0 matched
+[10:44:50] [INFO ] [OK]   Discover Dollar          ( 1.0s) ->   10 postings,  5 interns, 4 matched
+[10:44:50] [INFO ] [OK]   Teachmint                ( 1.7s) ->   42 postings,  5 interns, 0 matched
+[10:44:55] [ERROR] [FAIL] Autodesk                 (12.3s) -> ERROR: request failed after 3 attempts: POST https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs (HTTP 429)
+[10:44:59] [ERROR] [FAIL] Wells Fargo              (32.8s) -> ERROR: request failed after 3 attempts: POST https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs (HTTP 429)
+[10:45:00] [ERROR] [FAIL] Target                   (11.1s) -> ERROR: request failed after 3 attempts: POST https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs (HTTP 429)
+[10:45:03] [INFO ] [OK]   Bloomberg                (26.2s) ->  168 postings,  7 interns, 0 matched
+[10:45:12] [ERROR] [FAIL] Workday                  (53.0s) -> ERROR: request failed after 3 attempts: POST https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs (HTTP 429)
+[10:45:15] [ERROR] [FAIL] Visa                     (42.3s) -> ERROR: request failed after 3 attempts: POST https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs (HTTP 429)

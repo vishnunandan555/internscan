@@ -1,42 +1,10 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-03T21:05:56Z",
-  "new_count": 2,
+  "updated_at": "2026-12-04T10:45:15Z",
+  "new_count": 0,
   "reopened_count": 0,
-  "total_active": 143,
-  "new_jobs": [
-    {
-      "company": "AMD",
-      "title": "Intern: Contamination Detection for LLM Evaluation",
-      "url": "https://careers.amd.com/careers-home/jobs/105441",
-      "locations": [
-        "Helsinki, Finland"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-02",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "company": "HPE",
-      "title": "Telecommunications Software Engineering Intern (5G/6G Networks)",
-      "url": "https://careers.hpe.com/us/en/job/1213977",
-      "locations": [
-        "Bolzano Vicentino, Vicenza, 36050",
-        "Bolzano Vicentino, Vicenza, Italy"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-12-02",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03"
-    }
-  ],
+  "total_active": 142,
+  "new_jobs": [],
   "reopened_jobs": []
 }

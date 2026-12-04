@@ -1,91 +1,59 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-03T21:05:56Z",
-  "new_count": 8,
-  "reopened_count": 2,
-  "total_active": 675,
+  "updated_at": "2026-12-04T10:45:15Z",
+  "new_count": 4,
+  "reopened_count": 1,
+  "total_active": 676,
   "new_jobs": [
     {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - AI/ML Research - Autonomous Agents - Canada (4 Months)",
-      "url": "https://careers.qualcomm.com/careers/job/446722470696?domain=qualcomm.com",
+      "company": "Amazon",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
       "locations": [
-        "Markham, Ontario, Canada"
+        "San Francisco, California, USA"
       ],
-      "city_tag": "Canada (Other)",
-      "country": "ca",
+      "city_tag": "SF Bay Area",
+      "country": "us",
       "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-02",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03"
+      "category": "Software",
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
     },
     {
-      "company": "AMD",
-      "title": "Intern: Contamination Detection for LLM Evaluation",
-      "url": "https://careers.amd.com/careers-home/jobs/105441",
+      "company": "Amazon",
+      "title": "Robotics - System Admin Engineer Intern 2027",
+      "url": "https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027",
       "locations": [
-        "Helsinki, Finland"
+        "Austin, Texas, USA"
       ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-02",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "company": "HPE",
-      "title": "HPC and AI Sales Specialist Intern",
-      "url": "https://careers.hpe.com/us/en/job/1216636",
-      "locations": [
-        "Spring, Texas, 77389-1767",
-        "Spring, Texas, United States of America"
-      ],
-      "city_tag": "US (Other)",
+      "city_tag": "Austin",
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-02",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "company": "HPE",
-      "title": "Telecommunications Software Engineering Intern (5G/6G Networks)",
-      "url": "https://careers.hpe.com/us/en/job/1213977",
-      "locations": [
-        "Bolzano Vicentino, Vicenza, 36050",
-        "Bolzano Vicentino, Vicenza, Italy"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-12-02",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03"
+      "posted": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
     },
     {
       "company": "Microsoft",
-      "title": "Research Intern - Cryptography",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
+      "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
       "locations": [
         "United States, Washington, Redmond"
       ],
       "city_tag": "Seattle",
       "country": "us",
       "region": "AMER",
-      "category": "Security",
+      "category": "AI/ML",
       "posted": "2026-12-03",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03"
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
     },
     {
       "company": "Oracle",
-      "title": "OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027",
-      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/352642",
+      "title": "OCI Undergrad Technical Intern - Return Internship, Summer 2027",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/352731",
       "locations": [
         "Nashville, TN, United States"
       ],
@@ -94,75 +62,26 @@
       "region": "AMER",
       "category": "Software",
       "posted": "2026-12-03",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Scientist Intern, Robotics Sim-to-Real Learning (PhD)",
-      "url": "https://www.metacareers.com/jobs/2080894872740181",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-03",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Scientist Intern, Agentic Robot Policy (PhD)",
-      "url": "https://www.metacareers.com/jobs/2145755106044175",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-03",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03"
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
     }
   ],
   "reopened_jobs": [
     {
-      "company": "Cisco",
-      "title": "Hardware Engineer I (Intern) - United States",
-      "url": "https://careers.cisco.com/global/en/job/2024535",
+      "company": "HPE",
+      "title": "Cloud Security Engagement Intern",
+      "url": "https://careers.hpe.com/us/en/job/1216079",
       "locations": [
-        "Austin, Texas, United States of America",
-        "Research Triangle Park, North Carolina, United States of America",
-        "San Jose, California, United States of America"
+        "Spring, Texas, 77389-1767",
+        "Spring, Texas, United States of America"
       ],
-      "city_tag": "SF Bay Area",
+      "city_tag": "US (Other)",
       "country": "us",
       "region": "AMER",
-      "category": "Hardware/Silicon",
+      "category": "Backend/Infra",
       "posted": "2026-12-03",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03"
-    },
-    {
-      "company": "JPMorgan Chase",
-      "title": "2027 Focused Analytics Solutions Team (FAST) Intern Associate Program – Analytics Solutions",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774454",
-      "locations": [
-        "Columbus, OH, United States",
-        "New York, NY, United States",
-        "Plano, TX, United States",
-        "Wilmington, DE, United States"
-      ],
-      "city_tag": "New York",
-      "country": "us",
-      "region": "AMER",
-      "category": "Data",
-      "posted": "2026-12-03",
-      "first_seen": "2026-10-15",
-      "last_seen": "2026-12-03"
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-12-04"
     }
   ]
 }
