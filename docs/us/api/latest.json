@@ -1,15 +1,15 @@
 {
   "version": "2.0.0",
   "country": "us",
-  "updated_at": "2026-12-04T10:45:15Z",
-  "new_count": 4,
-  "reopened_count": 1,
-  "total_active": 417,
+  "updated_at": "2026-12-05T02:59:25Z",
+  "new_count": 7,
+  "reopened_count": 0,
+  "total_active": 419,
   "new_jobs": [
     {
       "company": "Amazon",
       "title": "Software Engineering Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
+      "url": "https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern",
       "locations": [
         "San Francisco, California, USA"
       ],
@@ -18,71 +18,100 @@
       "region": "AMER",
       "category": "Software",
       "posted": "2026-12-04",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
     },
     {
       "company": "Amazon",
-      "title": "Robotics - System Admin Engineer Intern 2027",
-      "url": "https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
       "locations": [
-        "Austin, Texas, USA"
+        "San Francisco, California, USA"
       ],
-      "city_tag": "Austin",
+      "city_tag": "SF Bay Area",
       "country": "us",
       "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-03",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
+      "category": "Software",
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
+    },
+    {
+      "company": "Amazon",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
+    },
+    {
+      "company": "Amazon",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
+    },
+    {
+      "company": "Amazon",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
+    },
+    {
+      "company": "Amazon",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
     },
     {
       "company": "Microsoft",
-      "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
+      "title": "Research Intern - AI System Architecture Modeling and Performance",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
       "locations": [
+        "United States, Oregon, Hillsboro",
         "United States, Washington, Redmond"
       ],
       "city_tag": "Seattle",
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-03",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
-    },
-    {
-      "company": "Oracle",
-      "title": "OCI Undergrad Technical Intern - Return Internship, Summer 2027",
-      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/352731",
-      "locations": [
-        "Nashville, TN, United States"
-      ],
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-03",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
     }
   ],
-  "reopened_jobs": [
-    {
-      "company": "HPE",
-      "title": "Cloud Security Engagement Intern",
-      "url": "https://careers.hpe.com/us/en/job/1216079",
-      "locations": [
-        "Spring, Texas, 77389-1767",
-        "Spring, Texas, United States of America"
-      ],
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "category": "Backend/Infra",
-      "posted": "2026-12-03",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-12-04"
-    }
-  ]
+  "reopened_jobs": []
 }

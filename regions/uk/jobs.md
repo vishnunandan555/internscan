@@ -2,14 +2,14 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-04 16:15:15 IST** · 📌 **48** open verified internships
+> 🕐 Last updated: **2026-12-05 08:29:25 IST** · 📌 **47** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **United Kingdom**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (48)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (47)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -26,7 +26,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [JPMorgan Chase](#jpmorgan-chase) | **1** |
 | [Meta](#meta) | **10** |
 | [Microsoft](#microsoft) | **4** |
-| [Qualcomm](#qualcomm) | **5** |
+| [Qualcomm](#qualcomm) | **4** |
 | [Stripe](#stripe) | **1** |
 | [Visa](#visa) | **3** |
 
@@ -48,7 +48,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [System Dev Engineer Internship 2027](https://www.amazon.jobs/en/jobs/10535149/system-dev-engineer-internship-2027) ✨ | Software | Cambridge / Oxford | 2026-11-14 | 2026-11-27 |
+| [System Dev Engineer Internship 2027](https://www.amazon.jobs/en/jobs/10535149/system-dev-engineer-internship-2027) | Software | Cambridge / Oxford | 2026-11-14 | 2026-11-27 |
 | [Data Engineer Internship](https://www.amazon.jobs/en/jobs/10602219/data-engineer-internship) | Data | London | 2026-11-11 | 2026-11-12 |
 | [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10593322/business-developer-intern-early-careers-2027) | Software | London | 2026-10-30 | 2026-10-31 |
 | [2027 Software Dev Engineer Intern (Machine Learning) - UK](https://www.amazon.jobs/en/jobs/10588762/2027-software-dev-engineer-intern-machine-learning-uk) | Software | London | 2026-10-26 | 2026-10-27 |
@@ -109,7 +109,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Technical Project Management Intern - Unstructured Storage](https://careers.hpe.com/us/en/job/1216186) ✨ | Backend/Infra | Winnersh, Berkshire | 2026-11-26 | 2026-11-27 |
+| [Technical Project Management Intern - Unstructured Storage](https://careers.hpe.com/us/en/job/1216186) | Backend/Infra | Winnersh, Berkshire | 2026-11-26 | 2026-11-27 |
 | [Business Cloud Intern](https://careers.hpe.com/us/en/job/1216748) | Backend/Infra | Winnersh, Berkshire | 2026-11-18 | 2026-11-19 |
 | [Sales Programmes Intern - High Performance Computing & AI](https://careers.hpe.com/us/en/job/1216776) | AI/ML | Winnersh, Berkshire | 2026-11-13 | 2026-11-14 |
 | [Networking Intern - Placement Year](https://careers.hpe.com/us/en/job/1216282) | Backend/Infra | Winnersh | 2026-10-28 | 2026-10-16 |
@@ -158,7 +158,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|---|---|---|---|
 | [FY27 Intern -  GPU Compiler - 3 months, Cambridge](https://careers.qualcomm.com/careers/job/446722152489?domain=qualcomm.com) | Backend/Infra | Cambridge / Oxford | 2026-11-24 | 2026-11-17 |
 | [FY27 Intern - Software - Systems Engineering Team (Data Center Group)- 6 months, Cambridge](https://careers.qualcomm.com/careers/job/446722247294?domain=qualcomm.com) | Software | Cambridge / Oxford | 2026-11-20 | 2026-11-21 |
-| [FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough](https://careers.qualcomm.com/careers/job/446722197636?domain=qualcomm.com) | Software | Farnborough | 2026-11-18 | 2026-11-19 |
 | [FY27 Intern - Engineering Internship - 3 months, Farnborough](https://careers.qualcomm.com/careers/job/446722197770?domain=qualcomm.com) | Software | Farnborough | 2026-11-18 | 2026-11-19 |
 | [FY27 Intern - RF Systems & Cell Validation Engineering - 6 months, Cambridge](https://careers.qualcomm.com/careers/job/446722069792?domain=qualcomm.com) | QA | Cambridge / Oxford | 2026-11-11 | 2026-11-12 |
 

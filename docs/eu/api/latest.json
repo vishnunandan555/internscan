@@ -1,10 +1,26 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-04T10:45:15Z",
-  "new_count": 0,
+  "updated_at": "2026-12-05T02:59:25Z",
+  "new_count": 1,
   "reopened_count": 0,
-  "total_active": 142,
-  "new_jobs": [],
+  "total_active": 141,
+  "new_jobs": [
+    {
+      "company": "Apple",
+      "title": "Internship -  Machine Learning Research (recurrent models | generative models |  interpretability)",
+      "url": "https://jobs.apple.com/en-us/details/200697956/internship-machine-learning-research-recurrent-models-generative-models-interpretability",
+      "locations": [
+        "Barcelona"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
+    }
+  ],
   "reopened_jobs": []
 }

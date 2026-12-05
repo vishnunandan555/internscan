@@ -2,7 +2,7 @@
 
 # 🇺🇸 United States — Tracked Employers & ATS Coverage
 
-> 🕐 Last updated: **2026-12-04 16:15:15 IST**
+> 🕐 Last updated: **2026-12-05 08:29:25 IST**
 
 [💼 **View Active Openings (jobs.md)**](jobs.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/us/)
 
@@ -28,6 +28,7 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - HPE
 - JPMorgan Chase
 - Jane Street
+- Meta
 - Microsoft
 - MongoDB
 - Netflix
@@ -37,7 +38,6 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - Pure Storage
 - Qualcomm
 - Rubrik
-- Salesforce
 - ServiceNow
 - Snowflake
 - Stripe

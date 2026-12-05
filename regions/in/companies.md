@@ -2,7 +2,7 @@
 
 # 🇮🇳 India — Tracked Employers & ATS Coverage
 
-> 🕐 Last updated: **2026-12-04 16:15:15 IST**
+> 🕐 Last updated: **2026-12-05 08:29:25 IST**
 
 [💼 **View Active Openings (jobs.md)**](jobs.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/)
 
@@ -36,6 +36,7 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - JPMorgan Chase
 - Jane Street
 - Meesho
+- Meta
 - Micoworks
 - Microsoft
 - MongoDB
@@ -48,7 +49,6 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - Qualcomm
 - Razorpay
 - Rubrik
-- Salesforce
 - ServiceNow
 - Snowflake
 - Stripe
