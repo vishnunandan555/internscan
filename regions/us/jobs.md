@@ -2,7 +2,7 @@
 
 # 🇺🇸 United States — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-05 08:29:25 IST** · 📌 **419** open verified internships
+> 🕐 Last updated: **2026-12-06 08:01:53 IST** · 📌 **419** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (58)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/us/) · [⚡ **REST API**](https://internscan.vercel.app/us/api/active.json)
@@ -19,7 +19,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Amazon](#amazon) | **49** |
 | [Apple](#apple) | **20** |
 | [Barclays](#barclays) | **2** |
-| [Cisco](#cisco) | **6** |
+| [Cisco](#cisco) | **7** |
 | [CrowdStrike](#crowdstrike) | **3** |
 | [Databricks](#databricks) | **3** |
 | [Datadog](#datadog) | **2** |
@@ -30,7 +30,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Jane Street](#jane-street) | **7** |
 | [Meta](#meta) | **116** |
 | [Micron](#micron) | **2** |
-| [Microsoft](#microsoft) | **43** |
+| [Microsoft](#microsoft) | **42** |
 | [MongoDB](#mongodb) | **2** |
 | [NVIDIA](#nvidia) | **45** |
 | [Netflix](#netflix) | **3** |
@@ -64,12 +64,12 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern) ✨ | Software | SF Bay Area | 2026-12-04 | 2026-12-04 |
-| [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern) ✨ | Software | SF Bay Area | 2026-12-04 | 2026-12-05 |
-| [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern) ✨ | Software | SF Bay Area | 2026-12-04 | 2026-12-05 |
-| [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern) ✨ | Software | SF Bay Area | 2026-12-04 | 2026-12-05 |
-| [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern) ✨ | Software | SF Bay Area | 2026-12-04 | 2026-12-05 |
 | [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern) ✨ | Software | SF Bay Area | 2026-12-04 | 2026-12-05 |
+| [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern) ✨ | Software | SF Bay Area | 2026-12-04 | 2026-12-05 |
+| [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern) ✨ | Software | SF Bay Area | 2026-12-04 | 2026-12-05 |
 | [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern) ✨ | Software | SF Bay Area | 2026-12-04 | 2026-12-05 |
+| [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern) ✨ | Software | SF Bay Area | 2026-12-04 | 2026-12-05 |
+| [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern) ✨ | Software | SF Bay Area | 2026-12-04 | 2026-12-05 |
 | [Robotics - System Admin Engineer Intern 2027](https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027) ✨ | AI/ML | Austin | 2026-12-03 | 2026-12-04 |
 | [Software Dev Engineer Intern](https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) ✨ | Software | SF Bay Area | 2026-11-30 | 2026-12-01 |
 | [Front-End Engineer Internship – 2027 (US)](https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us) | Frontend | Seattle | 2026-11-20 | 2026-11-25 |
@@ -156,6 +156,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Hardware Engineer I (Intern) - United States](https://careers.cisco.com/global/en/job/2024535) | Hardware/Silicon | SF Bay Area | 2026-12-03 | 2026-11-18 |
+| [Software Engineer Data & AI PhD (Intern) - United States](https://careers.cisco.com/global/en/job/2025611) | Software | SF Bay Area | 2026-12-01 | 2026-10-16 |
 | [Antenna Hardware Engineer PhD (Intern) - United States](https://careers.cisco.com/global/en/job/2033167) ✨ | Hardware/Silicon | SF Bay Area | 2026-12-01 | 2026-12-02 |
 | [Software Engineer Embedded Systems I (Intern) - United States](https://careers.cisco.com/global/en/job/2024641) | Software | SF Bay Area | 2026-11-10 | 2026-11-11 |
 | [Hardware Engineer I (Intern) - United States](https://careers.cisco.com/global/en/job/2024756) | Hardware/Silicon | SF Bay Area | 2026-11-10 | 2026-10-15 |
@@ -479,7 +480,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Research Intern - AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557075527) | AI/ML | Seattle | 2026-11-18 | 2026-11-19 |
 | [Security Research: PhD Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557074642) | Security | Seattle | 2026-11-17 | 2026-11-18 |
 | [Research Intern - Firmware Security](https://apply.careers.microsoft.com/careers/job/1970393557075140) | Backend/Infra | Seattle | 2026-11-17 | 2026-11-18 |
-| [Electrical Engineering INTERN (PhD)](https://apply.careers.microsoft.com/careers/job/1970393556986148) | Software | Seattle | 2026-11-17 | 2026-11-14 |
 | [Research Intern - MSR Software-Hardware Co-design](https://apply.careers.microsoft.com/careers/job/1970393557073455) | Software | Seattle | 2026-11-13 | 2026-11-14 |
 | [Research Intern - AI Coding Agents](https://apply.careers.microsoft.com/careers/job/1970393557073416) | AI/ML | Seattle | 2026-11-13 | 2026-11-14 |
 | [Research Intern - Next-Generation AI Agents](https://apply.careers.microsoft.com/careers/job/1970393557070079) | AI/ML | Seattle | 2026-11-09 | 2026-11-10 |
@@ -606,10 +606,10 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Summer 2027 Intern - AI Research Incubator](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655) | AI/ML | SF Bay Area | 2026-11-10 | 2026-11-11 |
-| [Summer 2027 Intern - Software Engineer (Security/Government)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) | Software | SF Bay Area | 2026-11-04 | 2026-10-20 |
-| [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1) | AI/ML | SF Bay Area | 2026-11-04 | 2026-10-21 |
-| [AI Labs Summer Internship, Emerging Talent](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248) | AI/ML | SF Bay Area | 2026-11-04 | 2026-10-31 |
+| [Summer 2027 Intern - AI Research Incubator](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655) | AI/ML | SF Bay Area | 2026-11-11 | 2026-11-11 |
+| [Summer 2027 Intern - Software Engineer (Security/Government)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) | Software | SF Bay Area | 2026-11-06 | 2026-10-20 |
+| [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1) | AI/ML | SF Bay Area | 2026-11-06 | 2026-10-21 |
+| [AI Labs Summer Internship, Emerging Talent](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248) | AI/ML | SF Bay Area | 2026-11-06 | 2026-10-31 |
 
 [⬆️ Back to Top](#top) · [📋 View United States Companies](companies.md)
 

@@ -1,45 +1,20 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-05 02:58:20 UTC
+SCRAPE RUN SUMMARY — 2026-12-06 02:30:45 UTC
 ========================================================================
-Runtime:            65.9 seconds
+Runtime:            68.0 seconds
 Companies Scraped:  65 total
-  - Succeeded:      45
-  - Failed:         20
-Active India Roles: 533
+  - Succeeded:      46
+  - Failed:         19
+Active India Roles: 535
 Changes Detected:
-  - New Additions:  +8
-  - Closed Roles:   -9
-  - Reopened Roles: ~0
+  - New Additions:  +0
+  - Closed Roles:   -2
+  - Reopened Roles: ~4
 ------------------------------------------------------------------------
 
-[NEW INTERNSHIPS ADDED]
-  + Apple — Internship -  Machine Learning Research (recurrent models | generative models |  interpretability) (Europe (Other)) [AI/ML]
-    Apply: https://jobs.apple.com/en-us/details/200697956/internship-machine-learning-research-recurrent-models-generative-models-interpretability
-  + Amazon — Software Engineering Intern (SF Bay Area) [Software]
-    Apply: https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern
-  + Amazon — Software Engineering Intern (SF Bay Area) [Software]
-    Apply: https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern
-  + Amazon — Software Engineering Intern (SF Bay Area) [Software]
-    Apply: https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern
-  + Amazon — Software Engineering Intern (SF Bay Area) [Software]
-    Apply: https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern
-  + Amazon — Software Engineering Intern (SF Bay Area) [Software]
-    Apply: https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern
-  + Amazon — Software Engineering Intern (SF Bay Area) [Software]
-    Apply: https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern
-  + Microsoft — Research Intern - AI System Architecture Modeling and Performance (Seattle) [AI/ML]
-    Apply: https://apply.careers.microsoft.com/careers/job/1970393557115280
-
 [INTERNSHIPS CLOSED]
-  - Amazon — Embedded Firmware Co-op, Amazon Robotics - Spring 2027 (US (Other))
-  - Cisco — Software Engineer Data & AI PhD (Intern) - United States (SF Bay Area)
-  - Meta — Research Scientist Intern, Systems ML - SW/HW Co-Design - CPUSys (PhD) (SF Bay Area)
-  - Meta — Product Security Engineer, Intern (Summer 2027) (SF Bay Area)
-  - Meta — Research Scientist Intern, Youth Safety (PhD) (Seattle)
-  - Microsoft — Solution Engineering INTERN - Security (Europe (Other))
-  - Qualcomm — FY27 Intern - Digital Design Engineering Intern - Canada (16 months) (Toronto)
-  - Qualcomm — FY27 Intern - Multimedia R&D Intern – Video & AI - 6 months, Stockholm (Bromma) - Sweden (Europe (Other))
-  - Qualcomm — FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough (UK (Other))
+  - Microsoft — Electrical Engineering INTERN (PhD) (Seattle)
+  - Qualcomm — FY27 Intern - Telemetry Firmware, Driver and Tools Developer Internship - Canada (16 months) (Canada (Other))
 
 [FAILED SCRAPERS]
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
@@ -56,7 +31,6 @@ Changes Detected:
   × Palo Alto Networks: request failed after 3 attempts: POST https://paloaltonetworks.wd5.myworkdayjobs
   × PayPal: request failed after 3 attempts: POST https://paypal.wd1.myworkdayjobs.com/wday/
   × Red Hat: request failed after 3 attempts: POST https://redhat.wd5.myworkdayjobs.com/wday/
-  × Salesforce: request failed after 3 attempts: POST https://salesforce.wd12.myworkdayjobs.com/
   × Target: request failed after 3 attempts: POST https://target.wd5.myworkdayjobs.com/wday/
   × Visa: request failed after 3 attempts: POST https://visa.wd5.myworkdayjobs.com/wday/cx
   × Walmart Global Tech: request failed after 3 attempts: POST https://walmart.wd504.myworkdayjobs.com/wd

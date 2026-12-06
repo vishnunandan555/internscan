@@ -1,26 +1,26 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-05T02:59:25Z",
-  "new_count": 1,
-  "reopened_count": 0,
-  "total_active": 141,
-  "new_jobs": [
+  "updated_at": "2026-12-06T02:31:53Z",
+  "new_count": 0,
+  "reopened_count": 1,
+  "total_active": 142,
+  "new_jobs": [],
+  "reopened_jobs": [
     {
-      "company": "Apple",
-      "title": "Internship -  Machine Learning Research (recurrent models | generative models |  interpretability)",
-      "url": "https://jobs.apple.com/en-us/details/200697956/internship-machine-learning-research-recurrent-models-generative-models-interpretability",
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Multimedia R&D Intern – Video & AI - 6 months, Stockholm (Bromma) - Sweden",
+      "url": "https://careers.qualcomm.com/careers/job/446722110729?domain=qualcomm.com",
       "locations": [
-        "Barcelona"
+        "Stockholm, Sweden"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
       "category": "AI/ML",
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "posted": "2026-11-13",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-12-06"
     }
-  ],
-  "reopened_jobs": []
+  ]
 }

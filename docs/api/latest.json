@@ -1,131 +1,72 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-05T02:59:25Z",
-  "new_count": 8,
-  "reopened_count": 0,
-  "total_active": 675,
-  "new_jobs": [
+  "updated_at": "2026-12-06T02:31:53Z",
+  "new_count": 0,
+  "reopened_count": 4,
+  "total_active": 677,
+  "new_jobs": [],
+  "reopened_jobs": [
     {
-      "company": "Apple",
-      "title": "Internship -  Machine Learning Research (recurrent models | generative models |  interpretability)",
-      "url": "https://jobs.apple.com/en-us/details/200697956/internship-machine-learning-research-recurrent-models-generative-models-interpretability",
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Digital Design Engineering Intern - Canada (16 months)",
+      "url": "https://careers.qualcomm.com/careers/job/446722005254?domain=qualcomm.com",
       "locations": [
-        "Barcelona"
+        "Toronto, Ontario, Canada"
+      ],
+      "city_tag": "Toronto",
+      "country": "ca",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-11-06",
+      "first_seen": "2026-11-07",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Multimedia R&D Intern – Video & AI - 6 months, Stockholm (Bromma) - Sweden",
+      "url": "https://careers.qualcomm.com/careers/job/446722110729?domain=qualcomm.com",
+      "locations": [
+        "Stockholm, Sweden"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
       "category": "AI/ML",
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "posted": "2026-11-13",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-12-06"
     },
     {
-      "company": "Amazon",
-      "title": "Software Engineering Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern",
+      "company": "Qualcomm",
+      "title": "FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough",
+      "url": "https://careers.qualcomm.com/careers/job/446722197636?domain=qualcomm.com",
       "locations": [
-        "San Francisco, California, USA"
+        "Farnborough, United Kingdom"
+      ],
+      "city_tag": "UK (Other)",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-11-18",
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "company": "Cisco",
+      "title": "Software Engineer Data & AI PhD (Intern) - United States",
+      "url": "https://careers.cisco.com/global/en/job/2025611",
+      "locations": [
+        "Chicago, Illinois, United States of America",
+        "San Jose, California, United States of America",
+        "Santa Monica, California, United States of America"
       ],
       "city_tag": "SF Bay Area",
       "country": "us",
       "region": "AMER",
       "category": "Software",
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
-    },
-    {
-      "company": "Amazon",
-      "title": "Software Engineering Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
-      "locations": [
-        "San Francisco, California, USA"
-      ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
-    },
-    {
-      "company": "Amazon",
-      "title": "Software Engineering Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
-      "locations": [
-        "San Francisco, California, USA"
-      ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
-    },
-    {
-      "company": "Amazon",
-      "title": "Software Engineering Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern",
-      "locations": [
-        "San Francisco, California, USA"
-      ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
-    },
-    {
-      "company": "Amazon",
-      "title": "Software Engineering Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern",
-      "locations": [
-        "San Francisco, California, USA"
-      ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
-    },
-    {
-      "company": "Amazon",
-      "title": "Software Engineering Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
-      "locations": [
-        "San Francisco, California, USA"
-      ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Research Intern - AI System Architecture Modeling and Performance",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
-      "locations": [
-        "United States, Oregon, Hillsboro",
-        "United States, Washington, Redmond"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
+      "posted": "2026-12-01",
+      "first_seen": "2026-10-16",
+      "last_seen": "2026-12-06"
     }
-  ],
-  "reopened_jobs": []
+  ]
 }

@@ -2,7 +2,7 @@
 
 # 🇮🇳 India — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-05 08:29:25 IST** · 📌 **24** open verified internships
+> 🕐 Last updated: **2026-12-06 08:01:53 IST** · 📌 **24** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (70)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/) · [⚡ **REST API**](https://internscan.vercel.app/in/api/active.json)
@@ -39,8 +39,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Security Consultant Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6115382004) | Security | Bengaluru | 2026-11-27 | 2026-10-27 |
-| [SDE Intern - Frontend](https://job-boards.greenhouse.io/cloudsek/jobs/6200261004) ✨ | Software | Bengaluru | 2026-11-27 | 2026-11-28 |
-| [Customer Threat Advisor - Intern (Offensive)](https://job-boards.greenhouse.io/cloudsek/jobs/6272366004) ✨ | Security | Bengaluru | 2026-11-27 | 2026-11-28 |
+| [SDE Intern - Frontend](https://job-boards.greenhouse.io/cloudsek/jobs/6200261004) | Software | Bengaluru | 2026-11-27 | 2026-11-28 |
+| [Customer Threat Advisor - Intern (Offensive)](https://job-boards.greenhouse.io/cloudsek/jobs/6272366004) | Security | Bengaluru | 2026-11-27 | 2026-11-28 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 

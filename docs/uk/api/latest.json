@@ -1,10 +1,26 @@
 {
   "version": "2.0.0",
   "country": "uk",
-  "updated_at": "2026-12-05T02:59:25Z",
+  "updated_at": "2026-12-06T02:31:53Z",
   "new_count": 0,
-  "reopened_count": 0,
-  "total_active": 47,
+  "reopened_count": 1,
+  "total_active": 48,
   "new_jobs": [],
-  "reopened_jobs": []
+  "reopened_jobs": [
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough",
+      "url": "https://careers.qualcomm.com/careers/job/446722197636?domain=qualcomm.com",
+      "locations": [
+        "Farnborough, United Kingdom"
+      ],
+      "city_tag": "UK (Other)",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-11-18",
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-12-06"
+    }
+  ]
 }

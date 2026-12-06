@@ -2,13 +2,13 @@
 
 # 🇮🇳 India — Tracked Employers & ATS Coverage
 
-> 🕐 Last updated: **2026-12-05 08:29:25 IST**
+> 🕐 Last updated: **2026-12-06 08:01:53 IST**
 
 [💼 **View Active Openings (jobs.md)**](jobs.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/)
 
 This registry tracks employer coverage, ATS integrations, fallback adapters, and campus recruitment policies for **India**.
 
-## 🟢 Directly Scraped Employers (45)
+## 🟢 Directly Scraped Employers (46)
 
 Official careers portals synced automatically via direct API adapters (Workday, Greenhouse, Lever, SmartRecruiters, Oracle HCM, Eightfold, custom APIs):
 
@@ -49,6 +49,7 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - Qualcomm
 - Razorpay
 - Rubrik
+- Salesforce
 - ServiceNow
 - Snowflake
 - Stripe
