@@ -1,72 +1,25 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-06T02:31:53Z",
+  "updated_at": "2026-12-07T02:45:55Z",
   "new_count": 0,
-  "reopened_count": 4,
-  "total_active": 677,
+  "reopened_count": 1,
+  "total_active": 678,
   "new_jobs": [],
   "reopened_jobs": [
     {
       "company": "Qualcomm",
-      "title": "FY27 Intern - Digital Design Engineering Intern - Canada (16 months)",
-      "url": "https://careers.qualcomm.com/careers/job/446722005254?domain=qualcomm.com",
+      "title": "FY27 Intern - Telemetry Firmware, Driver and Tools Developer Internship - Canada (16 months)",
+      "url": "https://careers.qualcomm.com/careers/job/446721989047?domain=qualcomm.com",
       "locations": [
-        "Toronto, Ontario, Canada"
+        "Markham, Ontario, Canada"
       ],
-      "city_tag": "Toronto",
+      "city_tag": "Canada (Other)",
       "country": "ca",
       "region": "AMER",
-      "category": "Software",
-      "posted": "2026-11-06",
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-12-06"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - Multimedia R&D Intern – Video & AI - 6 months, Stockholm (Bromma) - Sweden",
-      "url": "https://careers.qualcomm.com/careers/job/446722110729?domain=qualcomm.com",
-      "locations": [
-        "Stockholm, Sweden"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-11-13",
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-12-06"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough",
-      "url": "https://careers.qualcomm.com/careers/job/446722197636?domain=qualcomm.com",
-      "locations": [
-        "Farnborough, United Kingdom"
-      ],
-      "city_tag": "UK (Other)",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-11-18",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-06"
-    },
-    {
-      "company": "Cisco",
-      "title": "Software Engineer Data & AI PhD (Intern) - United States",
-      "url": "https://careers.cisco.com/global/en/job/2025611",
-      "locations": [
-        "Chicago, Illinois, United States of America",
-        "San Jose, California, United States of America",
-        "Santa Monica, California, United States of America"
-      ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-01",
-      "first_seen": "2026-10-16",
-      "last_seen": "2026-12-06"
+      "category": "Backend/Infra",
+      "posted": "2026-11-05",
+      "first_seen": "2026-11-06",
+      "last_seen": "2026-12-07"
     }
   ]
 }

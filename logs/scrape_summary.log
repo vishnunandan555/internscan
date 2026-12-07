@@ -1,20 +1,16 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-06 02:30:45 UTC
+SCRAPE RUN SUMMARY — 2026-12-07 02:44:43 UTC
 ========================================================================
-Runtime:            68.0 seconds
+Runtime:            72.0 seconds
 Companies Scraped:  65 total
-  - Succeeded:      46
-  - Failed:         19
-Active India Roles: 535
+  - Succeeded:      47
+  - Failed:         18
+Active India Roles: 536
 Changes Detected:
   - New Additions:  +0
-  - Closed Roles:   -2
-  - Reopened Roles: ~4
+  - Closed Roles:   -0
+  - Reopened Roles: ~1
 ------------------------------------------------------------------------
-
-[INTERNSHIPS CLOSED]
-  - Microsoft — Electrical Engineering INTERN (PhD) (Seattle)
-  - Qualcomm — FY27 Intern - Telemetry Firmware, Driver and Tools Developer Internship - Canada (16 months) (Canada (Other))
 
 [FAILED SCRAPERS]
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
@@ -31,7 +27,6 @@ Changes Detected:
   × Palo Alto Networks: request failed after 3 attempts: POST https://paloaltonetworks.wd5.myworkdayjobs
   × PayPal: request failed after 3 attempts: POST https://paypal.wd1.myworkdayjobs.com/wday/
   × Red Hat: request failed after 3 attempts: POST https://redhat.wd5.myworkdayjobs.com/wday/
-  × Target: request failed after 3 attempts: POST https://target.wd5.myworkdayjobs.com/wday/
   × Visa: request failed after 3 attempts: POST https://visa.wd5.myworkdayjobs.com/wday/cx
   × Walmart Global Tech: request failed after 3 attempts: POST https://walmart.wd504.myworkdayjobs.com/wd
   × Wells Fargo: request failed after 3 attempts: POST https://wf.wd1.myworkdayjobs.com/wday/cxs/

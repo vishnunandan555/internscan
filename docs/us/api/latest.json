@@ -1,28 +1,10 @@
 {
   "version": "2.0.0",
   "country": "us",
-  "updated_at": "2026-12-06T02:31:53Z",
+  "updated_at": "2026-12-07T02:45:55Z",
   "new_count": 0,
-  "reopened_count": 1,
+  "reopened_count": 0,
   "total_active": 419,
   "new_jobs": [],
-  "reopened_jobs": [
-    {
-      "company": "Cisco",
-      "title": "Software Engineer Data & AI PhD (Intern) - United States",
-      "url": "https://careers.cisco.com/global/en/job/2025611",
-      "locations": [
-        "Chicago, Illinois, United States of America",
-        "San Jose, California, United States of America",
-        "Santa Monica, California, United States of America"
-      ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-01",
-      "first_seen": "2026-10-16",
-      "last_seen": "2026-12-06"
-    }
-  ]
+  "reopened_jobs": []
 }
