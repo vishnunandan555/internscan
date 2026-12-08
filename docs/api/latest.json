@@ -1,25 +1,161 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-07T02:45:55Z",
-  "new_count": 0,
-  "reopened_count": 1,
-  "total_active": 678,
-  "new_jobs": [],
-  "reopened_jobs": [
+  "updated_at": "2026-12-08T07:12:22Z",
+  "new_count": 10,
+  "reopened_count": 0,
+  "total_active": 671,
+  "new_jobs": [
     {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - Telemetry Firmware, Driver and Tools Developer Internship - Canada (16 months)",
-      "url": "https://careers.qualcomm.com/careers/job/446721989047?domain=qualcomm.com",
+      "company": "Apple",
+      "title": "Internship - Character Animation with Neural Networks",
+      "url": "https://jobs.apple.com/en-us/details/200697249/internship-character-animation-with-neural-networks",
       "locations": [
-        "Markham, Ontario, Canada"
+        "London"
       ],
-      "city_tag": "Canada (Other)",
-      "country": "ca",
+      "city_tag": "London",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Backend/Infra",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "Apple",
+      "title": "Internship - Applied Machine Learning - Developer Publications Intelligence",
+      "url": "https://jobs.apple.com/en-us/details/200698078/internship-applied-machine-learning-developer-publications-intelligence",
+      "locations": [
+        "London"
+      ],
+      "city_tag": "London",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "AMD",
+      "title": "AI Engineer Intern (Life Sciences)",
+      "url": "https://careers.amd.com/careers-home/jobs/105267",
+      "locations": [
+        "Helsinki, Finland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "AMD",
+      "title": "Physical AI Research Intern",
+      "url": "https://careers.amd.com/careers-home/jobs/104838",
+      "locations": [
+        "Helsinki, Finland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "HPE",
+      "title": "Systems Engineering Intern",
+      "url": "https://careers.hpe.com/us/en/job/1213649",
+      "locations": [
+        "Houston, Texas, 77070",
+        "Houston, Texas, United States of America"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "locations": [
+        "United States, Washington, Redmond"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "Nokia",
+      "title": "Optics Mfg Industrial Engineering Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "Nokia",
+      "title": "Passive Optical Network Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42544",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
       "region": "AMER",
       "category": "Backend/Infra",
-      "posted": "2026-11-05",
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-12-07"
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "Nokia",
+      "title": "Bell Labs Platform & ASIC Research Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Backend/Infra",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "Meta",
+      "title": "Embodied AI Intern, Advanced Manufacturing (Reality Labs)",
+      "url": "https://www.metacareers.com/jobs/1788979895518004",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
     }
-  ]
+  ],
+  "reopened_jobs": []
 }

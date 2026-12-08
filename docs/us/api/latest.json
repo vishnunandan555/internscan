@@ -1,10 +1,102 @@
 {
   "version": "2.0.0",
   "country": "us",
-  "updated_at": "2026-12-07T02:45:55Z",
-  "new_count": 0,
+  "updated_at": "2026-12-08T07:12:22Z",
+  "new_count": 6,
   "reopened_count": 0,
-  "total_active": 419,
-  "new_jobs": [],
+  "total_active": 422,
+  "new_jobs": [
+    {
+      "company": "HPE",
+      "title": "Systems Engineering Intern",
+      "url": "https://careers.hpe.com/us/en/job/1213649",
+      "locations": [
+        "Houston, Texas, 77070",
+        "Houston, Texas, United States of America"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "locations": [
+        "United States, Washington, Redmond"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "Nokia",
+      "title": "Optics Mfg Industrial Engineering Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "Nokia",
+      "title": "Passive Optical Network Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42544",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Backend/Infra",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "Nokia",
+      "title": "Bell Labs Platform & ASIC Research Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Backend/Infra",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "Meta",
+      "title": "Embodied AI Intern, Advanced Manufacturing (Reality Labs)",
+      "url": "https://www.metacareers.com/jobs/1788979895518004",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    }
+  ],
   "reopened_jobs": []
 }

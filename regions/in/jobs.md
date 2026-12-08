@@ -2,24 +2,24 @@
 
 # 🇮🇳 India — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-07 08:15:55 IST** · 📌 **24** open verified internships
+> 🕐 Last updated: **2026-12-08 12:42:22 IST** · 📌 **22** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (70)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/) · [⚡ **REST API**](https://internscan.vercel.app/in/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **India**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (24)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (22)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
 | Company | Open Internships in India |
 |---|:---:|
-| [CloudSEK](#cloudsek) | **3** |
+| [CloudSEK](#cloudsek) | **2** |
 | [Discover Dollar](#discover-dollar) | **4** |
 | [Google](#google) | **2** |
 | [HPE](#hpe) | **2** |
-| [HackerRank](#hackerrank) | **2** |
+| [HackerRank](#hackerrank) | **1** |
 | [Meta](#meta) | **3** |
 | [Microsoft](#microsoft) | **3** |
 | [NVIDIA](#nvidia) | **1** |
@@ -39,7 +39,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Security Consultant Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6115382004) | Security | Bengaluru | 2026-11-27 | 2026-10-27 |
-| [SDE Intern - Frontend](https://job-boards.greenhouse.io/cloudsek/jobs/6200261004) | Software | Bengaluru | 2026-11-27 | 2026-11-28 |
 | [Customer Threat Advisor - Intern (Offensive)](https://job-boards.greenhouse.io/cloudsek/jobs/6272366004) | Security | Bengaluru | 2026-11-27 | 2026-11-28 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
@@ -78,7 +77,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [AI Researcher Intern](https://job-boards.greenhouse.io/hackerrank/jobs/8281055) | AI/ML | Bengaluru | 2026-11-11 | 2026-10-29 |
-| [Software Development Engineer Intern](https://job-boards.greenhouse.io/hackerrank/jobs/8229735) | Software | Bengaluru | 2026-10-15 | 2026-10-27 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 

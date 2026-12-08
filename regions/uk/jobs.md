@@ -2,7 +2,7 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-07 08:15:55 IST** · 📌 **48** open verified internships
+> 🕐 Last updated: **2026-12-08 12:42:22 IST** · 📌 **48** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
@@ -17,16 +17,16 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|:---:|
 | [Adobe](#adobe) | **1** |
 | [Amazon](#amazon) | **10** |
-| [Apple](#apple) | **2** |
+| [Apple](#apple) | **4** |
 | [Barclays](#barclays) | **2** |
 | [Cisco](#cisco) | **1** |
 | [Databricks](#databricks) | **1** |
 | [Google](#google) | **3** |
-| [HPE](#hpe) | **4** |
+| [HPE](#hpe) | **3** |
 | [JPMorgan Chase](#jpmorgan-chase) | **1** |
 | [Meta](#meta) | **10** |
 | [Microsoft](#microsoft) | **4** |
-| [Qualcomm](#qualcomm) | **5** |
+| [Qualcomm](#qualcomm) | **4** |
 | [Stripe](#stripe) | **1** |
 | [Visa](#visa) | **3** |
 
@@ -65,6 +65,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [Internship - Character Animation with Neural Networks](https://jobs.apple.com/en-us/details/200697249/internship-character-animation-with-neural-networks) ✨ | Backend/Infra | London | 2026-12-07 | 2026-12-08 |
+| [Internship - Applied Machine Learning - Developer Publications Intelligence](https://jobs.apple.com/en-us/details/200698078/internship-applied-machine-learning-developer-publications-intelligence) ✨ | AI/ML | London | 2026-12-07 | 2026-12-08 |
 | [Virtualization Software Engineering Internship, CoreOS](https://jobs.apple.com/en-us/details/200694316/virtualization-software-engineering-internship-coreos) | Backend/Infra | London | 2026-11-10 | 2026-11-11 |
 | [Internship - Compiler Engineering](https://jobs.apple.com/en-us/details/200690664/internship-compiler-engineering) ✨ | Backend/Infra | London | 2026-10-22 | 2026-12-02 |
 
@@ -109,7 +111,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Technical Project Management Intern - Unstructured Storage](https://careers.hpe.com/us/en/job/1216186) | Backend/Infra | Winnersh, Berkshire | 2026-11-26 | 2026-11-27 |
 | [Business Cloud Intern](https://careers.hpe.com/us/en/job/1216748) | Backend/Infra | Winnersh, Berkshire | 2026-11-18 | 2026-11-19 |
 | [Sales Programmes Intern - High Performance Computing & AI](https://careers.hpe.com/us/en/job/1216776) | AI/ML | Winnersh, Berkshire | 2026-11-13 | 2026-11-14 |
 | [Networking Intern - Placement Year](https://careers.hpe.com/us/en/job/1216282) | Backend/Infra | Winnersh | 2026-10-28 | 2026-10-16 |
@@ -156,7 +157,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [FY27 Intern -  GPU Compiler - 3 months, Cambridge](https://careers.qualcomm.com/careers/job/446722152489?domain=qualcomm.com) | Backend/Infra | Cambridge / Oxford | 2026-11-24 | 2026-11-17 |
 | [FY27 Intern - Software - Systems Engineering Team (Data Center Group)- 6 months, Cambridge](https://careers.qualcomm.com/careers/job/446722247294?domain=qualcomm.com) | Software | Cambridge / Oxford | 2026-11-20 | 2026-11-21 |
 | [FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough](https://careers.qualcomm.com/careers/job/446722197636?domain=qualcomm.com) | Software | Farnborough | 2026-11-18 | 2026-11-19 |
 | [FY27 Intern - Engineering Internship - 3 months, Farnborough](https://careers.qualcomm.com/careers/job/446722197770?domain=qualcomm.com) | Software | Farnborough | 2026-11-18 | 2026-11-19 |

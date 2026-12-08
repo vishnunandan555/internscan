@@ -1,10 +1,41 @@
 {
   "version": "2.0.0",
   "country": "uk",
-  "updated_at": "2026-12-07T02:45:55Z",
-  "new_count": 0,
+  "updated_at": "2026-12-08T07:12:22Z",
+  "new_count": 2,
   "reopened_count": 0,
   "total_active": 48,
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "Apple",
+      "title": "Internship - Character Animation with Neural Networks",
+      "url": "https://jobs.apple.com/en-us/details/200697249/internship-character-animation-with-neural-networks",
+      "locations": [
+        "London"
+      ],
+      "city_tag": "London",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Backend/Infra",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "company": "Apple",
+      "title": "Internship - Applied Machine Learning - Developer Publications Intelligence",
+      "url": "https://jobs.apple.com/en-us/details/200698078/internship-applied-machine-learning-developer-publications-intelligence",
+      "locations": [
+        "London"
+      ],
+      "city_tag": "London",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    }
+  ],
   "reopened_jobs": []
 }

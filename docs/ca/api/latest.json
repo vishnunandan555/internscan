@@ -1,26 +1,10 @@
 {
   "version": "2.0.0",
   "country": "ca",
-  "updated_at": "2026-12-07T02:45:55Z",
+  "updated_at": "2026-12-08T07:12:22Z",
   "new_count": 0,
-  "reopened_count": 1,
-  "total_active": 44,
+  "reopened_count": 0,
+  "total_active": 38,
   "new_jobs": [],
-  "reopened_jobs": [
-    {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - Telemetry Firmware, Driver and Tools Developer Internship - Canada (16 months)",
-      "url": "https://careers.qualcomm.com/careers/job/446721989047?domain=qualcomm.com",
-      "locations": [
-        "Markham, Ontario, Canada"
-      ],
-      "city_tag": "Canada (Other)",
-      "country": "ca",
-      "region": "AMER",
-      "category": "Backend/Infra",
-      "posted": "2026-11-05",
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-12-07"
-    }
-  ]
+  "reopened_jobs": []
 }

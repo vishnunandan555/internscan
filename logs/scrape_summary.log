@@ -1,16 +1,57 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-07 02:44:43 UTC
+SCRAPE RUN SUMMARY — 2026-12-08 07:11:17 UTC
 ========================================================================
-Runtime:            72.0 seconds
+Runtime:            65.1 seconds
 Companies Scraped:  65 total
-  - Succeeded:      47
-  - Failed:         18
-Active India Roles: 536
+  - Succeeded:      46
+  - Failed:         19
+Active India Roles: 539
 Changes Detected:
-  - New Additions:  +0
-  - Closed Roles:   -0
-  - Reopened Roles: ~1
+  - New Additions:  +10
+  - Closed Roles:   -17
+  - Reopened Roles: ~0
 ------------------------------------------------------------------------
+
+[NEW INTERNSHIPS ADDED]
+  + Apple — Internship - Character Animation with Neural Networks (London) [Backend/Infra]
+    Apply: https://jobs.apple.com/en-us/details/200697249/internship-character-animation-with-neural-networks
+  + Apple — Internship - Applied Machine Learning - Developer Publications Intelligence (London) [AI/ML]
+    Apply: https://jobs.apple.com/en-us/details/200698078/internship-applied-machine-learning-developer-publications-intelligence
+  + AMD — AI Engineer Intern (Life Sciences) (Europe (Other)) [AI/ML]
+    Apply: https://careers.amd.com/careers-home/jobs/105267
+  + AMD — Physical AI Research Intern (Europe (Other)) [AI/ML]
+    Apply: https://careers.amd.com/careers-home/jobs/104838
+  + HPE — Systems Engineering Intern (US (Other)) [Software]
+    Apply: https://careers.hpe.com/us/en/job/1213649
+  + Microsoft — Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA (Seattle) [Software]
+    Apply: https://apply.careers.microsoft.com/careers/job/1970393557114913
+  + Nokia — Optics Mfg Industrial Engineering Intern (US (Other)) [Software]
+    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619
+  + Nokia — Passive Optical Network Intern (US (Other)) [Backend/Infra]
+    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42544
+  + Nokia — Bell Labs Platform & ASIC Research Intern (US (Other)) [Backend/Infra]
+    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797
+  + Meta — Embodied AI Intern, Advanced Manufacturing (Reality Labs) (Seattle) [AI/ML]
+    Apply: https://www.metacareers.com/jobs/1788979895518004
+
+[INTERNSHIPS CLOSED]
+  - Apple — Software Engineering Intern, Creativity Apps - Copenhagen, Denmark (Europe (Other))
+  - Cisco — Hardware Engineer I (Intern) - United States (SF Bay Area)
+  - CloudSEK — SDE Intern - Frontend (Bengaluru)
+  - HackerRank — Software Development Engineer Intern (Bengaluru)
+  - HPE — Technical Project Management Intern - Unstructured Storage (UK (Other))
+  - Meta — Research Scientist Intern, Synthetic Data for Computer Use Agents (PhD) (SF Bay Area)
+  - Meta — Software Engineer Intern, Systems and Infrastructure (PhD) (Seattle)
+  - Qualcomm — FY27 Intern - Engineering Internship 2027 - 6 months, Cork (Europe (Other))
+  - Qualcomm — FY27 Intern - Software Engineering Internship 2027 - 6 months, Cork (Europe (Other))
+  - Qualcomm — FY27 IT Cloud Engineering Intern - Cork 8 months (Europe (Other))
+  - Qualcomm — FY27 Intern - PAL Firmware Development Internship - Canada (16 months) (Canada (Other))
+  - Qualcomm — FY27 Intern - QDSP Hardware Physical Design Internship - Canada (12 or 16 months) (Canada (Other))
+  - Qualcomm — FY27 Intern - Deep Learning Research Internship - Canada (4 Months) (Canada (Other))
+  - Qualcomm — FY27 Intern - Camera Design Engineering Internship - Canada (12 or 16 months) (Vancouver)
+  - Qualcomm — FY27 Intern - Deep Learning Research Internship - Canada (4 Months) (Canada (Other))
+  - Qualcomm — FY27 Intern - Qualcomm SoC Engineering Internship - Canada (16 months) (Canada (Other))
+  - Qualcomm — FY27 Intern -  GPU Compiler - 3 months, Cambridge (Cambridge / Oxford)
 
 [FAILED SCRAPERS]
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
@@ -27,6 +68,7 @@ Changes Detected:
   × Palo Alto Networks: request failed after 3 attempts: POST https://paloaltonetworks.wd5.myworkdayjobs
   × PayPal: request failed after 3 attempts: POST https://paypal.wd1.myworkdayjobs.com/wday/
   × Red Hat: request failed after 3 attempts: POST https://redhat.wd5.myworkdayjobs.com/wday/
+  × Target: request failed after 3 attempts: POST https://target.wd5.myworkdayjobs.com/wday/
   × Visa: request failed after 3 attempts: POST https://visa.wd5.myworkdayjobs.com/wday/cx
   × Walmart Global Tech: request failed after 3 attempts: POST https://walmart.wd504.myworkdayjobs.com/wd
   × Wells Fargo: request failed after 3 attempts: POST https://wf.wd1.myworkdayjobs.com/wday/cxs/
