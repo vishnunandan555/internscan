@@ -1,161 +1,357 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-08T07:12:22Z",
-  "new_count": 10,
-  "reopened_count": 0,
-  "total_active": 671,
+  "updated_at": "2026-12-09T05:59:34Z",
+  "new_count": 16,
+  "reopened_count": 7,
+  "total_active": 687,
   "new_jobs": [
     {
-      "company": "Apple",
-      "title": "Internship - Character Animation with Neural Networks",
-      "url": "https://jobs.apple.com/en-us/details/200697249/internship-character-animation-with-neural-networks",
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork",
+      "url": "https://careers.qualcomm.com/careers/job/446722561204?domain=qualcomm.com",
       "locations": [
-        "London"
-      ],
-      "city_tag": "London",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "Backend/Infra",
-      "posted": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
-    },
-    {
-      "company": "Apple",
-      "title": "Internship - Applied Machine Learning - Developer Publications Intelligence",
-      "url": "https://jobs.apple.com/en-us/details/200698078/internship-applied-machine-learning-developer-publications-intelligence",
-      "locations": [
-        "London"
-      ],
-      "city_tag": "London",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
-    },
-    {
-      "company": "AMD",
-      "title": "AI Engineer Intern (Life Sciences)",
-      "url": "https://careers.amd.com/careers-home/jobs/105267",
-      "locations": [
-        "Helsinki, Finland"
+        "Cork, Ireland"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
+      "category": "Software",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
     },
     {
-      "company": "AMD",
-      "title": "Physical AI Research Intern",
-      "url": "https://careers.amd.com/careers-home/jobs/104838",
+      "company": "Amazon",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10622151/software-engineering-intern",
       "locations": [
-        "Helsinki, Finland"
+        "San Francisco, California, USA"
       ],
-      "city_tag": "Europe (Other)",
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Amazon",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Amazon",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Amazon",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Amazon",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Amazon",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10622150/software-engineering-intern",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Amazon",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern",
+      "locations": [
+        "San Francisco, California, USA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Amazon",
+      "title": "Hardware Development Intern, RIVR",
+      "url": "https://www.amazon.jobs/en/jobs/10623039/hardware-development-intern-rivr",
+      "locations": [
+        "Zurich, Zurich, CHE"
+      ],
+      "city_tag": "Zurich",
       "country": "eu",
       "region": "EMEA",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Amazon",
+      "title": "Hardware Development Intern, RIVR",
+      "url": "https://www.amazon.jobs/en/jobs/10623038/hardware-development-intern-rivr",
+      "locations": [
+        "Zurich, Zurich, CHE"
+      ],
+      "city_tag": "Zurich",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Amazon",
+      "title": "Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
+      "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
+      "locations": [
+        "Seattle, Washington, USA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
     },
     {
       "company": "HPE",
-      "title": "Systems Engineering Intern",
-      "url": "https://careers.hpe.com/us/en/job/1213649",
+      "title": "Supply Planning & Analytics Intern",
+      "url": "https://careers.hpe.com/us/en/job/1213085",
       "locations": [
-        "Houston, Texas, 77070",
-        "Houston, Texas, United States of America"
+        "Sunnyvale, California, 94089",
+        "Sunnyvale, California, United States of America"
       ],
-      "city_tag": "US (Other)",
+      "city_tag": "SF Bay Area",
       "country": "us",
       "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-      "locations": [
-        "United States, Washington, Redmond"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
-    },
-    {
-      "company": "Nokia",
-      "title": "Optics Mfg Industrial Engineering Intern",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619",
-      "locations": [
-        "United States"
-      ],
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
-    },
-    {
-      "company": "Nokia",
-      "title": "Passive Optical Network Intern",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42544",
-      "locations": [
-        "United States"
-      ],
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "category": "Backend/Infra",
-      "posted": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
-    },
-    {
-      "company": "Nokia",
-      "title": "Bell Labs Platform & ASIC Research Intern",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797",
-      "locations": [
-        "United States"
-      ],
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "category": "Backend/Infra",
-      "posted": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
+      "category": "Data",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
     },
     {
       "company": "Meta",
-      "title": "Embodied AI Intern, Advanced Manufacturing (Reality Labs)",
-      "url": "https://www.metacareers.com/jobs/1788979895518004",
+      "title": "Research Scientist Intern, Eye Tracking and Health (PhD)",
+      "url": "https://www.metacareers.com/jobs/2406739783423460",
       "locations": [
-        "Seattle, WA"
+        "Redmond, WA"
       ],
       "city_tag": "Seattle",
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Scientist Intern, Soft Materials for Robotic Skins and Wearables (PhD)",
+      "url": "https://www.metacareers.com/jobs/1881544286327829",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Scientist Intern, Exocentric-to-Egocentric Video Generation (PhD)",
+      "url": "https://www.metacareers.com/jobs/1700962954937243",
+      "locations": [
+        "Burlingame, CA"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "MongoDB",
+      "title": "2027 - AI and People Transformation Intern, NYC",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+      "locations": [
+        "New York City"
+      ],
+      "city_tag": "New York",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
     }
   ],
-  "reopened_jobs": []
+  "reopened_jobs": [
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Engineering Internship 2027 - 6 months, Cork",
+      "url": "https://careers.qualcomm.com/careers/job/446718345493?domain=qualcomm.com",
+      "locations": [
+        "Cork, Ireland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-11-09",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - PAL Firmware Development Internship - Canada (16 months)",
+      "url": "https://careers.qualcomm.com/careers/job/446721229661?domain=qualcomm.com",
+      "locations": [
+        "Markham, Ontario, Canada"
+      ],
+      "city_tag": "Canada (Other)",
+      "country": "ca",
+      "region": "AMER",
+      "category": "Backend/Infra",
+      "posted": "2026-09-23",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Qualcomm SoC Engineering Internship - Canada (16 months)",
+      "url": "https://careers.qualcomm.com/careers/job/446721914045?domain=qualcomm.com",
+      "locations": [
+        "Markham, Ontario, Canada"
+      ],
+      "city_tag": "Canada (Other)",
+      "country": "ca",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-11-02",
+      "first_seen": "2026-11-03",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Deep Learning Research Internship - Canada (4 Months)",
+      "url": "https://careers.qualcomm.com/careers/job/446721913898?domain=qualcomm.com",
+      "locations": [
+        "Markham, Ontario, Canada"
+      ],
+      "city_tag": "Canada (Other)",
+      "country": "ca",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-11-02",
+      "first_seen": "2026-11-03",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern -  GPU Compiler - 3 months, Cambridge",
+      "url": "https://careers.qualcomm.com/careers/job/446722152489?domain=qualcomm.com",
+      "locations": [
+        "Cambridge, United Kingdom"
+      ],
+      "city_tag": "Cambridge / Oxford",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Backend/Infra",
+      "posted": "2026-11-24",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Software Engineering Internship 2027 - 6 months, Cork",
+      "url": "https://careers.qualcomm.com/careers/job/446718630683?domain=qualcomm.com",
+      "locations": [
+        "Cork, Ireland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-11-19",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 IT Cloud Engineering Intern - Cork 8 months",
+      "url": "https://careers.qualcomm.com/careers/job/446720699932?domain=qualcomm.com",
+      "locations": [
+        "Cork, Ireland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Backend/Infra",
+      "posted": "2026-08-24",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-09"
+    }
+  ]
 }

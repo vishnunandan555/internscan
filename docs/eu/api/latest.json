@@ -1,41 +1,102 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-08T07:12:22Z",
-  "new_count": 2,
-  "reopened_count": 0,
-  "total_active": 140,
+  "updated_at": "2026-12-09T05:59:34Z",
+  "new_count": 3,
+  "reopened_count": 3,
+  "total_active": 145,
   "new_jobs": [
     {
-      "company": "AMD",
-      "title": "AI Engineer Intern (Life Sciences)",
-      "url": "https://careers.amd.com/careers-home/jobs/105267",
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork",
+      "url": "https://careers.qualcomm.com/careers/job/446722561204?domain=qualcomm.com",
       "locations": [
-        "Helsinki, Finland"
+        "Cork, Ireland"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
+      "category": "Software",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
     },
     {
-      "company": "AMD",
-      "title": "Physical AI Research Intern",
-      "url": "https://careers.amd.com/careers-home/jobs/104838",
+      "company": "Amazon",
+      "title": "Hardware Development Intern, RIVR",
+      "url": "https://www.amazon.jobs/en/jobs/10623039/hardware-development-intern-rivr",
       "locations": [
-        "Helsinki, Finland"
+        "Zurich, Zurich, CHE"
+      ],
+      "city_tag": "Zurich",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Amazon",
+      "title": "Hardware Development Intern, RIVR",
+      "url": "https://www.amazon.jobs/en/jobs/10623038/hardware-development-intern-rivr",
+      "locations": [
+        "Zurich, Zurich, CHE"
+      ],
+      "city_tag": "Zurich",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    }
+  ],
+  "reopened_jobs": [
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Engineering Internship 2027 - 6 months, Cork",
+      "url": "https://careers.qualcomm.com/careers/job/446718345493?domain=qualcomm.com",
+      "locations": [
+        "Cork, Ireland"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
+      "category": "Software",
+      "posted": "2026-11-09",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Software Engineering Internship 2027 - 6 months, Cork",
+      "url": "https://careers.qualcomm.com/careers/job/446718630683?domain=qualcomm.com",
+      "locations": [
+        "Cork, Ireland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-11-19",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 IT Cloud Engineering Intern - Cork 8 months",
+      "url": "https://careers.qualcomm.com/careers/job/446720699932?domain=qualcomm.com",
+      "locations": [
+        "Cork, Ireland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Backend/Infra",
+      "posted": "2026-08-24",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-09"
     }
-  ],
-  "reopened_jobs": []
+  ]
 }

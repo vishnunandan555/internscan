@@ -2,7 +2,7 @@
 
 # 🇮🇳 India — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-08 12:42:22 IST** · 📌 **22** open verified internships
+> 🕐 Last updated: **2026-12-09 11:29:34 IST** · 📌 **22** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (70)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/) · [⚡ **REST API**](https://internscan.vercel.app/in/api/active.json)
@@ -94,7 +94,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Software Engineer Apprenticeship](https://apply.careers.microsoft.com/careers/job/1970393557022190) ✨ | Software | Multiple Locations | 2026-11-23 | 2026-12-01 |
+| [Software Engineer Apprenticeship](https://apply.careers.microsoft.com/careers/job/1970393557022190) | Software | Multiple Locations | 2026-11-23 | 2026-12-01 |
 | [Applied Sciences INTERN](https://apply.careers.microsoft.com/careers/job/1970393556917519) | AI/ML | Multiple Locations | 2026-11-23 | 2026-10-27 |
 | [Security Research INTERN](https://apply.careers.microsoft.com/careers/job/1970393557043380) | Security | Multiple Locations | 2026-10-23 | 2026-10-23 |
 

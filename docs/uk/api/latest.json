@@ -1,41 +1,26 @@
 {
   "version": "2.0.0",
   "country": "uk",
-  "updated_at": "2026-12-08T07:12:22Z",
-  "new_count": 2,
-  "reopened_count": 0,
-  "total_active": 48,
-  "new_jobs": [
+  "updated_at": "2026-12-09T05:59:34Z",
+  "new_count": 0,
+  "reopened_count": 1,
+  "total_active": 49,
+  "new_jobs": [],
+  "reopened_jobs": [
     {
-      "company": "Apple",
-      "title": "Internship - Character Animation with Neural Networks",
-      "url": "https://jobs.apple.com/en-us/details/200697249/internship-character-animation-with-neural-networks",
+      "company": "Qualcomm",
+      "title": "FY27 Intern -  GPU Compiler - 3 months, Cambridge",
+      "url": "https://careers.qualcomm.com/careers/job/446722152489?domain=qualcomm.com",
       "locations": [
-        "London"
+        "Cambridge, United Kingdom"
       ],
-      "city_tag": "London",
+      "city_tag": "Cambridge / Oxford",
       "country": "uk",
       "region": "EMEA",
       "category": "Backend/Infra",
-      "posted": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
-    },
-    {
-      "company": "Apple",
-      "title": "Internship - Applied Machine Learning - Developer Publications Intelligence",
-      "url": "https://jobs.apple.com/en-us/details/200698078/internship-applied-machine-learning-developer-publications-intelligence",
-      "locations": [
-        "London"
-      ],
-      "city_tag": "London",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
+      "posted": "2026-11-24",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-09"
     }
-  ],
-  "reopened_jobs": []
+  ]
 }
