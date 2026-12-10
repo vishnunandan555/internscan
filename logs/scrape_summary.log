@@ -1,59 +1,43 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-09 05:58:14 UTC
+SCRAPE RUN SUMMARY — 2026-12-10 09:50:56 UTC
 ========================================================================
-Runtime:            80.2 seconds
+Runtime:            69.6 seconds
 Companies Scraped:  65 total
-  - Succeeded:      45
-  - Failed:         20
-Active India Roles: 542
+  - Succeeded:      47
+  - Failed:         18
+Active India Roles: 551
 Changes Detected:
-  - New Additions:  +16
-  - Closed Roles:   -7
-  - Reopened Roles: ~7
+  - New Additions:  +9
+  - Closed Roles:   -5
+  - Reopened Roles: ~2
 ------------------------------------------------------------------------
 
 [NEW INTERNSHIPS ADDED]
-  + Qualcomm — FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork (Europe (Other)) [Software]
-    Apply: https://careers.qualcomm.com/careers/job/446722561204?domain=qualcomm.com
-  + Amazon — Software Engineering Intern (SF Bay Area) [Software]
-    Apply: https://www.amazon.jobs/en/jobs/10622151/software-engineering-intern
-  + Amazon — Software Engineering Intern (SF Bay Area) [Software]
-    Apply: https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern
-  + Amazon — Software Engineering Intern (SF Bay Area) [Software]
-    Apply: https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern
-  + Amazon — Software Engineering Intern (SF Bay Area) [Software]
-    Apply: https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern
-  + Amazon — Software Engineering Intern (SF Bay Area) [Software]
-    Apply: https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern
-  + Amazon — Software Engineering Intern (SF Bay Area) [Software]
-    Apply: https://www.amazon.jobs/en/jobs/10622150/software-engineering-intern
-  + Amazon — Software Engineering Intern (SF Bay Area) [Software]
-    Apply: https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern
-  + Amazon — Hardware Development Intern, RIVR (Zurich) [Hardware/Silicon]
-    Apply: https://www.amazon.jobs/en/jobs/10623039/hardware-development-intern-rivr
-  + Amazon — Hardware Development Intern, RIVR (Zurich) [Hardware/Silicon]
-    Apply: https://www.amazon.jobs/en/jobs/10623038/hardware-development-intern-rivr
-  + Amazon — Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev (Seattle) [AI/ML]
-    Apply: https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev
-  + HPE — Supply Planning & Analytics Intern (SF Bay Area) [Data]
-    Apply: https://careers.hpe.com/us/en/job/1213085
-  + Meta — Research Scientist Intern, Eye Tracking and Health (PhD) (Seattle) [AI/ML]
-    Apply: https://www.metacareers.com/jobs/2406739783423460
-  + Meta — Research Scientist Intern, Soft Materials for Robotic Skins and Wearables (PhD) (Seattle) [AI/ML]
-    Apply: https://www.metacareers.com/jobs/1881544286327829
-  + Meta — Research Scientist Intern, Exocentric-to-Egocentric Video Generation (PhD) (US (Other)) [AI/ML]
-    Apply: https://www.metacareers.com/jobs/1700962954937243
-  + MongoDB — 2027 - AI and People Transformation Intern, NYC (New York) [AI/ML]
-    Apply: https://www.mongodb.com/careers/job/?gh_jid=8462940
+  + Google — Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English) (Bengaluru) [Software]
+    Apply: https://www.google.com/about/careers/applications/jobs/results/139460656104383174
+  + Amazon — Robotics - Software Development Engineer Intern (Toronto) [AI/ML]
+    Apply: https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern
+  + Cisco — ASIC Engineer - Spring Internship hiring. (Bengaluru) [Hardware/Silicon]
+    Apply: https://careers.cisco.com/global/en/job/2032859
+  + Cisco — Software Engineer Data & AI I (Intern) – United States (US (Other)) [Software]
+    Apply: https://careers.cisco.com/global/en/job/2033704
+  + Cisco — Software Engineer Full Stack Backend I (Intern) – United States (US (Other)) [Software]
+    Apply: https://careers.cisco.com/global/en/job/2033710
+  + Meta — Research Scientist Intern, Optical System Researcher (PhD) (Seattle) [AI/ML]
+    Apply: https://www.metacareers.com/jobs/1837238490757659
+  + Meta — Research Scientist Intern, Image Sensor Design and Characterization (PhD) (Seattle) [AI/ML]
+    Apply: https://www.metacareers.com/jobs/2317716962106354
+  + Meta — Research Scientist Intern, Display Optics & Photonics (PhD) (Seattle) [AI/ML]
+    Apply: https://www.metacareers.com/jobs/1816476056131136
+  + Meta — Research Scientist Intern, Optical Design and Fabrication (PhD) (Seattle) [AI/ML]
+    Apply: https://www.metacareers.com/jobs/989634800608919
 
 [INTERNSHIPS CLOSED]
-  - Microsoft — Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students, (Seattle)
-  - Microsoft — Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond (Seattle)
-  - Microsoft — Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond (Seattle)
-  - MongoDB — 2027 - AI and People Transformation Intern, NYC (New York)
-  - Oracle — Intern as Software Engineer - part time (Europe (Other))
-  - Qualcomm — FY27 Intern - AI Software Engineering Co-op  - Canada (4 months) (Toronto)
-  - Qualcomm — FY27 Intern - AI Software Systems Co-op - Canada (4 months) (Toronto)
+  - Amazon — Hardware Development Intern, RIVR (Zurich)
+  - Amazon — Software Development Engineer Apprentice - Military Veterans (Seattle)
+  - Apple — Internship -  Machine Learning Research (recurrent models | generative models |  interpretability) (Europe (Other))
+  - Meta — Research Scientist Intern, Audio User Experience (PhD) (Seattle)
+  - Meta — Research Scientist Intern, Language and Agents (PhD) (SF Bay Area)
 
 [FAILED SCRAPERS]
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
@@ -63,7 +47,6 @@ Changes Detected:
   × Broadcom (VMware): request failed after 3 attempts: POST https://broadcom.wd1.myworkdayjobs.com/wda
   × CrowdStrike: request failed after 3 attempts: POST https://crowdstrike.wd5.myworkdayjobs.com/
   × Intel: request failed after 3 attempts: POST https://intel.wd1.myworkdayjobs.com/wday/c
-  × JPMorgan Chase: Expecting value: line 1 column 1 (char 0)
   × Mastercard: request failed after 3 attempts: POST https://mastercard.wd1.myworkdayjobs.com/w
   × Micron: request failed after 3 attempts: POST https://micron.wd1.myworkdayjobs.com/wday/
   × Morgan Stanley: request failed after 3 attempts: POST https://ms.wd5.myworkdayjobs.com/wday/cxs/
@@ -71,7 +54,6 @@ Changes Detected:
   × Palo Alto Networks: request failed after 3 attempts: POST https://paloaltonetworks.wd5.myworkdayjobs
   × PayPal: request failed after 3 attempts: POST https://paypal.wd1.myworkdayjobs.com/wday/
   × Red Hat: request failed after 3 attempts: POST https://redhat.wd5.myworkdayjobs.com/wday/
-  × Target: request failed after 3 attempts: POST https://target.wd5.myworkdayjobs.com/wday/
   × Visa: request failed after 3 attempts: POST https://visa.wd5.myworkdayjobs.com/wday/cx
   × Walmart Global Tech: request failed after 3 attempts: POST https://walmart.wd504.myworkdayjobs.com/wd
   × Wells Fargo: request failed after 3 attempts: POST https://wf.wd1.myworkdayjobs.com/wday/cxs/

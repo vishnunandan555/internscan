@@ -2,20 +2,20 @@
 
 # 🇨🇦 Canada — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-09 11:29:34 IST** · 📌 **39** open verified internships
+> 🕐 Last updated: **2026-12-10 15:22:05 IST** · 📌 **40** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/ca/) · [⚡ **REST API**](https://internscan.vercel.app/ca/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **Canada**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (39)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (40)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
 | Company | Open Internships in Canada |
 |---|:---:|
-| [Amazon](#amazon) | **4** |
+| [Amazon](#amazon) | **5** |
 | [Google](#google) | **5** |
 | [HPE](#hpe) | **1** |
 | [Intel](#intel) | **2** |
@@ -35,6 +35,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [Robotics - Software Development Engineer Intern](https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern) ✨ | AI/ML | Toronto | 2026-11-02 | 2026-12-10 |
 | [2027 Applied Science Internship - Canada, PhD Student Science Recruiting](https://www.amazon.jobs/en/jobs/10564588/2027-applied-science-internship-canada-phd-student-science-recruiting) | AI/ML | Vancouver | 2026-09-30 | 2026-10-15 |
 | [Software Development Engineer Intern - Summer 2027 (CAN)](https://www.amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can) | Software | Vancouver | 2026-09-18 | 2026-10-15 |
 | [ML Systems Software Development Engineer Intern, Annapurna Labs - 2027](https://www.amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027) | AI/ML | Toronto | 2026-09-11 | 2026-10-15 |

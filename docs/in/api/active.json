@@ -1,9 +1,40 @@
 {
   "version": "2.0.0",
   "country": "in",
-  "updated_at": "2026-12-09T05:59:34Z",
-  "total_active": 22,
+  "updated_at": "2026-12-10T09:52:05Z",
+  "total_active": 24,
   "jobs": [
+    {
+      "company": "Google",
+      "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174",
+      "locations": [
+        "Bengaluru, Karnataka, India"
+      ],
+      "city_tag": "Bengaluru",
+      "country": "in",
+      "region": "APAC",
+      "category": "Software",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "company": "Cisco",
+      "title": "ASIC Engineer - Spring Internship hiring.",
+      "url": "https://careers.cisco.com/global/en/job/2032859",
+      "locations": [
+        "Bangalore, India",
+        "Pune, India"
+      ],
+      "city_tag": "Bengaluru",
+      "country": "in",
+      "region": "APAC",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
     {
       "company": "Microsoft",
       "title": "Software Engineer Apprenticeship",
@@ -17,7 +48,7 @@
       "category": "Software",
       "posted": "2026-11-23",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "CloudSEK",
@@ -32,7 +63,7 @@
       "category": "Security",
       "posted": "2026-11-27",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "Rubrik",
@@ -45,9 +76,9 @@
       "country": "in",
       "region": "APAC",
       "category": "Software",
-      "posted": "2026-12-01",
+      "posted": "2026-12-09",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "HPE",
@@ -63,7 +94,7 @@
       "category": "AI/ML",
       "posted": "2026-11-12",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "PayPal",
@@ -94,7 +125,7 @@
       "category": "Hardware/Silicon",
       "posted": "2026-10-27",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "HackerRank",
@@ -109,7 +140,7 @@
       "category": "AI/ML",
       "posted": "2026-11-11",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "Microsoft",
@@ -124,7 +155,7 @@
       "category": "AI/ML",
       "posted": "2026-11-23",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "Discover Dollar",
@@ -140,7 +171,7 @@
       "category": "Data",
       "posted": "2026-09-17",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "Discover Dollar",
@@ -155,7 +186,7 @@
       "category": "AI/ML",
       "posted": "2026-08-06",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "Discover Dollar",
@@ -170,7 +201,7 @@
       "category": "AI/ML",
       "posted": "2026-10-08",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "Discover Dollar",
@@ -185,7 +216,7 @@
       "category": "Data",
       "posted": "2026-07-21",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "CloudSEK",
@@ -200,7 +231,7 @@
       "category": "Security",
       "posted": "2026-11-27",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "Microsoft",
@@ -215,7 +246,7 @@
       "category": "Security",
       "posted": "2026-10-23",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "Meta",
@@ -230,7 +261,7 @@
       "category": "Hardware/Silicon",
       "posted": "2026-10-13",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "Meta",
@@ -245,7 +276,7 @@
       "category": "Hardware/Silicon",
       "posted": "2026-10-05",
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "Walmart Global Tech",
@@ -276,7 +307,7 @@
       "category": "Software",
       "posted": "2026-09-09",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "NVIDIA",
@@ -308,7 +339,7 @@
       "category": "Software",
       "posted": "2026-09-01",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "Google",
@@ -324,7 +355,7 @@
       "category": "Hardware/Silicon",
       "posted": "2026-09-07",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "company": "Google",
@@ -341,7 +372,7 @@
       "category": "Software",
       "posted": "2026-09-07",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     }
   ]
 }
