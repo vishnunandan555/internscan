@@ -1,46 +1,140 @@
 {
   "version": "2.0.0",
   "country": "us",
-  "updated_at": "2026-12-10T09:52:05Z",
-  "new_count": 6,
-  "reopened_count": 0,
-  "total_active": 434,
+  "updated_at": "2026-12-11T11:00:45Z",
+  "new_count": 9,
+  "reopened_count": 1,
+  "total_active": 435,
   "new_jobs": [
     {
-      "company": "Cisco",
-      "title": "Software Engineer Data & AI I (Intern) – United States",
-      "url": "https://careers.cisco.com/global/en/job/2033704",
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
       "locations": [
-        "Fulton, Maryland, United States of America"
+        "2 Locations",
+        "California, San Francisco"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Backend/Infra",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "Amazon",
+      "title": "2027 Applied Scientist Intern, PhD Student Science Recruiting",
+      "url": "https://www.amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting",
+      "locations": [
+        "Seattle, Washington, USA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-11-05",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "Amazon",
+      "title": "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
+      "url": "https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo",
+      "locations": [
+        "Redmond, Washington, USA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
+      "locations": [
+        "United States, California, Mountain View",
+        "United States, Washington, Redmond"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Backend/Infra",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "HPE",
+      "title": "AI Efficiency Intern",
+      "url": "https://careers.hpe.com/us/en/job/1216068",
+      "locations": [
+        "San Jose, California, 95002",
+        "San Jose, California, United States of America"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "HPE",
+      "title": "Automation Engineering Intern",
+      "url": "https://careers.hpe.com/us/en/job/1213075",
+      "locations": [
+        "Chippewa Falls, Wisconsin, 54729",
+        "Chippewa Falls, Wisconsin, United States of America"
       ],
       "city_tag": "US (Other)",
       "country": "us",
       "region": "AMER",
       "category": "Software",
-      "posted": "2026-12-09",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
-      "company": "Cisco",
-      "title": "Software Engineer Full Stack Backend I (Intern) – United States",
-      "url": "https://careers.cisco.com/global/en/job/2033710",
+      "company": "HPE",
+      "title": "Cloud Developer Intern",
+      "url": "https://careers.hpe.com/us/en/job/1214074",
       "locations": [
-        "Ann Arbor, Michigan, United States of America",
-        "Fulton, Maryland, United States of America"
+        "Sunnyvale, California, 94089",
+        "Sunnyvale, California, United States of America"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Backend/Infra",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "Oracle",
+      "title": "Intern Conversion - Applied Scientist",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/353626",
+      "locations": [
+        "United States"
       ],
       "city_tag": "US (Other)",
       "country": "us",
       "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-09",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "category": "AI/ML",
+      "posted": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "company": "Meta",
-      "title": "Research Scientist Intern, Optical System Researcher (PhD)",
-      "url": "https://www.metacareers.com/jobs/1837238490757659",
+      "title": "Research Scientist Intern, Actuation Materials & Devices (PhD)",
+      "url": "https://www.metacareers.com/jobs/1510227117690776",
       "locations": [
         "Redmond, WA"
       ],
@@ -48,55 +142,27 @@
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-08",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Scientist Intern, Image Sensor Design and Characterization (PhD)",
-      "url": "https://www.metacareers.com/jobs/2317716962106354",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-08",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Scientist Intern, Display Optics & Photonics (PhD)",
-      "url": "https://www.metacareers.com/jobs/1816476056131136",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-09",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Scientist Intern, Optical Design and Fabrication (PhD)",
-      "url": "https://www.metacareers.com/jobs/989634800608919",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-09",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     }
   ],
-  "reopened_jobs": []
+  "reopened_jobs": [
+    {
+      "company": "Meta",
+      "title": "Software Engineer Intern, Systems and Infrastructure (PhD)",
+      "url": "https://www.metacareers.com/jobs/945520495299801",
+      "locations": [
+        "Bellevue, WA",
+        "Menlo Park, CA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-09-25",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-11"
+    }
+  ]
 }

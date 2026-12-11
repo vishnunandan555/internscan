@@ -2,7 +2,7 @@
 
 # 🇮🇳 India — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-10 15:22:05 IST** · 📌 **24** open verified internships
+> 🕐 Last updated: **2026-12-11 16:30:45 IST** · 📌 **24** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (70)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/) · [⚡ **REST API**](https://internscan.vercel.app/in/api/active.json)
@@ -21,11 +21,11 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Google](#google) | **3** |
 | [HPE](#hpe) | **2** |
 | [HackerRank](#hackerrank) | **1** |
-| [Meta](#meta) | **3** |
+| [Meta](#meta) | **2** |
 | [Microsoft](#microsoft) | **3** |
 | [NVIDIA](#nvidia) | **1** |
 | [PayPal](#paypal) | **1** |
-| [Qualcomm](#qualcomm) | **1** |
+| [Qualcomm](#qualcomm) | **2** |
 | [Rubrik](#rubrik) | **1** |
 | [Walmart Global Tech](#walmart-global-tech) | **1** |
 
@@ -96,7 +96,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|---|---|---|---|
 | [ASIC Engineer Intern, Physical Design](https://www.metacareers.com/jobs/1823027662342331) | Hardware/Silicon | Bengaluru | 2026-10-27 | 2026-10-30 |
 | [ASIC Engineer Intern, Design Verification](https://www.metacareers.com/jobs/1123459746795309) | Hardware/Silicon | Bengaluru | 2026-10-13 | 2026-10-15 |
-| [ASIC Engineer Intern - Infra Silicon Enablement](https://www.metacareers.com/jobs/939474918844068) | Hardware/Silicon | Bengaluru | 2026-10-05 | 2026-10-07 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 
@@ -130,6 +129,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [Interim Engineering Intern_2027_SW](https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com) | Software | Hyderabad | 2026-12-10 | 2026-09-17 |
 | [Interim Engineering Intern_2027_HW](https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com) | Software | Bengaluru | 2026-09-09 | 2026-09-17 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
@@ -146,7 +146,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [(IND) Grad Intern - No Work Experience](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935) | Software | Bengaluru | 2026-11-03 | 2026-09-17 |
+| [(IND) Grad Intern - No Work Experience](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935) | Software | Bengaluru | 2026-11-11 | 2026-09-17 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 

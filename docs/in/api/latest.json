@@ -1,42 +1,26 @@
 {
   "version": "2.0.0",
   "country": "in",
-  "updated_at": "2026-12-10T09:52:05Z",
-  "new_count": 2,
-  "reopened_count": 0,
+  "updated_at": "2026-12-11T11:00:45Z",
+  "new_count": 0,
+  "reopened_count": 1,
   "total_active": 24,
-  "new_jobs": [
+  "new_jobs": [],
+  "reopened_jobs": [
     {
-      "company": "Google",
-      "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174",
+      "company": "Qualcomm",
+      "title": "Interim Engineering Intern_2027_SW",
+      "url": "https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com",
       "locations": [
-        "Bengaluru, Karnataka, India"
+        "Hyderabad, Telangāna, India"
       ],
-      "city_tag": "Bengaluru",
+      "city_tag": "Hyderabad",
       "country": "in",
       "region": "APAC",
       "category": "Software",
       "posted": "2026-12-10",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "company": "Cisco",
-      "title": "ASIC Engineer - Spring Internship hiring.",
-      "url": "https://careers.cisco.com/global/en/job/2032859",
-      "locations": [
-        "Bangalore, India",
-        "Pune, India"
-      ],
-      "city_tag": "Bengaluru",
-      "country": "in",
-      "region": "APAC",
-      "category": "Hardware/Silicon",
-      "posted": "2026-12-10",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-12-11"
     }
-  ],
-  "reopened_jobs": []
+  ]
 }

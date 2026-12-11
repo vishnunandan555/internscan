@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-10T09:52:05Z",
+  "updated_at": "2026-12-11T11:00:45Z",
   "jobs": {
     "google:139460656104383174": {
       "uid": "google:139460656104383174",
+      "active": true,
+      "category": "Software",
+      "city_tag": "Bengaluru",
       "company": "Google",
+      "country": "in",
       "external_id": "139460656104383174",
-      "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bengaluru, Karnataka, India"
       ],
-      "category": "Software",
-      "city_tag": "Bengaluru",
-      "country": "in",
-      "region": "APAC",
       "posted": "2026-12-10",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "active": true
+      "region": "APAC",
+      "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174"
     },
     "cisco:2032859": {
       "uid": "cisco:2032859",
+      "active": true,
+      "category": "Hardware/Silicon",
+      "city_tag": "Bengaluru",
       "company": "Cisco",
+      "country": "in",
       "external_id": "2032859",
-      "title": "ASIC Engineer - Spring Internship hiring.",
-      "url": "https://careers.cisco.com/global/en/job/2032859",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bangalore, India",
         "Pune, India"
       ],
-      "category": "Hardware/Silicon",
-      "city_tag": "Bengaluru",
-      "country": "in",
-      "region": "APAC",
       "posted": "2026-12-10",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "active": true
+      "region": "APAC",
+      "title": "ASIC Engineer - Spring Internship hiring.",
+      "url": "https://careers.cisco.com/global/en/job/2032859"
     },
     "microsoft:1970393557022190": {
       "uid": "microsoft:1970393557022190",
@@ -47,7 +47,7 @@
       "country": "in",
       "external_id": "1970393557022190",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "India, Multiple Locations, Multiple Locations"
       ],
@@ -65,7 +65,7 @@
       "country": "in",
       "external_id": "6272366004",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bengaluru, Karnataka, India"
       ],
@@ -83,7 +83,7 @@
       "country": "in",
       "external_id": "8413157",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bangalore"
       ],
@@ -101,7 +101,7 @@
       "country": "in",
       "external_id": "1191423",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bengaluru, Karnātaka, 560048",
         "Bengaluru, Karnātaka, India"
@@ -139,7 +139,7 @@
       "country": "in",
       "external_id": "1823027662342331",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bangalore, India"
       ],
@@ -157,7 +157,7 @@
       "country": "in",
       "external_id": "8281055",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Onsite in Bangalore"
       ],
@@ -175,7 +175,7 @@
       "country": "in",
       "external_id": "1970393556917519",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "India, Multiple Locations, Multiple Locations"
       ],
@@ -193,7 +193,7 @@
       "country": "in",
       "external_id": "125740",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bangalore, India",
         "Mangaluru, India"
@@ -212,7 +212,7 @@
       "country": "in",
       "external_id": "155175",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bangalore, India"
       ],
@@ -230,7 +230,7 @@
       "country": "in",
       "external_id": "164757",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bangalore, India"
       ],
@@ -248,7 +248,7 @@
       "country": "in",
       "external_id": "91847",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bangalore"
       ],
@@ -266,7 +266,7 @@
       "country": "in",
       "external_id": "6115382004",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bengaluru, Karnataka, India"
       ],
@@ -284,7 +284,7 @@
       "country": "in",
       "external_id": "1970393557043380",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "India, Multiple Locations, Multiple Locations"
       ],
@@ -302,7 +302,7 @@
       "country": "in",
       "external_id": "1123459746795309",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bangalore, India"
       ],
@@ -310,24 +310,6 @@
       "region": "APAC",
       "title": "ASIC Engineer Intern, Design Verification",
       "url": "https://www.metacareers.com/jobs/1123459746795309"
-    },
-    "meta:939474918844068": {
-      "uid": "meta:939474918844068",
-      "active": true,
-      "category": "Hardware/Silicon",
-      "city_tag": "Bengaluru",
-      "company": "Meta",
-      "country": "in",
-      "external_id": "939474918844068",
-      "first_seen": "2026-10-07",
-      "last_seen": "2026-12-10",
-      "locations": [
-        "Bangalore, India"
-      ],
-      "posted": "2026-10-05",
-      "region": "APAC",
-      "title": "ASIC Engineer Intern - Infra Silicon Enablement",
-      "url": "https://www.metacareers.com/jobs/939474918844068"
     },
     "walmart-global-tech:R-2557935": {
       "uid": "walmart-global-tech:R-2557935",
@@ -338,11 +320,11 @@
       "country": "in",
       "external_id": "R-2557935",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-11",
       "locations": [
         "IN KA BANGALORE Home Office Building 10"
       ],
-      "posted": "2026-11-03",
+      "posted": "2026-11-11",
       "region": "APAC",
       "title": "(IND) Grad Intern - No Work Experience",
       "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935"
@@ -356,7 +338,7 @@
       "country": "in",
       "external_id": "446719784824",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bangalore, India",
         "Hyderabad, Telangāna, India"
@@ -365,6 +347,24 @@
       "region": "APAC",
       "title": "Interim Engineering Intern_2027_HW",
       "url": "https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com"
+    },
+    "qualcomm:446719785836": {
+      "uid": "qualcomm:446719785836",
+      "active": true,
+      "category": "Software",
+      "city_tag": "Hyderabad",
+      "company": "Qualcomm",
+      "country": "in",
+      "external_id": "446719785836",
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-12-11",
+      "locations": [
+        "Hyderabad, Telangāna, India"
+      ],
+      "posted": "2026-12-10",
+      "region": "APAC",
+      "title": "Interim Engineering Intern_2027_SW",
+      "url": "https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com"
     },
     "nvidia:JR2024423": {
       "uid": "nvidia:JR2024423",
@@ -394,7 +394,7 @@
       "country": "in",
       "external_id": "1211843",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bengaluru, Karnātaka, 560048",
         "Bengaluru, Karnātaka, India"
@@ -413,7 +413,7 @@
       "country": "in",
       "external_id": "109375266236572358",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bengaluru, Karnataka, India",
         "Hyderabad, Telangana, India"
@@ -432,7 +432,7 @@
       "country": "in",
       "external_id": "109976286780105414",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Bengaluru, Karnataka, India",
         "Hyderabad, Telangana, India",

@@ -2,7 +2,7 @@
 
 # 🇮🇳 India — Tracked Employers & ATS Coverage
 
-> 🕐 Last updated: **2026-12-10 15:22:05 IST**
+> 🕐 Last updated: **2026-12-11 16:30:45 IST**
 
 [💼 **View Active Openings (jobs.md)**](jobs.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/)
 
@@ -54,9 +54,9 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - Snowflake
 - Stripe
 - Swiggy
-- Target
 - Teachmint
 - Twilio
+- Walmart Global Tech
 - Zeta
 - Zomato
 

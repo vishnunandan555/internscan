@@ -1,41 +1,56 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-10T09:52:05Z",
-  "new_count": 0,
-  "reopened_count": 2,
-  "total_active": 145,
-  "new_jobs": [],
-  "reopened_jobs": [
+  "updated_at": "2026-12-11T11:00:45Z",
+  "new_count": 3,
+  "reopened_count": 0,
+  "total_active": 147,
+  "new_jobs": [
     {
-      "company": "Apple",
-      "title": "Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE",
-      "url": "https://jobs.apple.com/en-us/details/200689711/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte",
+      "company": "Amazon",
+      "title": "Hardware Development Intern, RIVR",
+      "url": "https://www.amazon.jobs/en/jobs/10623064/hardware-development-intern-rivr",
       "locations": [
-        "Munich"
+        "Zurich, Zurich, CHE"
       ],
-      "city_tag": "Munich",
+      "city_tag": "Zurich",
       "country": "eu",
       "region": "EMEA",
-      "category": "Software",
+      "category": "Hardware/Silicon",
       "posted": "2026-12-10",
-      "first_seen": "2026-10-20",
-      "last_seen": "2026-12-10"
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
-      "company": "Apple",
-      "title": "Software Engineering Intern, Creativity Apps - Copenhagen, Denmark",
-      "url": "https://jobs.apple.com/en-us/details/200695425/software-engineering-intern-creativity-apps-copenhagen-denmark",
+      "company": "Amazon",
+      "title": "SLAM / Computer Vision Intern, RIVR",
+      "url": "https://www.amazon.jobs/en/jobs/10625663/slam-computer-vision-intern-rivr",
       "locations": [
-        "Copenhagen"
+        "Zurich, Zurich, CHE"
+      ],
+      "city_tag": "Zurich",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "Nokia",
+      "title": "Internship on AI-based signal processing in passive optical networks",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42546",
+      "locations": [
+        "Belgium"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "Software",
+      "category": "AI/ML",
       "posted": "2026-12-09",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-10"
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     }
-  ]
+  ],
+  "reopened_jobs": []
 }

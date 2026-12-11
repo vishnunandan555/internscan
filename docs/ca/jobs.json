@@ -1,41 +1,23 @@
 {
-  "updated_at": "2026-12-10T09:52:05Z",
+  "updated_at": "2026-12-11T11:00:45Z",
   "jobs": {
     "amazon:10489593": {
       "uid": "amazon:10489593",
+      "active": true,
+      "category": "AI/ML",
+      "city_tag": "Toronto",
       "company": "Amazon",
+      "country": "ca",
       "external_id": "10489593",
-      "title": "Robotics - Software Development Engineer Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Toronto, Ontario, CAN"
       ],
-      "category": "AI/ML",
-      "city_tag": "Toronto",
-      "country": "ca",
-      "region": "AMER",
       "posted": "2026-11-02",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "active": true
-    },
-    "qualcomm:446722470696": {
-      "uid": "qualcomm:446722470696",
-      "active": true,
-      "category": "AI/ML",
-      "city_tag": "Canada (Other)",
-      "company": "Qualcomm",
-      "country": "ca",
-      "external_id": "446722470696",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-10",
-      "locations": [
-        "Markham, Ontario, Canada"
-      ],
-      "posted": "2026-12-02",
       "region": "AMER",
-      "title": "FY27 Intern - AI/ML Research - Autonomous Agents - Canada (4 Months)",
-      "url": "https://careers.qualcomm.com/careers/job/446722470696?domain=qualcomm.com"
+      "title": "Robotics - Software Development Engineer Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern"
     },
     "qualcomm:446722433802": {
       "uid": "qualcomm:446722433802",
@@ -46,7 +28,7 @@
       "country": "ca",
       "external_id": "446722433802",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -64,7 +46,7 @@
       "country": "ca",
       "external_id": "1970393557076203",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Canada, British Columbia, Vancouver"
       ],
@@ -82,7 +64,7 @@
       "country": "ca",
       "external_id": "446722198182",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -100,7 +82,7 @@
       "country": "ca",
       "external_id": "446722176432",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -118,7 +100,7 @@
       "country": "ca",
       "external_id": "446722038614",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Toronto, Ontario, Canada"
       ],
@@ -136,7 +118,7 @@
       "country": "ca",
       "external_id": "446722003454",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -154,7 +136,7 @@
       "country": "ca",
       "external_id": "446722005254",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Toronto, Ontario, Canada"
       ],
@@ -172,7 +154,7 @@
       "country": "ca",
       "external_id": "446721989047",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -190,7 +172,7 @@
       "country": "ca",
       "external_id": "446721913898",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -208,7 +190,7 @@
       "country": "ca",
       "external_id": "446721914045",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -226,7 +208,7 @@
       "country": "ca",
       "external_id": "8328664",
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Toronto"
       ],
@@ -244,7 +226,7 @@
       "country": "ca",
       "external_id": "8333122",
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Toronto"
       ],
@@ -262,7 +244,7 @@
       "country": "ca",
       "external_id": "446721829462",
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Vancouver, British Columbia, Canada"
       ],
@@ -280,7 +262,7 @@
       "country": "ca",
       "external_id": "446721858024",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -298,7 +280,7 @@
       "country": "ca",
       "external_id": "446721678733",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Vancouver, British Columbia, Canada"
       ],
@@ -306,24 +288,6 @@
       "region": "AMER",
       "title": "FY27 Intern - Applied AI Engineering Intern (Hardware Systems) - Canada (16 months)",
       "url": "https://careers.qualcomm.com/careers/job/446721678733?domain=qualcomm.com"
-    },
-    "qualcomm:446721686396": {
-      "uid": "qualcomm:446721686396",
-      "active": true,
-      "category": "AI/ML",
-      "city_tag": "Canada (Other)",
-      "company": "Qualcomm",
-      "country": "ca",
-      "external_id": "446721686396",
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-12-10",
-      "locations": [
-        "Markham, Ontario, Canada"
-      ],
-      "posted": "2026-10-22",
-      "region": "AMER",
-      "title": "FY27 Intern - AI and DSP Applications Engineering Internship - Canada (16 months)",
-      "url": "https://careers.qualcomm.com/careers/job/446721686396?domain=qualcomm.com"
     },
     "intel:JR0287933": {
       "uid": "intel:JR0287933",
@@ -353,14 +317,14 @@
       "country": "ca",
       "external_id": "1214294",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "St. Laurent, Quebec, Canada",
         "St. Laurent, Quebec, H4S 0A4"
       ],
-      "posted": "2026-11-19",
+      "posted": "2026-12-10",
       "region": "AMER",
-      "title": "Software Development Intern, AI-Assisted Development (Winter 2027)  /  Stagiaire en développement de  logiciel, développement assisté par l’IA (Hiver  2027)",
+      "title": "Software Development Intern, AI-Assisted Development (Summer 2027)  /  Stagiaire en développement de  logiciel, développement assisté par l’IA (Été 2027)",
       "url": "https://careers.hpe.com/us/en/job/1214294"
     },
     "nvidia:JR2027982": {
@@ -391,7 +355,7 @@
       "country": "ca",
       "external_id": "446721615591",
       "first_seen": "2026-10-17",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -399,24 +363,6 @@
       "region": "AMER",
       "title": "FY27 Intern - Automotive Engineering Internship - Canada (16 months)",
       "url": "https://careers.qualcomm.com/careers/job/446721615591?domain=qualcomm.com"
-    },
-    "nokia:41311": {
-      "uid": "nokia:41311",
-      "active": true,
-      "category": "Backend/Infra",
-      "city_tag": "Canada (Other)",
-      "company": "Nokia",
-      "country": "ca",
-      "external_id": "41311",
-      "first_seen": "2026-10-16",
-      "last_seen": "2026-12-10",
-      "locations": [
-        "Canada"
-      ],
-      "posted": "2026-10-15",
-      "region": "AMER",
-      "title": "Embedded C/C++ SW Developer Co-op/Intern",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41311"
     },
     "intel:JR0287934": {
       "uid": "intel:JR0287934",
@@ -446,7 +392,7 @@
       "country": "ca",
       "external_id": "8130805",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Toronto"
       ],
@@ -464,7 +410,7 @@
       "country": "ca",
       "external_id": "8194285",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Toronto"
       ],
@@ -482,7 +428,7 @@
       "country": "ca",
       "external_id": "8194287",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Toronto"
       ],
@@ -500,7 +446,7 @@
       "country": "ca",
       "external_id": "446721141411",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Toronto, Ontario, Canada"
       ],
@@ -518,7 +464,7 @@
       "country": "ca",
       "external_id": "446721229661",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -555,7 +501,7 @@
       "country": "ca",
       "external_id": "1970393557040927",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Canada, Québec, Montreal"
       ],
@@ -573,7 +519,7 @@
       "country": "ca",
       "external_id": "104405499448828614",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Montreal, QC, Canada"
       ],
@@ -591,7 +537,7 @@
       "country": "ca",
       "external_id": "112518690523488966",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Toronto, ON, Canada",
         "Waterloo, ON, Canada"
@@ -610,7 +556,7 @@
       "country": "ca",
       "external_id": "114416552819729094",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Toronto, ON, Canada",
         "Waterloo, ON, Canada"
@@ -629,7 +575,7 @@
       "country": "ca",
       "external_id": "141525012002546374",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Montreal, QC, Canada"
       ],
@@ -647,7 +593,7 @@
       "country": "ca",
       "external_id": "75043041429070534",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Toronto, ON, Canada",
         "Waterloo, ON, Canada"
@@ -666,7 +612,7 @@
       "country": "ca",
       "external_id": "10535280",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Toronto, Ontario, CAN"
       ],
@@ -684,7 +630,7 @@
       "country": "ca",
       "external_id": "10538066",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Toronto, Ontario, CAN"
       ],
@@ -702,7 +648,7 @@
       "country": "ca",
       "external_id": "10553947",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Vancouver, British Columbia, CAN"
       ],
@@ -720,7 +666,7 @@
       "country": "ca",
       "external_id": "10564588",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "locations": [
         "Vancouver, British Columbia, CAN"
       ],

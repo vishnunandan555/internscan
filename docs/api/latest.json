@@ -1,178 +1,227 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-10T09:52:05Z",
-  "new_count": 9,
+  "updated_at": "2026-12-11T11:00:45Z",
+  "new_count": 12,
   "reopened_count": 2,
-  "total_active": 693,
+  "total_active": 692,
   "new_jobs": [
     {
-      "company": "Google",
-      "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174",
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
       "locations": [
-        "Bengaluru, Karnataka, India"
+        "2 Locations",
+        "California, San Francisco"
       ],
-      "city_tag": "Bengaluru",
-      "country": "in",
-      "region": "APAC",
-      "category": "Software",
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Backend/Infra",
       "posted": "2026-12-10",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "company": "Amazon",
-      "title": "Robotics - Software Development Engineer Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
+      "title": "Hardware Development Intern, RIVR",
+      "url": "https://www.amazon.jobs/en/jobs/10623064/hardware-development-intern-rivr",
       "locations": [
-        "Toronto, Ontario, CAN"
+        "Zurich, Zurich, CHE"
       ],
-      "city_tag": "Toronto",
-      "country": "ca",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-11-02",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "company": "Cisco",
-      "title": "ASIC Engineer - Spring Internship hiring.",
-      "url": "https://careers.cisco.com/global/en/job/2032859",
-      "locations": [
-        "Bangalore, India",
-        "Pune, India"
-      ],
-      "city_tag": "Bengaluru",
-      "country": "in",
-      "region": "APAC",
-      "category": "Hardware/Silicon",
-      "posted": "2026-12-10",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "company": "Cisco",
-      "title": "Software Engineer Data & AI I (Intern) – United States",
-      "url": "https://careers.cisco.com/global/en/job/2033704",
-      "locations": [
-        "Fulton, Maryland, United States of America"
-      ],
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-09",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "company": "Cisco",
-      "title": "Software Engineer Full Stack Backend I (Intern) – United States",
-      "url": "https://careers.cisco.com/global/en/job/2033710",
-      "locations": [
-        "Ann Arbor, Michigan, United States of America",
-        "Fulton, Maryland, United States of America"
-      ],
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-09",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Scientist Intern, Optical System Researcher (PhD)",
-      "url": "https://www.metacareers.com/jobs/1837238490757659",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-08",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Scientist Intern, Image Sensor Design and Characterization (PhD)",
-      "url": "https://www.metacareers.com/jobs/2317716962106354",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-08",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Scientist Intern, Display Optics & Photonics (PhD)",
-      "url": "https://www.metacareers.com/jobs/1816476056131136",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-09",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Scientist Intern, Optical Design and Fabrication (PhD)",
-      "url": "https://www.metacareers.com/jobs/989634800608919",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-09",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
-    }
-  ],
-  "reopened_jobs": [
-    {
-      "company": "Apple",
-      "title": "Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE",
-      "url": "https://jobs.apple.com/en-us/details/200689711/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte",
-      "locations": [
-        "Munich"
-      ],
-      "city_tag": "Munich",
+      "city_tag": "Zurich",
       "country": "eu",
       "region": "EMEA",
-      "category": "Software",
+      "category": "Hardware/Silicon",
       "posted": "2026-12-10",
-      "first_seen": "2026-10-20",
-      "last_seen": "2026-12-10"
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
-      "company": "Apple",
-      "title": "Software Engineering Intern, Creativity Apps - Copenhagen, Denmark",
-      "url": "https://jobs.apple.com/en-us/details/200695425/software-engineering-intern-creativity-apps-copenhagen-denmark",
+      "company": "Amazon",
+      "title": "SLAM / Computer Vision Intern, RIVR",
+      "url": "https://www.amazon.jobs/en/jobs/10625663/slam-computer-vision-intern-rivr",
       "locations": [
-        "Copenhagen"
+        "Zurich, Zurich, CHE"
+      ],
+      "city_tag": "Zurich",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "Amazon",
+      "title": "2027 Applied Scientist Intern, PhD Student Science Recruiting",
+      "url": "https://www.amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting",
+      "locations": [
+        "Seattle, Washington, USA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-11-05",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "Amazon",
+      "title": "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
+      "url": "https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo",
+      "locations": [
+        "Redmond, Washington, USA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
+      "locations": [
+        "United States, California, Mountain View",
+        "United States, Washington, Redmond"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Backend/Infra",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "HPE",
+      "title": "AI Efficiency Intern",
+      "url": "https://careers.hpe.com/us/en/job/1216068",
+      "locations": [
+        "San Jose, California, 95002",
+        "San Jose, California, United States of America"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "HPE",
+      "title": "Automation Engineering Intern",
+      "url": "https://careers.hpe.com/us/en/job/1213075",
+      "locations": [
+        "Chippewa Falls, Wisconsin, 54729",
+        "Chippewa Falls, Wisconsin, United States of America"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "HPE",
+      "title": "Cloud Developer Intern",
+      "url": "https://careers.hpe.com/us/en/job/1214074",
+      "locations": [
+        "Sunnyvale, California, 94089",
+        "Sunnyvale, California, United States of America"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Backend/Infra",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "Oracle",
+      "title": "Intern Conversion - Applied Scientist",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/353626",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-11",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Scientist Intern, Actuation Materials & Devices (PhD)",
+      "url": "https://www.metacareers.com/jobs/1510227117690776",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "Nokia",
+      "title": "Internship on AI-based signal processing in passive optical networks",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42546",
+      "locations": [
+        "Belgium"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "Software",
+      "category": "AI/ML",
       "posted": "2026-12-09",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-10"
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    }
+  ],
+  "reopened_jobs": [
+    {
+      "company": "Qualcomm",
+      "title": "Interim Engineering Intern_2027_SW",
+      "url": "https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com",
+      "locations": [
+        "Hyderabad, Telangāna, India"
+      ],
+      "city_tag": "Hyderabad",
+      "country": "in",
+      "region": "APAC",
+      "category": "Software",
+      "posted": "2026-12-10",
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "company": "Meta",
+      "title": "Software Engineer Intern, Systems and Infrastructure (PhD)",
+      "url": "https://www.metacareers.com/jobs/945520495299801",
+      "locations": [
+        "Bellevue, WA",
+        "Menlo Park, CA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-09-25",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-11"
     }
   ]
 }
