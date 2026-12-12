@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-11T11:00:45Z",
+  "updated_at": "2026-12-12T11:19:24Z",
   "jobs": {
+    "amazon:10626930": {
+      "uid": "amazon:10626930",
+      "company": "Amazon",
+      "external_id": "10626930",
+      "title": "2027 Software Dev Engineer Intern - Edinburgh",
+      "url": "https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
+      "locations": [
+        "Edinburgh, Scotland, GBR"
+      ],
+      "category": "Software",
+      "city_tag": "UK (Other)",
+      "country": "uk",
+      "region": "EMEA",
+      "posted": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "active": true
+    },
     "apple:200697249": {
       "uid": "apple:200697249",
       "active": true,
@@ -10,7 +28,7 @@
       "country": "uk",
       "external_id": "200697249",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London"
       ],
@@ -28,7 +46,7 @@
       "country": "uk",
       "external_id": "200698078",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London"
       ],
@@ -46,7 +64,7 @@
       "country": "uk",
       "external_id": "200690664",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London"
       ],
@@ -64,7 +82,7 @@
       "country": "uk",
       "external_id": "1970393557106762",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -82,7 +100,7 @@
       "country": "uk",
       "external_id": "10535149",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "Cambridge, England, GBR"
       ],
@@ -100,7 +118,7 @@
       "country": "uk",
       "external_id": "10541452",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, England, GBR"
       ],
@@ -118,7 +136,7 @@
       "country": "uk",
       "external_id": "446722247294",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "Cambridge, United Kingdom"
       ],
@@ -136,7 +154,7 @@
       "country": "uk",
       "external_id": "1122232790428355",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, UK",
         "Zurich, Switzerland"
@@ -155,7 +173,7 @@
       "country": "uk",
       "external_id": "1970393557075448",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -173,7 +191,7 @@
       "country": "uk",
       "external_id": "446722197636",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "Farnborough, United Kingdom"
       ],
@@ -191,7 +209,7 @@
       "country": "uk",
       "external_id": "446722197770",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "Farnborough, United Kingdom"
       ],
@@ -209,7 +227,7 @@
       "country": "uk",
       "external_id": "1216748",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "Winnersh, Berkshire, RG41 5TP",
         "Winnersh, Berkshire, United Kingdom"
@@ -228,7 +246,7 @@
       "country": "uk",
       "external_id": "446722152489",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "Cambridge, United Kingdom"
       ],
@@ -264,7 +282,7 @@
       "country": "uk",
       "external_id": "1216776",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "Winnersh, Berkshire, RG41 5TP",
         "Winnersh, Berkshire, United Kingdom"
@@ -340,7 +358,7 @@
       "country": "uk",
       "external_id": "1382697917119311",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "Cambridge, UK"
       ],
@@ -358,7 +376,7 @@
       "country": "uk",
       "external_id": "446722069792",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "Cambridge, United Kingdom"
       ],
@@ -366,24 +384,6 @@
       "region": "EMEA",
       "title": "FY27 Intern - RF Systems & Cell Validation Engineering - 6 months, Cambridge",
       "url": "https://careers.qualcomm.com/careers/job/446722069792?domain=qualcomm.com"
-    },
-    "microsoft:1970393557070382": {
-      "uid": "microsoft:1970393557070382",
-      "active": true,
-      "category": "AI/ML",
-      "city_tag": "Cambridge / Oxford",
-      "company": "Microsoft",
-      "country": "uk",
-      "external_id": "1970393557070382",
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-12-11",
-      "locations": [
-        "United Kingdom, Cambridgeshire, Cambridge"
-      ],
-      "posted": "2026-11-11",
-      "region": "EMEA",
-      "title": "Cambridge Internship Program: MSRC AI Security Research",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557070382"
     },
     "amazon:10602219": {
       "uid": "amazon:10602219",
@@ -394,7 +394,7 @@
       "country": "uk",
       "external_id": "10602219",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, England, GBR"
       ],
@@ -412,7 +412,7 @@
       "country": "uk",
       "external_id": "200694316",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London"
       ],
@@ -430,7 +430,7 @@
       "country": "uk",
       "external_id": "1139996808441103",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, UK",
         "Zurich, Switzerland"
@@ -485,7 +485,7 @@
       "country": "uk",
       "external_id": "10593322",
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, England, GBR"
       ],
@@ -503,7 +503,7 @@
       "country": "uk",
       "external_id": "1847186939636437",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, UK"
       ],
@@ -521,7 +521,7 @@
       "country": "uk",
       "external_id": "2082008865811696",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, UK",
         "Zurich, Switzerland"
@@ -540,7 +540,7 @@
       "country": "uk",
       "external_id": "1811645993254851",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, UK"
       ],
@@ -558,7 +558,7 @@
       "country": "uk",
       "external_id": "1418948513778654",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, UK"
       ],
@@ -576,7 +576,7 @@
       "country": "uk",
       "external_id": "10588762",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, England, GBR"
       ],
@@ -594,7 +594,7 @@
       "country": "uk",
       "external_id": "10588998",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, England, GBR"
       ],
@@ -612,7 +612,7 @@
       "country": "uk",
       "external_id": "2281070982817094",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, UK"
       ],
@@ -630,7 +630,7 @@
       "country": "uk",
       "external_id": "2288012098648243",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "Cambridge, UK"
       ],
@@ -648,7 +648,7 @@
       "country": "uk",
       "external_id": "994737396214791",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, UK"
       ],
@@ -666,7 +666,7 @@
       "country": "uk",
       "external_id": "210800615",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "LONDON, United Kingdom"
       ],
@@ -684,7 +684,7 @@
       "country": "uk",
       "external_id": "1216282",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "Winnersh, N/A",
         "Winnersh, United Kingdom"
@@ -703,7 +703,7 @@
       "country": "uk",
       "external_id": "8130867",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London"
       ],
@@ -721,7 +721,7 @@
       "country": "uk",
       "external_id": "73321728058499782",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, UK"
       ],
@@ -739,7 +739,7 @@
       "country": "uk",
       "external_id": "80037545080955590",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, UK"
       ],
@@ -757,7 +757,7 @@
       "country": "uk",
       "external_id": "86733690079453894",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "Accra, Ghana",
         "Amsterdam, Netherlands",
@@ -783,7 +783,7 @@
       "country": "uk",
       "external_id": "8847738002",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, United Kingdom"
       ],
@@ -801,7 +801,7 @@
       "country": "uk",
       "external_id": "2023625",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "Harpenden, Hertfordshire, United Kingdom"
       ],
@@ -819,7 +819,7 @@
       "country": "uk",
       "external_id": "10554586",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, England, GBR"
       ],
@@ -837,7 +837,7 @@
       "country": "uk",
       "external_id": "10567687",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, England, GBR"
       ],
@@ -855,7 +855,7 @@
       "country": "uk",
       "external_id": "10567694",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, England, GBR"
       ],
@@ -873,7 +873,7 @@
       "country": "uk",
       "external_id": "10577611",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "locations": [
         "London, England, GBR"
       ],

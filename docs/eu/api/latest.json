@@ -1,56 +1,26 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-11T11:00:45Z",
-  "new_count": 3,
-  "reopened_count": 0,
-  "total_active": 147,
-  "new_jobs": [
+  "updated_at": "2026-12-12T11:19:24Z",
+  "new_count": 0,
+  "reopened_count": 1,
+  "total_active": 145,
+  "new_jobs": [],
+  "reopened_jobs": [
     {
       "company": "Amazon",
-      "title": "Hardware Development Intern, RIVR",
-      "url": "https://www.amazon.jobs/en/jobs/10623064/hardware-development-intern-rivr",
+      "title": "Business Developer Intern - 2027 - 6 months",
+      "url": "https://www.amazon.jobs/en/jobs/10544726/business-developer-intern-2027-6-months",
       "locations": [
-        "Zurich, Zurich, CHE"
+        "Munich, Bavaria, DEU"
       ],
-      "city_tag": "Zurich",
+      "city_tag": "Munich",
       "country": "eu",
       "region": "EMEA",
-      "category": "Hardware/Silicon",
-      "posted": "2026-12-10",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11"
-    },
-    {
-      "company": "Amazon",
-      "title": "SLAM / Computer Vision Intern, RIVR",
-      "url": "https://www.amazon.jobs/en/jobs/10625663/slam-computer-vision-intern-rivr",
-      "locations": [
-        "Zurich, Zurich, CHE"
-      ],
-      "city_tag": "Zurich",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-10",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11"
-    },
-    {
-      "company": "Nokia",
-      "title": "Internship on AI-based signal processing in passive optical networks",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42546",
-      "locations": [
-        "Belgium"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-09",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11"
+      "category": "Software",
+      "posted": "2026-09-16",
+      "first_seen": "2026-10-16",
+      "last_seen": "2026-12-12"
     }
-  ],
-  "reopened_jobs": []
+  ]
 }

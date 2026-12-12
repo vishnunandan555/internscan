@@ -1,59 +1,44 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-11 10:59:33 UTC
+SCRAPE RUN SUMMARY — 2026-12-12 11:18:07 UTC
 ========================================================================
-Runtime:            72.2 seconds
+Runtime:            76.8 seconds
 Companies Scraped:  65 total
-  - Succeeded:      47
-  - Failed:         18
-Active India Roles: 560
+  - Succeeded:      46
+  - Failed:         19
+Active India Roles: 554
 Changes Detected:
-  - New Additions:  +12
-  - Closed Roles:   -15
-  - Reopened Roles: ~2
+  - New Additions:  +8
+  - Closed Roles:   -8
+  - Reopened Roles: ~4
 ------------------------------------------------------------------------
 
 [NEW INTERNSHIPS ADDED]
-  + Salesforce — Summer 2027 Intern - DevOps Engineer - Security & Government (SF Bay Area) [Backend/Infra]
-    Apply: https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2
-  + Amazon — Hardware Development Intern, RIVR (Zurich) [Hardware/Silicon]
-    Apply: https://www.amazon.jobs/en/jobs/10623064/hardware-development-intern-rivr
-  + Amazon — SLAM / Computer Vision Intern, RIVR (Zurich) [AI/ML]
-    Apply: https://www.amazon.jobs/en/jobs/10625663/slam-computer-vision-intern-rivr
-  + Amazon — 2027 Applied Scientist Intern, PhD Student Science Recruiting (Seattle) [AI/ML]
-    Apply: https://www.amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting
-  + Amazon — Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo (Seattle) [Hardware/Silicon]
-    Apply: https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo
-  + Microsoft — Research Intern - Compiler and Runtime Optimization of LLM Inference (SF Bay Area) [Backend/Infra]
-    Apply: https://apply.careers.microsoft.com/careers/job/1970393557132582
-  + HPE — AI Efficiency Intern (SF Bay Area) [AI/ML]
-    Apply: https://careers.hpe.com/us/en/job/1216068
-  + HPE — Automation Engineering Intern (US (Other)) [Software]
-    Apply: https://careers.hpe.com/us/en/job/1213075
-  + HPE — Cloud Developer Intern (SF Bay Area) [Backend/Infra]
-    Apply: https://careers.hpe.com/us/en/job/1214074
-  + Oracle — Intern Conversion - Applied Scientist (US (Other)) [AI/ML]
-    Apply: https://careers.oracle.com/jobs/#en/sites/jobsearch/job/353626
-  + Meta — Research Scientist Intern, Actuation Materials & Devices (PhD) (Seattle) [AI/ML]
-    Apply: https://www.metacareers.com/jobs/1510227117690776
-  + Nokia — Internship on AI-based signal processing in passive optical networks (Europe (Other)) [AI/ML]
-    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42546
+  + Amazon — 2027 Software Dev Engineer Intern - Edinburgh (UK (Other)) [Software]
+    Apply: https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh
+  + Amazon — Associate Engagement Manager Intern- National Security, AWS Professional Services (US (Other)) [Security]
+    Apply: https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services
+  + Oracle — Intern Conversion - Platform Software Engineer (US (Other)) [Backend/Infra]
+    Apply: https://careers.oracle.com/jobs/#en/sites/jobsearch/job/353768
+  + Oracle — Intern Conversion - Application Software Engineer (US (Other)) [Software]
+    Apply: https://careers.oracle.com/jobs/#en/sites/jobsearch/job/353769
+  + Meta — Research Scientist Intern, Machine Perception for Input and Interaction (PhD) (SF Bay Area) [AI/ML]
+    Apply: https://www.metacareers.com/jobs/1129574636745960
+  + Nokia — Mobile Network System Intern (US (Other)) [Mobile]
+    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689
+  + Nokia — Photonic Integrated Circuits Test Coop (US (Other)) [Hardware/Silicon]
+    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065
+  + Nokia — Optical Sensing Hardware Dev Co-Op (US (Other)) [Hardware/Silicon]
+    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217
 
 [INTERNSHIPS CLOSED]
-  - Amazon — Associate Engagement Manager Intern- National Security, AWS Professional Services (US (Other))
-  - Apple — Internship - Machine Learning Research - Speech-to-Speech Translation (Boston)
-  - Apple — Internship - Software Development Engineer (Munich)
-  - Cisco — Software Engineer Data & AI PhD (Intern) - United States (SF Bay Area)
-  - Cisco — Antenna Hardware Engineer PhD (Intern) - United States (SF Bay Area)
-  - HPE — Cloud Security Engagement Intern (US (Other))
-  - Meta — Research Scientist Intern, ML Innovation for Products (PhD) (SF Bay Area)
-  - Meta — Research Scientist Intern, Integrity (Trust and Safety) AI (PhD) (SF Bay Area)
-  - Meta — Research Scientist Intern, Robotics Sim-to-Real Learning (PhD) (Seattle)
-  - Meta — Research Scientist Intern, FAIR Chemistry (SF Bay Area)
-  - Meta — ASIC Engineer Intern - Infra Silicon Enablement (Bengaluru)
-  - Microsoft — AI for Science Internship - AI for biomolecular modelling and simulation (Cambridge / Oxford)
-  - Nokia — Embedded C/C++ SW Developer Co-op/Intern (Canada (Other))
-  - Qualcomm — FY27 Intern - AI and DSP Applications Engineering Internship - Canada (16 months) (Canada (Other))
-  - Qualcomm — FY27 Intern - AI/ML Research - Autonomous Agents - Canada (4 Months) (Canada (Other))
+  - Amazon — Software Development Engineer Intern - Artificial General Intelligence (Summer 2027) (SF Bay Area)
+  - AMD — Intern: Contamination Detection for LLM Evaluation (Europe (Other))
+  - HPE — Electrical Engineering Intern (US (Other))
+  - Meta — Embodied AI Intern, Advanced Manufacturing (Reality Labs) (Seattle)
+  - Meta — Display Engineering Intern (SF Bay Area)
+  - Microsoft — Software Engineering INTERN (Europe (Other))
+  - Microsoft — Cambridge Internship Program: MSRC AI Security Research (Cambridge / Oxford)
+  - MongoDB — 2027 - Software Engineer Intern, Dublin - 6 Month Internship (Dublin)
 
 [FAILED SCRAPERS]
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
@@ -72,6 +57,7 @@ Changes Detected:
   × Red Hat: request failed after 3 attempts: POST https://redhat.wd5.myworkdayjobs.com/wday/
   × Target: request failed after 3 attempts: POST https://target.wd5.myworkdayjobs.com/wday/
   × Visa: request failed after 3 attempts: POST https://visa.wd5.myworkdayjobs.com/wday/cx
+  × Walmart Global Tech: request failed after 3 attempts: POST https://walmart.wd504.myworkdayjobs.com/wd
   × Wells Fargo: request failed after 3 attempts: POST https://wf.wd1.myworkdayjobs.com/wday/cxs/
   × Workday: request failed after 3 attempts: POST https://workday.wd5.myworkdayjobs.com/wday
 

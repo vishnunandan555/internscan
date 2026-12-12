@@ -1,10 +1,41 @@
 {
   "version": "2.0.0",
   "country": "ca",
-  "updated_at": "2026-12-11T11:00:45Z",
+  "updated_at": "2026-12-12T11:19:24Z",
   "new_count": 0,
-  "reopened_count": 0,
-  "total_active": 37,
+  "reopened_count": 2,
+  "total_active": 39,
   "new_jobs": [],
-  "reopened_jobs": []
+  "reopened_jobs": [
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - AI/ML Research - Autonomous Agents - Canada (4 Months)",
+      "url": "https://careers.qualcomm.com/careers/job/446722470696?domain=qualcomm.com",
+      "locations": [
+        "Markham, Ontario, Canada"
+      ],
+      "city_tag": "Canada (Other)",
+      "country": "ca",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-12"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - AI and DSP Applications Engineering Internship - Canada (16 months)",
+      "url": "https://careers.qualcomm.com/careers/job/446721686396?domain=qualcomm.com",
+      "locations": [
+        "Markham, Ontario, Canada"
+      ],
+      "city_tag": "Canada (Other)",
+      "country": "ca",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-10-22",
+      "first_seen": "2026-10-23",
+      "last_seen": "2026-12-12"
+    }
+  ]
 }

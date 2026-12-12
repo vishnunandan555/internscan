@@ -2,7 +2,7 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-11 16:30:45 IST** · 📌 **48** open verified internships
+> 🕐 Last updated: **2026-12-12 16:49:24 IST** · 📌 **48** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
@@ -16,7 +16,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Company | Open Internships in United Kingdom |
 |---|:---:|
 | [Adobe](#adobe) | **1** |
-| [Amazon](#amazon) | **10** |
+| [Amazon](#amazon) | **11** |
 | [Apple](#apple) | **4** |
 | [Barclays](#barclays) | **2** |
 | [Cisco](#cisco) | **1** |
@@ -25,7 +25,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [HPE](#hpe) | **3** |
 | [JPMorgan Chase](#jpmorgan-chase) | **1** |
 | [Meta](#meta) | **10** |
-| [Microsoft](#microsoft) | **3** |
+| [Microsoft](#microsoft) | **2** |
 | [Qualcomm](#qualcomm) | **5** |
 | [Stripe](#stripe) | **1** |
 | [Visa](#visa) | **3** |
@@ -48,6 +48,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [2027 Software Dev Engineer Intern - Edinburgh](https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh) ✨ | Software | Edinburgh, Scotland | 2026-12-11 | 2026-12-12 |
 | [System Dev Engineer Internship 2027](https://www.amazon.jobs/en/jobs/10535149/system-dev-engineer-internship-2027) | Software | Cambridge / Oxford | 2026-11-14 | 2026-11-27 |
 | [Data Engineer Internship](https://www.amazon.jobs/en/jobs/10602219/data-engineer-internship) | Data | London | 2026-11-11 | 2026-11-12 |
 | [Business Developer Intern, Early Careers 2027](https://www.amazon.jobs/en/jobs/10593322/business-developer-intern-early-careers-2027) | Software | London | 2026-10-30 | 2026-10-31 |
@@ -148,7 +149,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|---|---|---|---|
 | [Cambridge Research Intern - Distributed AI systems for agentic workflows](https://apply.careers.microsoft.com/careers/job/1970393557106762) | Backend/Infra | Cambridge / Oxford | 2026-11-27 | 2026-11-28 |
 | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557075448) | AI/ML | Cambridge / Oxford | 2026-11-19 | 2026-11-20 |
-| [Cambridge Internship Program: MSRC AI Security Research](https://apply.careers.microsoft.com/careers/job/1970393557070382) | AI/ML | Cambridge / Oxford | 2026-11-11 | 2026-11-12 |
 
 [⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
 

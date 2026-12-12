@@ -2,23 +2,23 @@
 
 # 🇪🇺 Europe — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-11 16:30:45 IST** · 📌 **147** open verified internships
+> 🕐 Last updated: **2026-12-12 16:49:24 IST** · 📌 **145** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/eu/) · [⚡ **REST API**](https://internscan.vercel.app/eu/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **Europe**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (147)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (145)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
 | Company | Open Internships in Europe |
 |---|:---:|
-| [AMD](#amd) | **3** |
+| [AMD](#amd) | **2** |
 | [Accenture](#accenture) | **8** |
 | [Adobe](#adobe) | **1** |
-| [Amazon](#amazon) | **20** |
+| [Amazon](#amazon) | **21** |
 | [Apple](#apple) | **13** |
 | [Cisco](#cisco) | **2** |
 | [Databricks](#databricks) | **3** |
@@ -28,8 +28,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Intel](#intel) | **17** |
 | [Meta](#meta) | **14** |
 | [Micron](#micron) | **1** |
-| [Microsoft](#microsoft) | **5** |
-| [MongoDB](#mongodb) | **2** |
+| [Microsoft](#microsoft) | **4** |
+| [MongoDB](#mongodb) | **1** |
 | [NVIDIA](#nvidia) | **14** |
 | [Nokia](#nokia) | **2** |
 | [Qualcomm](#qualcomm) | **18** |
@@ -49,7 +49,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|---|---|---|---|
 | [Physical AI Research Intern](https://careers.amd.com/careers-home/jobs/104838) ✨ | AI/ML | Helsinki, Finland | 2026-12-07 | 2026-12-08 |
 | [AI Engineer Intern (Life Sciences)](https://careers.amd.com/careers-home/jobs/105267) ✨ | AI/ML | Helsinki, Finland | 2026-12-07 | 2026-12-08 |
-| [Intern: Contamination Detection for LLM Evaluation](https://careers.amd.com/careers-home/jobs/105441) | AI/ML | Helsinki, Finland | 2026-12-02 | 2026-12-03 |
 
 [⬆️ Back to Top](#top) · [📋 View Europe Companies](companies.md)
 
@@ -99,6 +98,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [(Physical) Security Specialist Intern -  2027 Internship](https://www.amazon.jobs/en/jobs/10567818/physical-security-specialist-intern-2027-internship) | Security | Paris, Ile-De-France | 2026-10-02 | 2026-10-15 |
 | [2027 Software Dev Engineer Intern - Spain](https://www.amazon.jobs/en/jobs/10555855/2027-software-dev-engineer-intern-spain) | Software | Madrid, Community Of Madrid | 2026-09-22 | 2026-10-15 |
 | [2027 Software Dev Engineer Intern - Germany](https://www.amazon.jobs/en/jobs/10554701/2027-software-dev-engineer-intern-germany) | Software | Berlin | 2026-09-21 | 2026-10-15 |
+| [Business Developer Intern - 2027 - 6 months](https://www.amazon.jobs/en/jobs/10544726/business-developer-intern-2027-6-months) | Software | Munich | 2026-09-16 | 2026-10-16 |
 | [2027 Software Dev Engineer Intern](https://www.amazon.jobs/en/jobs/10418355/2027-software-dev-engineer-intern) | Software | Dublin | 2026-05-13 | 2026-10-15 |
 
 [⬆️ Back to Top](#top) · [📋 View Europe Companies](companies.md)
@@ -146,9 +146,9 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Applied Science Intern](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440) | AI/ML | Paris, France | 2026-12-04 | 2026-10-15 |
-| [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) | Software | Madrid, Spain | 2026-11-05 | 2026-10-15 |
-| [Software Engineering Intern](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) | Software | Paris, France | 2026-11-05 | 2026-10-15 |
+| [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) | Software | Madrid, Spain | 2026-12-11 | 2026-10-15 |
+| [Software Engineering Intern](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) | Software | Paris, France | 2026-12-11 | 2026-10-15 |
+| [Applied Science Intern](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440) | AI/ML | Paris, France | 2026-12-11 | 2026-10-15 |
 
 [⬆️ Back to Top](#top) · [📋 View Europe Companies](companies.md)
 
@@ -236,7 +236,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557044053) | Software | Finland, Pirkanmaa | 2026-11-22 | 2026-11-11 |
 | [Data Science - PhD Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557072640) | Data | Zurich | 2026-11-19 | 2026-11-20 |
 | [Silicon Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557053762) | Hardware/Silicon | Finland, Pirkanmaa | 2026-11-09 | 2026-11-10 |
 | [Copilot & AI Solution Engineer Intern](https://apply.careers.microsoft.com/careers/job/1970393556998782) | AI/ML | Brussels, Brussels Region | 2026-09-15 | 2026-10-16 |
@@ -249,7 +248,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [2027 - Summer Software Engineer Intern, Dublin](https://www.mongodb.com/careers/job/?gh_jid=8267099) | Software | Dublin | 2026-12-08 | 2026-10-23 |
-| [2027 - Software Engineer Intern, Dublin - 6 Month Internship](https://www.mongodb.com/careers/job/?gh_jid=8258279) | Software | Dublin | 2026-12-08 | 2026-10-15 |
 
 [⬆️ Back to Top](#top) · [📋 View Europe Companies](companies.md)
 
