@@ -2,14 +2,14 @@
 
 # 🇪🇺 Europe — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-12 16:49:24 IST** · 📌 **145** open verified internships
+> 🕐 Last updated: **2026-12-13 14:43:54 IST** · 📌 **144** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/eu/) · [⚡ **REST API**](https://internscan.vercel.app/eu/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **Europe**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (145)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (144)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -28,7 +28,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Intel](#intel) | **17** |
 | [Meta](#meta) | **14** |
 | [Micron](#micron) | **1** |
-| [Microsoft](#microsoft) | **4** |
+| [Microsoft](#microsoft) | **3** |
 | [MongoDB](#mongodb) | **1** |
 | [NVIDIA](#nvidia) | **14** |
 | [Nokia](#nokia) | **2** |
@@ -237,7 +237,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Data Science - PhD Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557072640) | Data | Zurich | 2026-11-19 | 2026-11-20 |
-| [Silicon Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557053762) | Hardware/Silicon | Finland, Pirkanmaa | 2026-11-09 | 2026-11-10 |
 | [Copilot & AI Solution Engineer Intern](https://apply.careers.microsoft.com/careers/job/1970393556998782) | AI/ML | Brussels, Brussels Region | 2026-09-15 | 2026-10-16 |
 | [Cloud Solution Architecture Intern](https://apply.careers.microsoft.com/careers/job/1970393556998387) | Backend/Infra | Brussels, Brussels Region | 2026-09-14 | 2026-10-15 |
 

@@ -1,44 +1,20 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-12 11:18:07 UTC
+SCRAPE RUN SUMMARY — 2026-12-13 09:12:39 UTC
 ========================================================================
-Runtime:            76.8 seconds
+Runtime:            74.8 seconds
 Companies Scraped:  65 total
   - Succeeded:      46
   - Failed:         19
-Active India Roles: 554
+Active India Roles: 552
 Changes Detected:
-  - New Additions:  +8
-  - Closed Roles:   -8
-  - Reopened Roles: ~4
+  - New Additions:  +0
+  - Closed Roles:   -2
+  - Reopened Roles: ~0
 ------------------------------------------------------------------------
 
-[NEW INTERNSHIPS ADDED]
-  + Amazon — 2027 Software Dev Engineer Intern - Edinburgh (UK (Other)) [Software]
-    Apply: https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh
-  + Amazon — Associate Engagement Manager Intern- National Security, AWS Professional Services (US (Other)) [Security]
-    Apply: https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services
-  + Oracle — Intern Conversion - Platform Software Engineer (US (Other)) [Backend/Infra]
-    Apply: https://careers.oracle.com/jobs/#en/sites/jobsearch/job/353768
-  + Oracle — Intern Conversion - Application Software Engineer (US (Other)) [Software]
-    Apply: https://careers.oracle.com/jobs/#en/sites/jobsearch/job/353769
-  + Meta — Research Scientist Intern, Machine Perception for Input and Interaction (PhD) (SF Bay Area) [AI/ML]
-    Apply: https://www.metacareers.com/jobs/1129574636745960
-  + Nokia — Mobile Network System Intern (US (Other)) [Mobile]
-    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689
-  + Nokia — Photonic Integrated Circuits Test Coop (US (Other)) [Hardware/Silicon]
-    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065
-  + Nokia — Optical Sensing Hardware Dev Co-Op (US (Other)) [Hardware/Silicon]
-    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217
-
 [INTERNSHIPS CLOSED]
-  - Amazon — Software Development Engineer Intern - Artificial General Intelligence (Summer 2027) (SF Bay Area)
-  - AMD — Intern: Contamination Detection for LLM Evaluation (Europe (Other))
-  - HPE — Electrical Engineering Intern (US (Other))
-  - Meta — Embodied AI Intern, Advanced Manufacturing (Reality Labs) (Seattle)
-  - Meta — Display Engineering Intern (SF Bay Area)
-  - Microsoft — Software Engineering INTERN (Europe (Other))
-  - Microsoft — Cambridge Internship Program: MSRC AI Security Research (Cambridge / Oxford)
-  - MongoDB — 2027 - Software Engineer Intern, Dublin - 6 Month Internship (Dublin)
+  - Microsoft — Silicon Engineering INTERN (Europe (Other))
+  - Qualcomm — FY27 Intern - RF Systems & Cell Validation Engineering - 6 months, Cambridge (Cambridge / Oxford)
 
 [FAILED SCRAPERS]
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
