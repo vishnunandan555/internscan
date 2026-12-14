@@ -1,20 +1,22 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-13 09:12:39 UTC
+SCRAPE RUN SUMMARY — 2026-12-14 09:35:36 UTC
 ========================================================================
-Runtime:            74.8 seconds
+Runtime:            72.4 seconds
 Companies Scraped:  65 total
   - Succeeded:      46
   - Failed:         19
-Active India Roles: 552
+Active India Roles: 549
 Changes Detected:
   - New Additions:  +0
-  - Closed Roles:   -2
-  - Reopened Roles: ~0
+  - Closed Roles:   -4
+  - Reopened Roles: ~1
 ------------------------------------------------------------------------
 
 [INTERNSHIPS CLOSED]
-  - Microsoft — Silicon Engineering INTERN (Europe (Other))
-  - Qualcomm — FY27 Intern - RF Systems & Cell Validation Engineering - 6 months, Cambridge (Cambridge / Oxford)
+  - Amazon — SLAM / Computer Vision Intern, RIVR (Zurich)
+  - AMD — Physical AI Research Intern (Europe (Other))
+  - Google — People Analytics Intern, PhD, Summer 2027 (SF Bay Area)
+  - Qualcomm — EDT - FY27 Intern - Engineering Internship 2027 - 6 months, Cork (Europe (Other))
 
 [FAILED SCRAPERS]
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
