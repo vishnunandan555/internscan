@@ -1,22 +1,56 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-14 09:35:36 UTC
+SCRAPE RUN SUMMARY — 2026-12-15 15:32:53 UTC
 ========================================================================
-Runtime:            72.4 seconds
+Runtime:            76.5 seconds
 Companies Scraped:  65 total
-  - Succeeded:      46
-  - Failed:         19
-Active India Roles: 549
+  - Succeeded:      47
+  - Failed:         18
+Active India Roles: 540
 Changes Detected:
-  - New Additions:  +0
-  - Closed Roles:   -4
-  - Reopened Roles: ~1
+  - New Additions:  +8
+  - Closed Roles:   -20
+  - Reopened Roles: ~3
 ------------------------------------------------------------------------
 
+[NEW INTERNSHIPS ADDED]
+  + Salesforce — Summer 2027 Intern - AI Builder (New York) [AI/ML]
+    Apply: https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1
+  + Amazon — Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027 (Austin) [Backend/Infra]
+    Apply: https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027
+  + Microsoft — Research Intern - Data Accelerator Pathfinding (SF Bay Area) [Data]
+    Apply: https://apply.careers.microsoft.com/careers/job/1970393557138196
+  + Microsoft — Applied Scientist Intern - Spoken-Language Text Generation (Cambridge / Oxford) [AI/ML]
+    Apply: https://apply.careers.microsoft.com/careers/job/1970393557138179
+  + Dell Technologies — Undergraduate Intern (Bengaluru) [Software]
+    Apply: https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1/job/D11761
+  + Meta — Research Scientist Intern, Physical Foundational Model (PhD) (Seattle) [AI/ML]
+    Apply: https://www.metacareers.com/jobs/2220426085498247
+  + Snowflake — Applied AI Intern - Warsaw 2027 (Europe (Other)) [AI/ML]
+    Apply: https://careers.snowflake.com/us/en/job/db558c7e-913d-4df2-8f19-56b67945bb52
+  + Bloomberg — 2027 Bloomberg Apprenticeship: Digital Technology Solutions Level 6 - Software Engineering (London) [Software]
+    Apply: https://bloomberg.avature.net/careers/JobDetail/2027-Bloomberg-Apprenticeship-Digital-Technology-Solutions-Level-6-Software-Engineering/46587
+
 [INTERNSHIPS CLOSED]
-  - Amazon — SLAM / Computer Vision Intern, RIVR (Zurich)
-  - AMD — Physical AI Research Intern (Europe (Other))
-  - Google — People Analytics Intern, PhD, Summer 2027 (SF Bay Area)
-  - Qualcomm — EDT - FY27 Intern - Engineering Internship 2027 - 6 months, Cork (Europe (Other))
+  - Amazon — 2027 Applied Scientist Intern, PhD Student Science Recruiting (Seattle)
+  - Apple — AI Research Intern - Foundation Models & Multimodal Intelligence (Zurich)
+  - Apple — Software Engineering Intern, Creativity Apps - Copenhagen, Denmark (Europe (Other))
+  - Cisco — Software Engineer - Intern (UK (Other))
+  - Dell Technologies — ISG Product Management Graduate Internship (Austin)
+  - Discover Dollar — AI Engineer Intern (Bengaluru)
+  - Google — Software Engineering PhD Intern, 2027 (Europe (Other))
+  - Google — Research Scientist PhD Intern, 2027 (Munich)
+  - Google — Data Science PhD Intern, 2027 (London)
+  - Google — Data Science PhD Intern, 2027 (Europe (Other))
+  - Google — Data Science PhD Intern, 2027 (Zurich)
+  - Google — Software Engineering PhD Intern, 2027 (London)
+  - Google — Software Engineering PhD Intern, 2027 (Zurich)
+  - HPE — AI Engineering Technical Intern (SF Bay Area)
+  - Meta — Research Scientist Intern, Generative AI & 3D Generation (PhD) (Zurich)
+  - Meta — Research Scientist Intern - Content Seal - FAIR (Europe (Other))
+  - Microsoft — Security Research INTERN (India (Multiple/Other))
+  - Microsoft — Data Science - PhD Internship Opportunities (Zurich)
+  - Qualcomm — FY27 Intern - AI and DSP Applications Engineering Internship - Canada (16 months) (Canada (Other))
+  - Snowflake — Software Engineer Intern - Zurich (2027) (Zurich)
 
 [FAILED SCRAPERS]
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
@@ -33,7 +67,6 @@ Changes Detected:
   × Palo Alto Networks: request failed after 3 attempts: POST https://paloaltonetworks.wd5.myworkdayjobs
   × PayPal: request failed after 3 attempts: POST https://paypal.wd1.myworkdayjobs.com/wday/
   × Red Hat: request failed after 3 attempts: POST https://redhat.wd5.myworkdayjobs.com/wday/
-  × Target: request failed after 3 attempts: POST https://target.wd5.myworkdayjobs.com/wday/
   × Visa: request failed after 3 attempts: POST https://visa.wd5.myworkdayjobs.com/wday/cx
   × Walmart Global Tech: request failed after 3 attempts: POST https://walmart.wd504.myworkdayjobs.com/wd
   × Wells Fargo: request failed after 3 attempts: POST https://wf.wd1.myworkdayjobs.com/wday/cxs/

@@ -2,14 +2,14 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-14 15:06:48 IST** · 📌 **48** open verified internships
+> 🕐 Last updated: **2026-12-15 21:04:09 IST** · 📌 **47** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **United Kingdom**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (48)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (47)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -19,13 +19,13 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Amazon](#amazon) | **11** |
 | [Apple](#apple) | **4** |
 | [Barclays](#barclays) | **2** |
-| [Cisco](#cisco) | **1** |
+| [Bloomberg](#bloomberg) | **1** |
 | [Databricks](#databricks) | **1** |
-| [Google](#google) | **3** |
+| [Google](#google) | **1** |
 | [HPE](#hpe) | **3** |
 | [JPMorgan Chase](#jpmorgan-chase) | **1** |
 | [Meta](#meta) | **10** |
-| [Microsoft](#microsoft) | **2** |
+| [Microsoft](#microsoft) | **3** |
 | [Qualcomm](#qualcomm) | **5** |
 | [Stripe](#stripe) | **1** |
 | [Visa](#visa) | **3** |
@@ -82,11 +82,11 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 [⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
 
-### Cisco
+### Bloomberg
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Software Engineer - Intern](https://careers.cisco.com/global/en/job/2023625) | Software | Harpenden, Hertfordshire | 2026-08-21 | 2026-10-15 |
+| [2027 Bloomberg Apprenticeship: Digital Technology Solutions Level 6 - Software Engineering](https://bloomberg.avature.net/careers/JobDetail/2027-Bloomberg-Apprenticeship-Digital-Technology-Solutions-Level-6-Software-Engineering/46587) ✨ | Software | London | — | 2026-12-15 |
 
 [⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
 
@@ -103,8 +103,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Student Researcher, 2027](https://www.google.com/about/careers/applications/jobs/results/86733690079453894) | AI/ML | London | 2026-10-05 | 2026-10-15 |
-| [Software Engineering PhD Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/80037545080955590) | Software | London | 2026-08-17 | 2026-10-15 |
-| [Data Science PhD Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/73321728058499782) | Data | London | 2026-08-17 | 2026-10-15 |
 
 [⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
 
@@ -147,6 +145,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [Applied Scientist Intern - Spoken-Language Text Generation](https://apply.careers.microsoft.com/careers/job/1970393557138179) ✨ | AI/ML | Cambridge / Oxford | 2026-12-15 | 2026-12-15 |
 | [Cambridge Research Intern - Distributed AI systems for agentic workflows](https://apply.careers.microsoft.com/careers/job/1970393557106762) | Backend/Infra | Cambridge / Oxford | 2026-11-27 | 2026-11-28 |
 | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557075448) | AI/ML | Cambridge / Oxford | 2026-11-19 | 2026-11-20 |
 

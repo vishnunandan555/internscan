@@ -1,26 +1,41 @@
 {
   "version": "2.0.0",
   "country": "uk",
-  "updated_at": "2026-12-14T09:36:48Z",
-  "new_count": 0,
-  "reopened_count": 1,
-  "total_active": 48,
-  "new_jobs": [],
-  "reopened_jobs": [
+  "updated_at": "2026-12-15T15:34:09Z",
+  "new_count": 2,
+  "reopened_count": 0,
+  "total_active": 47,
+  "new_jobs": [
     {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - RF Systems & Cell Validation Engineering - 6 months, Cambridge",
-      "url": "https://careers.qualcomm.com/careers/job/446722069792?domain=qualcomm.com",
+      "company": "Microsoft",
+      "title": "Applied Scientist Intern - Spoken-Language Text Generation",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138179",
       "locations": [
-        "Cambridge, United Kingdom"
+        "United Kingdom, Cambridgeshire, Cambridge"
       ],
       "city_tag": "Cambridge / Oxford",
       "country": "uk",
       "region": "EMEA",
-      "category": "QA",
-      "posted": "2026-11-11",
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-12-14"
+      "category": "AI/ML",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "company": "Bloomberg",
+      "title": "2027 Bloomberg Apprenticeship: Digital Technology Solutions Level 6 - Software Engineering",
+      "url": "https://bloomberg.avature.net/careers/JobDetail/2027-Bloomberg-Apprenticeship-Digital-Technology-Solutions-Level-6-Software-Engineering/46587",
+      "locations": [
+        "London, United Kingdom"
+      ],
+      "city_tag": "London",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": null,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     }
-  ]
+  ],
+  "reopened_jobs": []
 }

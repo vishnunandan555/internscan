@@ -1,10 +1,72 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-14T09:36:48Z",
-  "new_count": 0,
-  "reopened_count": 0,
-  "total_active": 141,
-  "new_jobs": [],
-  "reopened_jobs": []
+  "updated_at": "2026-12-15T15:34:09Z",
+  "new_count": 1,
+  "reopened_count": 3,
+  "total_active": 134,
+  "new_jobs": [
+    {
+      "company": "Snowflake",
+      "title": "Applied AI Intern - Warsaw 2027",
+      "url": "https://careers.snowflake.com/us/en/job/db558c7e-913d-4df2-8f19-56b67945bb52",
+      "locations": [
+        "Warsaw, Poland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-14",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
+    }
+  ],
+  "reopened_jobs": [
+    {
+      "company": "Apple",
+      "title": "QA Automation Test Engineering Intern - Dublin, Ireland",
+      "url": "https://jobs.apple.com/en-us/details/200695155/qa-automation-test-engineering-intern-dublin-ireland",
+      "locations": [
+        "Dublin"
+      ],
+      "city_tag": "Dublin",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "QA",
+      "posted": "2026-12-14",
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "EDT - FY27 Intern - Engineering Internship 2027 - 6 months, Cork",
+      "url": "https://careers.qualcomm.com/careers/job/446721045034?domain=qualcomm.com",
+      "locations": [
+        "Cork, Ireland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-09-23",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-15"
+    },
+    {
+      "company": "Amazon",
+      "title": "Operations Engineering Intern -  start date Q3 2027",
+      "url": "https://www.amazon.jobs/en/jobs/10537442/operations-engineering-intern-start-date-q3-2027",
+      "locations": [
+        "Barcelona, Catalonia, ESP"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-09-11",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-15"
+    }
+  ]
 }
