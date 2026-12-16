@@ -2,14 +2,14 @@
 
 # 🇮🇳 India — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-15 21:04:09 IST** · 📌 **23** open verified internships
+> 🕐 Last updated: **2026-12-16 15:04:40 IST** · 📌 **21** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (70)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/) · [⚡ **REST API**](https://internscan.vercel.app/in/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **India**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (23)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (21)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -17,11 +17,9 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|:---:|
 | [Cisco](#cisco) | **1** |
 | [CloudSEK](#cloudsek) | **2** |
-| [Dell Technologies](#dell-technologies) | **1** |
 | [Discover Dollar](#discover-dollar) | **3** |
 | [Google](#google) | **3** |
 | [HPE](#hpe) | **2** |
-| [HackerRank](#hackerrank) | **1** |
 | [Meta](#meta) | **2** |
 | [Microsoft](#microsoft) | **2** |
 | [NVIDIA](#nvidia) | **1** |
@@ -53,14 +51,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 
-### Dell Technologies
-
-| Role | Category | Hub / Location | Posted | First seen |
-|---|---|---|---|---|
-| [Undergraduate Intern](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1/job/D11761) ✨ | Software | Bengaluru | 2026-12-15 | 2026-12-15 |
-
-[⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
-
 ### Discover Dollar
 
 | Role | Category | Hub / Location | Posted | First seen |
@@ -87,14 +77,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|---|---|---|---|
 | [Ph D/Research Intern - AI Research Lab](https://careers.hpe.com/us/en/job/1191423) | AI/ML | Bengaluru | 2026-11-12 | 2026-11-13 |
 | [College Intern](https://careers.hpe.com/us/en/job/1211843) | Software | Bengaluru | 2026-09-01 | 2026-09-17 |
-
-[⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
-
-### HackerRank
-
-| Role | Category | Hub / Location | Posted | First seen |
-|---|---|---|---|---|
-| [AI Researcher Intern](https://job-boards.greenhouse.io/hackerrank/jobs/8281055) | AI/ML | Bengaluru | 2026-11-11 | 2026-10-29 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 

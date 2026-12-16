@@ -1,62 +1,90 @@
 {
   "version": "2.0.0",
   "country": "us",
-  "updated_at": "2026-12-15T15:34:09Z",
-  "new_count": 4,
+  "updated_at": "2026-12-16T09:34:40Z",
+  "new_count": 8,
   "reopened_count": 0,
-  "total_active": 439,
+  "total_active": 440,
   "new_jobs": [
     {
-      "company": "Salesforce",
-      "title": "Summer 2027 Intern - AI Builder",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1",
-      "locations": [
-        "New York - New York",
-        "New York, New York"
-      ],
-      "city_tag": "New York",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    {
       "company": "Amazon",
-      "title": "Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027",
-      "url": "https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern",
       "locations": [
-        "Austin, Texas, USA"
-      ],
-      "city_tag": "Austin",
-      "country": "us",
-      "region": "AMER",
-      "category": "Backend/Infra",
-      "posted": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Research Intern - Data Accelerator Pathfinding",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
-      "locations": [
-        "United States, California, Mountain View",
-        "United States, Oregon, Hillsboro"
+        "San Francisco, California, USA"
       ],
       "city_tag": "SF Bay Area",
       "country": "us",
       "region": "AMER",
-      "category": "Data",
-      "posted": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "category": "Software",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "Amazon",
+      "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
+      "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd",
+      "locations": [
+        "Seattle, Washington, USA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Research Intern - AI GPU Optimization for Inference",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+      "locations": [
+        "United States, Washington, Redmond"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
     },
     {
       "company": "Meta",
-      "title": "Research Scientist Intern, Physical Foundational Model (PhD)",
-      "url": "https://www.metacareers.com/jobs/2220426085498247",
+      "title": "Research Scientist Intern, Flexible and Stretchable Electronics (PhD)",
+      "url": "https://www.metacareers.com/jobs/1455976896722903",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-14",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "Meta",
+      "title": "Optical Engineering Intern — Display Systems Engineering, Reality Labs",
+      "url": "https://www.metacareers.com/jobs/1468763265366666",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Science Intern - Optimization and ML",
+      "url": "https://www.metacareers.com/jobs/1209043004893414",
       "locations": [
         "Redmond, WA"
       ],
@@ -65,8 +93,38 @@
       "region": "AMER",
       "category": "AI/ML",
       "posted": "2026-12-15",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "Meta",
+      "title": "Optical Engineering Intern (PhD), AR Display Engines",
+      "url": "https://www.metacareers.com/jobs/3579602805553049",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Intern, Machine Perception for Input and Interaction (PhD)",
+      "url": "https://www.metacareers.com/jobs/2621256928341063",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
     }
   ],
   "reopened_jobs": []

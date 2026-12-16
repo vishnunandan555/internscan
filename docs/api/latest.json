@@ -1,61 +1,74 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-15T15:34:09Z",
-  "new_count": 8,
-  "reopened_count": 3,
-  "total_active": 682,
+  "updated_at": "2026-12-16T09:34:40Z",
+  "new_count": 11,
+  "reopened_count": 0,
+  "total_active": 684,
   "new_jobs": [
     {
-      "company": "Salesforce",
-      "title": "Summer 2027 Intern - AI Builder",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1",
-      "locations": [
-        "New York - New York",
-        "New York, New York"
-      ],
-      "city_tag": "New York",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    {
       "company": "Amazon",
-      "title": "Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027",
-      "url": "https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027",
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern",
       "locations": [
-        "Austin, Texas, USA"
-      ],
-      "city_tag": "Austin",
-      "country": "us",
-      "region": "AMER",
-      "category": "Backend/Infra",
-      "posted": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Research Intern - Data Accelerator Pathfinding",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
-      "locations": [
-        "United States, California, Mountain View",
-        "United States, Oregon, Hillsboro"
+        "San Francisco, California, USA"
       ],
       "city_tag": "SF Bay Area",
       "country": "us",
       "region": "AMER",
-      "category": "Data",
-      "posted": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "category": "Software",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "Amazon",
+      "title": "Business Developer Intern - 2027 - 6 months",
+      "url": "https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months",
+      "locations": [
+        "Munich, Bavaria, DEU"
+      ],
+      "city_tag": "Munich",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "Amazon",
+      "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
+      "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd",
+      "locations": [
+        "Seattle, Washington, USA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
     },
     {
       "company": "Microsoft",
-      "title": "Applied Scientist Intern - Spoken-Language Text Generation",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138179",
+      "title": "Research Intern - AI GPU Optimization for Inference",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+      "locations": [
+        "United States, Washington, Redmond"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Applied Scientist Intern - Conversational Agents",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138158",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -64,28 +77,58 @@
       "region": "EMEA",
       "category": "AI/ML",
       "posted": "2026-12-15",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
     },
     {
-      "company": "Dell Technologies",
-      "title": "Undergraduate Intern",
-      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1/job/D11761",
+      "company": "Microsoft",
+      "title": "Applied Scientist Intern - Robust Multi-Person Detection",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138162",
       "locations": [
-        "Bengaluru, Karnataka, India"
+        "United Kingdom, Cambridgeshire, Cambridge"
       ],
-      "city_tag": "Bengaluru",
-      "country": "in",
-      "region": "APAC",
-      "category": "Software",
+      "city_tag": "Cambridge / Oxford",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "AI/ML",
       "posted": "2026-12-15",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
     },
     {
       "company": "Meta",
-      "title": "Research Scientist Intern, Physical Foundational Model (PhD)",
-      "url": "https://www.metacareers.com/jobs/2220426085498247",
+      "title": "Research Scientist Intern, Flexible and Stretchable Electronics (PhD)",
+      "url": "https://www.metacareers.com/jobs/1455976896722903",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-14",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "Meta",
+      "title": "Optical Engineering Intern — Display Systems Engineering, Reality Labs",
+      "url": "https://www.metacareers.com/jobs/1468763265366666",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Science Intern - Optimization and ML",
+      "url": "https://www.metacareers.com/jobs/1209043004893414",
       "locations": [
         "Redmond, WA"
       ],
@@ -94,85 +137,39 @@
       "region": "AMER",
       "category": "AI/ML",
       "posted": "2026-12-15",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
     },
     {
-      "company": "Snowflake",
-      "title": "Applied AI Intern - Warsaw 2027",
-      "url": "https://careers.snowflake.com/us/en/job/db558c7e-913d-4df2-8f19-56b67945bb52",
+      "company": "Meta",
+      "title": "Optical Engineering Intern (PhD), AR Display Engines",
+      "url": "https://www.metacareers.com/jobs/3579602805553049",
       "locations": [
-        "Warsaw, Poland"
+        "Redmond, WA"
       ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "company": "Bloomberg",
-      "title": "2027 Bloomberg Apprenticeship: Digital Technology Solutions Level 6 - Software Engineering",
-      "url": "https://bloomberg.avature.net/careers/JobDetail/2027-Bloomberg-Apprenticeship-Digital-Technology-Solutions-Level-6-Software-Engineering/46587",
-      "locations": [
-        "London, United Kingdom"
-      ],
-      "city_tag": "London",
-      "country": "uk",
-      "region": "EMEA",
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
       "category": "Software",
-      "posted": null,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "posted": "2026-12-07",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Intern, Machine Perception for Input and Interaction (PhD)",
+      "url": "https://www.metacareers.com/jobs/2621256928341063",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
     }
   ],
-  "reopened_jobs": [
-    {
-      "company": "Apple",
-      "title": "QA Automation Test Engineering Intern - Dublin, Ireland",
-      "url": "https://jobs.apple.com/en-us/details/200695155/qa-automation-test-engineering-intern-dublin-ireland",
-      "locations": [
-        "Dublin"
-      ],
-      "city_tag": "Dublin",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "QA",
-      "posted": "2026-12-14",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "EDT - FY27 Intern - Engineering Internship 2027 - 6 months, Cork",
-      "url": "https://careers.qualcomm.com/careers/job/446721045034?domain=qualcomm.com",
-      "locations": [
-        "Cork, Ireland"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-09-23",
-      "first_seen": "2026-10-15",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "company": "Amazon",
-      "title": "Operations Engineering Intern -  start date Q3 2027",
-      "url": "https://www.amazon.jobs/en/jobs/10537442/operations-engineering-intern-start-date-q3-2027",
-      "locations": [
-        "Barcelona, Catalonia, ESP"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-09-11",
-      "first_seen": "2026-10-15",
-      "last_seen": "2026-12-15"
-    }
-  ]
+  "reopened_jobs": []
 }

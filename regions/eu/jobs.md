@@ -2,14 +2,14 @@
 
 # 🇪🇺 Europe — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-15 21:04:09 IST** · 📌 **134** open verified internships
+> 🕐 Last updated: **2026-12-16 15:04:40 IST** · 📌 **135** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/eu/) · [⚡ **REST API**](https://internscan.vercel.app/eu/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **Europe**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (134)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (135)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -18,7 +18,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [AMD](#amd) | **1** |
 | [Accenture](#accenture) | **8** |
 | [Adobe](#adobe) | **1** |
-| [Amazon](#amazon) | **21** |
+| [Amazon](#amazon) | **22** |
 | [Apple](#apple) | **12** |
 | [Cisco](#cisco) | **2** |
 | [Databricks](#databricks) | **3** |
@@ -46,7 +46,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [AI Engineer Intern (Life Sciences)](https://careers.amd.com/careers-home/jobs/105267) ✨ | AI/ML | Helsinki, Finland | 2026-12-07 | 2026-12-08 |
+| [AI Engineer Intern (Life Sciences)](https://careers.amd.com/careers-home/jobs/105267) | AI/ML | Helsinki, Finland | 2026-12-07 | 2026-12-08 |
 
 [⬆️ Back to Top](#top) · [📋 View Europe Companies](companies.md)
 
@@ -77,6 +77,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [Business Developer Intern - 2027 - 6 months](https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months) ✨ | Software | Munich | 2026-12-16 | 2026-12-16 |
 | [Hardware Development Intern, RIVR](https://www.amazon.jobs/en/jobs/10623064/hardware-development-intern-rivr) ✨ | Hardware/Silicon | Zurich | 2026-12-10 | 2026-12-11 |
 | [Hardware Development Intern, RIVR](https://www.amazon.jobs/en/jobs/10623039/hardware-development-intern-rivr) ✨ | Hardware/Silicon | Zurich | 2026-12-08 | 2026-12-09 |
 | [2027 Software Dev Engineer Internship, AWS EC2](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) | Software | Berlin | 2026-11-26 | 2026-11-27 |
@@ -303,8 +304,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Software Engineer, Intern (Summer or Winter)](https://stripe.com/jobs/search?gh_jid=8097801) | Software | Dublin | 2026-11-23 | 2026-10-15 |
-| [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130807) | Software | Bucharest | 2026-11-19 | 2026-10-15 |
+| [Software Engineer, Intern (Summer or Winter)](https://stripe.com/jobs/search?gh_jid=8097801) | Software | Dublin | 2026-12-15 | 2026-10-15 |
+| [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130807) | Software | Bucharest | 2026-12-15 | 2026-10-15 |
 
 [⬆️ Back to Top](#top) · [📋 View Europe Companies](companies.md)
 
