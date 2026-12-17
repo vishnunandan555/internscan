@@ -2,7 +2,7 @@
 
 # 🇮🇳 India — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-16 15:04:40 IST** · 📌 **21** open verified internships
+> 🕐 Last updated: **2026-12-17 07:22:28 IST** · 📌 **21** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (70)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/) · [⚡ **REST API**](https://internscan.vercel.app/in/api/active.json)
@@ -15,7 +15,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Company | Open Internships in India |
 |---|:---:|
-| [Cisco](#cisco) | **1** |
 | [CloudSEK](#cloudsek) | **2** |
 | [Discover Dollar](#discover-dollar) | **3** |
 | [Google](#google) | **3** |
@@ -26,6 +25,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [PayPal](#paypal) | **1** |
 | [Qualcomm](#qualcomm) | **2** |
 | [Rubrik](#rubrik) | **1** |
+| [Salesforce](#salesforce) | **1** |
 | [Walmart Global Tech](#walmart-global-tech) | **1** |
 
 ---
@@ -33,14 +33,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 <a id="open-internships"></a>
 
 ## 💼 Open Internship Postings
-
-### Cisco
-
-| Role | Category | Hub / Location | Posted | First seen |
-|---|---|---|---|---|
-| [ASIC Engineer - Spring Internship hiring.](https://careers.cisco.com/global/en/job/2032859) ✨ | Hardware/Silicon | Bengaluru | 2026-12-15 | 2026-12-10 |
-
-[⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 
 ### CloudSEK
 
@@ -128,6 +120,14 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Software Engineer (UI) - Winter Intern](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) | Software | Bengaluru | 2026-12-14 | 2026-11-27 |
+
+[⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
+
+### Salesforce
+
+| Role | Category | Hub / Location | Posted | First seen |
+|---|---|---|---|---|
+| [Summer 2027 Intern - Software Engineer](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715) | Software | Bengaluru | 2026-12-17 | 2026-09-17 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 

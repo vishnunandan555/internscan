@@ -1,25 +1,55 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-16T09:34:40Z",
-  "new_count": 1,
+  "updated_at": "2026-12-17T01:52:28Z",
+  "new_count": 3,
   "reopened_count": 0,
-  "total_active": 135,
+  "total_active": 132,
   "new_jobs": [
     {
-      "company": "Amazon",
-      "title": "Business Developer Intern - 2027 - 6 months",
-      "url": "https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months",
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Artificial Intelligence Internship: PhD Student Level, Barcelona",
+      "url": "https://careers.qualcomm.com/careers/job/446722367577?domain=qualcomm.com",
       "locations": [
-        "Munich, Bavaria, DEU"
+        "Spain - Remote, Spain"
       ],
-      "city_tag": "Munich",
+      "city_tag": "Remote (EU)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "company": "AMD",
+      "title": "LLM Inference Optimisation Intern",
+      "url": "https://careers.amd.com/careers-home/jobs/106818",
+      "locations": [
+        "Helsinki, Finland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Software Engineering INTERN",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138795",
+      "locations": [
+        "Spain, Barcelona, Barcelona"
+      ],
+      "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
       "category": "Software",
       "posted": "2026-12-16",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     }
   ],
   "reopened_jobs": []

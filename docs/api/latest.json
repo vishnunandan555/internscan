@@ -1,59 +1,59 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-16T09:34:40Z",
-  "new_count": 11,
-  "reopened_count": 0,
-  "total_active": 684,
+  "updated_at": "2026-12-17T01:52:28Z",
+  "new_count": 10,
+  "reopened_count": 2,
+  "total_active": 687,
   "new_jobs": [
     {
-      "company": "Amazon",
-      "title": "Software Engineering Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern",
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Artificial Intelligence Internship: PhD Student Level, Barcelona",
+      "url": "https://careers.qualcomm.com/careers/job/446722367577?domain=qualcomm.com",
       "locations": [
-        "San Francisco, California, USA"
+        "Spain - Remote, Spain"
       ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-15",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
-    },
-    {
-      "company": "Amazon",
-      "title": "Business Developer Intern - 2027 - 6 months",
-      "url": "https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months",
-      "locations": [
-        "Munich, Bavaria, DEU"
-      ],
-      "city_tag": "Munich",
+      "city_tag": "Remote (EU)",
       "country": "eu",
       "region": "EMEA",
-      "category": "Software",
+      "category": "AI/ML",
       "posted": "2026-12-16",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "company": "AMD",
+      "title": "LLM Inference Optimisation Intern",
+      "url": "https://careers.amd.com/careers-home/jobs/106818",
+      "locations": [
+        "Helsinki, Finland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "company": "Amazon",
-      "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
-      "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd",
+      "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+      "url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
       "locations": [
-        "Seattle, Washington, USA"
+        "Boston, Massachusetts, USA"
       ],
-      "city_tag": "Seattle",
+      "city_tag": "Boston",
       "country": "us",
       "region": "AMER",
-      "category": "Software",
+      "category": "AI/ML",
       "posted": "2026-12-16",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "company": "Microsoft",
-      "title": "Research Intern - AI GPU Optimization for Inference",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+      "title": "Research Intern - Efficient AI",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
       "locations": [
         "United States, Washington, Redmond"
       ],
@@ -61,14 +61,29 @@
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-15",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "company": "Microsoft",
-      "title": "Applied Scientist Intern - Conversational Agents",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138158",
+      "title": "Software Engineering INTERN",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138795",
+      "locations": [
+        "Spain, Barcelona, Barcelona"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Applied Scientist Intern - AI Agent Safety",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138802",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -76,14 +91,14 @@
       "country": "uk",
       "region": "EMEA",
       "category": "AI/ML",
-      "posted": "2026-12-15",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "company": "Microsoft",
-      "title": "Applied Scientist Intern - Robust Multi-Person Detection",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138162",
+      "title": "Research Intern - AI Agents, LLM Efficiency & GPU Optimization",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138809",
       "locations": [
         "United Kingdom, Cambridgeshire, Cambridge"
       ],
@@ -91,85 +106,88 @@
       "country": "uk",
       "region": "EMEA",
       "category": "AI/ML",
-      "posted": "2026-12-15",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
-      "company": "Meta",
-      "title": "Research Scientist Intern, Flexible and Stretchable Electronics (PhD)",
-      "url": "https://www.metacareers.com/jobs/1455976896722903",
+      "company": "Microsoft",
+      "title": "Security Research: Internship Opportunities, SPEAR Team",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
       "locations": [
-        "Redmond, WA"
+        "United States, Washington, Redmond"
       ],
       "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "Security",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "company": "Nokia",
+      "title": "Bell Labs Machine Learning & AI Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-14",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "company": "Meta",
-      "title": "Optical Engineering Intern — Display Systems Engineering, Reality Labs",
-      "url": "https://www.metacareers.com/jobs/1468763265366666",
+      "title": "Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD)",
+      "url": "https://www.metacareers.com/jobs/1019098644606906",
       "locations": [
-        "Redmond, WA"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Science Intern - Optimization and ML",
-      "url": "https://www.metacareers.com/jobs/1209043004893414",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-15",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
-    },
-    {
-      "company": "Meta",
-      "title": "Optical Engineering Intern (PhD), AR Display Engines",
-      "url": "https://www.metacareers.com/jobs/3579602805553049",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-12-07",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Intern, Machine Perception for Input and Interaction (PhD)",
-      "url": "https://www.metacareers.com/jobs/2621256928341063",
-      "locations": [
-        "Sunnyvale, CA"
+        "Menlo Park, CA"
       ],
       "city_tag": "SF Bay Area",
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-15",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     }
   ],
-  "reopened_jobs": []
+  "reopened_jobs": [
+    {
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Software Engineer",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715",
+      "locations": [
+        "2 Locations",
+        "India, Bangalore"
+      ],
+      "city_tag": "Bengaluru",
+      "country": "in",
+      "region": "APAC",
+      "category": "Software",
+      "posted": "2026-12-17",
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "company": "Cisco",
+      "title": "Data Engineer I (Intern) - United States",
+      "url": "https://careers.cisco.com/global/en/job/2030131",
+      "locations": [
+        "Research Triangle Park, North Carolina, United States of America",
+        "San Jose, California, United States of America"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Data",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-17"
+    }
+  ]
 }

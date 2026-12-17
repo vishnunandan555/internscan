@@ -2,17 +2,18 @@
 
 # 🇬🇧 United Kingdom — Tracked Employers & ATS Coverage
 
-> 🕐 Last updated: **2026-12-16 15:04:40 IST**
+> 🕐 Last updated: **2026-12-17 07:22:28 IST**
 
 [💼 **View Active Openings (jobs.md)**](jobs.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/)
 
 This registry tracks employer coverage, ATS integrations, fallback adapters, and campus recruitment policies for **United Kingdom**.
 
-## 🟢 Directly Scraped Employers (31)
+## 🟢 Directly Scraped Employers (32)
 
 Official careers portals synced automatically via direct API adapters (Workday, Greenhouse, Lever, SmartRecruiters, Oracle HCM, Eightfold, custom APIs):
 
 - AMD
+- Adobe
 - Amazon
 - Apple
 - Bloomberg
@@ -26,7 +27,6 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - GitLab
 - Google
 - HPE
-- JPMorgan Chase
 - Jane Street
 - Meta
 - Microsoft
@@ -43,6 +43,7 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - Snowflake
 - Stripe
 - Twilio
+- Workday
 
 ## 🟡 Bot-Protected Employers (Google Jobs Fallback) (4)
 

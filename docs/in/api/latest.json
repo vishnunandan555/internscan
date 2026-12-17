@@ -1,10 +1,27 @@
 {
   "version": "2.0.0",
   "country": "in",
-  "updated_at": "2026-12-16T09:34:40Z",
+  "updated_at": "2026-12-17T01:52:28Z",
   "new_count": 0,
-  "reopened_count": 0,
+  "reopened_count": 1,
   "total_active": 21,
   "new_jobs": [],
-  "reopened_jobs": []
+  "reopened_jobs": [
+    {
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Software Engineer",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715",
+      "locations": [
+        "2 Locations",
+        "India, Bangalore"
+      ],
+      "city_tag": "Bengaluru",
+      "country": "in",
+      "region": "APAC",
+      "category": "Software",
+      "posted": "2026-12-17",
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-12-17"
+    }
+  ]
 }
