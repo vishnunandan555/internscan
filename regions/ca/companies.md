@@ -2,18 +2,16 @@
 
 # 🇨🇦 Canada — Tracked Employers & ATS Coverage
 
-> 🕐 Last updated: **2026-12-17 07:22:28 IST**
+> 🕐 Last updated: **2026-12-18 06:25:03 IST**
 
 [💼 **View Active Openings (jobs.md)**](jobs.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/ca/)
 
 This registry tracks employer coverage, ATS integrations, fallback adapters, and campus recruitment policies for **Canada**.
 
-## 🟢 Directly Scraped Employers (32)
+## 🟢 Directly Scraped Employers (29)
 
 Official careers portals synced automatically via direct API adapters (Workday, Greenhouse, Lever, SmartRecruiters, Oracle HCM, Eightfold, custom APIs):
 
-- AMD
-- Adobe
 - Amazon
 - Apple
 - Bloomberg
@@ -23,7 +21,6 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - Datadog
 - Dell Technologies
 - Elastic
-- GitHub
 - GitLab
 - Google
 - HPE
@@ -37,13 +34,13 @@ Official careers portals synced automatically via direct API adapters (Workday, 
 - Oracle
 - Pure Storage
 - Qualcomm
+- Red Hat
 - Rubrik
 - Salesforce
 - ServiceNow
 - Snowflake
 - Stripe
 - Twilio
-- Workday
 
 ## 🟡 Bot-Protected Employers (Google Jobs Fallback) (4)
 

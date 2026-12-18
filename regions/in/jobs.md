@@ -2,7 +2,7 @@
 
 # 🇮🇳 India — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-17 07:22:28 IST** · 📌 **21** open verified internships
+> 🕐 Last updated: **2026-12-18 06:25:03 IST** · 📌 **21** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (70)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/) · [⚡ **REST API**](https://internscan.vercel.app/in/api/active.json)
@@ -24,8 +24,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [NVIDIA](#nvidia) | **1** |
 | [PayPal](#paypal) | **1** |
 | [Qualcomm](#qualcomm) | **2** |
-| [Rubrik](#rubrik) | **1** |
-| [Salesforce](#salesforce) | **1** |
+| [Red Hat](#red-hat) | **2** |
 | [Walmart Global Tech](#walmart-global-tech) | **1** |
 
 ---
@@ -57,7 +56,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)](https://www.google.com/about/careers/applications/jobs/results/139460656104383174) ✨ | Software | Bengaluru | 2026-12-10 | 2026-12-10 |
+| [Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)](https://www.google.com/about/careers/applications/jobs/results/139460656104383174) | Software | Bengaluru | 2026-12-10 | 2026-12-10 |
 | [Software Engineering PhD Intern, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/109976286780105414) | Software | Bengaluru | 2026-09-07 | 2026-09-17 |
 | [Silicon Engineering Intern, PhD, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/109375266236572358) | Hardware/Silicon | Bengaluru | 2026-09-07 | 2026-09-17 |
 
@@ -115,19 +114,12 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 
-### Rubrik
+### Red Hat
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Software Engineer (UI) - Winter Intern](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) | Software | Bengaluru | 2026-12-14 | 2026-11-27 |
-
-[⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
-
-### Salesforce
-
-| Role | Category | Hub / Location | Posted | First seen |
-|---|---|---|---|---|
-| [Summer 2027 Intern - Software Engineer](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715) | Software | Bengaluru | 2026-12-17 | 2026-09-17 |
+| [Apprentice – Associate Data Scientist (AI & Data)](https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138) ✨ | Data | Pune | 2026-12-16 | 2026-12-18 |
+| [Apprentice - Associate Software Engineer](https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139) ✨ | Software | Pune | 2026-12-16 | 2026-12-18 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 

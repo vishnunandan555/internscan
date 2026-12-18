@@ -2,14 +2,14 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-17 07:22:28 IST** · 📌 **51** open verified internships
+> 🕐 Last updated: **2026-12-18 06:25:03 IST** · 📌 **53** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **United Kingdom**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (51)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (53)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -22,10 +22,10 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Bloomberg](#bloomberg) | **1** |
 | [Databricks](#databricks) | **1** |
 | [Google](#google) | **1** |
-| [HPE](#hpe) | **3** |
+| [HPE](#hpe) | **4** |
 | [JPMorgan Chase](#jpmorgan-chase) | **1** |
 | [Meta](#meta) | **10** |
-| [Microsoft](#microsoft) | **7** |
+| [Microsoft](#microsoft) | **8** |
 | [Qualcomm](#qualcomm) | **5** |
 | [Stripe](#stripe) | **1** |
 | [Visa](#visa) | **3** |
@@ -110,6 +110,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [Hybrid Cloud Intern (Placement Year)](https://careers.hpe.com/us/en/job/1216768) ✨ | Backend/Infra | Winnersh, Berkshire | 2026-12-17 | 2026-12-18 |
 | [Business Cloud Intern](https://careers.hpe.com/us/en/job/1216748) | Backend/Infra | Winnersh, Berkshire | 2026-11-18 | 2026-11-19 |
 | [Sales Programmes Intern - High Performance Computing & AI](https://careers.hpe.com/us/en/job/1216776) | AI/ML | Winnersh, Berkshire | 2026-11-13 | 2026-11-14 |
 | [Networking Intern - Placement Year](https://careers.hpe.com/us/en/job/1216282) | Backend/Infra | Winnersh | 2026-10-28 | 2026-10-16 |
@@ -145,6 +146,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [Cambridge Research Intern - Systems for efficient LLM inference](https://apply.careers.microsoft.com/careers/job/1970393557139610) ✨ | AI/ML | Cambridge / Oxford | 2026-12-17 | 2026-12-18 |
 | [Research Intern - AI Agents, LLM Efficiency & GPU Optimization](https://apply.careers.microsoft.com/careers/job/1970393557138809) ✨ | AI/ML | Cambridge / Oxford | 2026-12-16 | 2026-12-17 |
 | [Applied Scientist Intern - AI Agent Safety](https://apply.careers.microsoft.com/careers/job/1970393557138802) ✨ | AI/ML | Cambridge / Oxford | 2026-12-16 | 2026-12-17 |
 | [Applied Scientist Intern - Spoken-Language Text Generation](https://apply.careers.microsoft.com/careers/job/1970393557138179) ✨ | AI/ML | Cambridge / Oxford | 2026-12-15 | 2026-12-15 |

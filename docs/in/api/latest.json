@@ -1,27 +1,43 @@
 {
   "version": "2.0.0",
   "country": "in",
-  "updated_at": "2026-12-17T01:52:28Z",
-  "new_count": 0,
-  "reopened_count": 1,
+  "updated_at": "2026-12-18T00:55:03Z",
+  "new_count": 2,
+  "reopened_count": 0,
   "total_active": 21,
-  "new_jobs": [],
-  "reopened_jobs": [
+  "new_jobs": [
     {
-      "company": "Salesforce",
-      "title": "Summer 2027 Intern - Software Engineer",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715",
+      "company": "Red Hat",
+      "title": "Apprentice - Associate Software Engineer",
+      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
       "locations": [
-        "2 Locations",
-        "India, Bangalore"
+        "Pune - Tower 6",
+        "Pune, Tower 6"
       ],
-      "city_tag": "Bengaluru",
+      "city_tag": "Pune",
       "country": "in",
       "region": "APAC",
       "category": "Software",
-      "posted": "2026-12-17",
-      "first_seen": "2026-09-17",
-      "last_seen": "2026-12-17"
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "company": "Red Hat",
+      "title": "Apprentice – Associate Data Scientist (AI & Data)",
+      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
+      "locations": [
+        "Pune - Tower 6",
+        "Pune, Tower 6"
+      ],
+      "city_tag": "Pune",
+      "country": "in",
+      "region": "APAC",
+      "category": "Data",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     }
-  ]
+  ],
+  "reopened_jobs": []
 }

@@ -1,56 +1,61 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-17 01:51:18 UTC
+SCRAPE RUN SUMMARY — 2026-12-18 00:52:10 UTC
 ========================================================================
-Runtime:            69.7 seconds
+Runtime:            172.3 seconds
 Companies Scraped:  65 total
-  - Succeeded:      47
-  - Failed:         18
-Active India Roles: 553
+  - Succeeded:      45
+  - Failed:         20
+Active India Roles: 546
 Changes Detected:
   - New Additions:  +10
-  - Closed Roles:   -9
-  - Reopened Roles: ~2
+  - Closed Roles:   -11
+  - Reopened Roles: ~6
 ------------------------------------------------------------------------
 
 [NEW INTERNSHIPS ADDED]
-  + Qualcomm — FY27 Intern - Artificial Intelligence Internship: PhD Student Level, Barcelona (Remote (EU)) [AI/ML]
-    Apply: https://careers.qualcomm.com/careers/job/446722367577?domain=qualcomm.com
-  + AMD — LLM Inference Optimisation Intern (Europe (Other)) [AI/ML]
-    Apply: https://careers.amd.com/careers-home/jobs/106818
-  + Amazon — NLP Engineer Intern - Summer 2027, Artificial General Intelligence (Boston) [AI/ML]
-    Apply: https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence
-  + Microsoft — Research Intern - Efficient AI (Seattle) [AI/ML]
-    Apply: https://apply.careers.microsoft.com/careers/job/1970393557139312
-  + Microsoft — Software Engineering INTERN (Europe (Other)) [Software]
-    Apply: https://apply.careers.microsoft.com/careers/job/1970393557138795
-  + Microsoft — Applied Scientist Intern - AI Agent Safety (Cambridge / Oxford) [AI/ML]
-    Apply: https://apply.careers.microsoft.com/careers/job/1970393557138802
-  + Microsoft — Research Intern - AI Agents, LLM Efficiency & GPU Optimization (Cambridge / Oxford) [AI/ML]
-    Apply: https://apply.careers.microsoft.com/careers/job/1970393557138809
-  + Microsoft — Security Research: Internship Opportunities, SPEAR Team (Seattle) [Security]
-    Apply: https://apply.careers.microsoft.com/careers/job/1970393557114594
-  + Nokia — Bell Labs Machine Learning & AI Intern (US (Other)) [AI/ML]
-    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732
-  + Meta — Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD) (SF Bay Area) [AI/ML]
-    Apply: https://www.metacareers.com/jobs/1019098644606906
+  + Qualcomm — FY27 Intern - Product Security - 6 months, Germany (Berlin) [Security]
+    Apply: https://careers.qualcomm.com/careers/job/446722784045?domain=qualcomm.com
+  + Amazon — Software Dev Engineer Intern (Berlin) [Software]
+    Apply: https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern
+  + HPE — Hybrid Cloud Intern (Placement Year) (UK (Other)) [Backend/Infra]
+    Apply: https://careers.hpe.com/us/en/job/1216768
+  + Microsoft — Cambridge Research Intern - Systems for efficient LLM inference (Cambridge / Oxford) [AI/ML]
+    Apply: https://apply.careers.microsoft.com/careers/job/1970393557139610
+  + Red Hat — Apprentice - Associate Software Engineer (Pune) [Software]
+    Apply: https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139
+  + Red Hat — Apprentice – Associate Data Scientist (AI & Data) (Pune) [Data]
+    Apply: https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138
+  + Nokia — Internship Integrated high-speed circuits design (Europe (Other)) [Hardware/Silicon]
+    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42360
+  + Nokia — Bell Labs AI-RAN Systems Intern (US (Other)) [AI/ML]
+    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891
+  + Nokia — Bell Labs Applied AI/ML Research Solutions Intern (US (Other)) [AI/ML]
+    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941
+  + Meta — Research Scientist Intern, Multimodal Sensor Foundation Models (PhD) (US (Other)) [AI/ML]
+    Apply: https://www.metacareers.com/jobs/1559676779328422
 
 [INTERNSHIPS CLOSED]
-  - Adobe — 2027 Intern- Software Engineer (Europe (Other))
-  - Amazon — Business Developer Intern - 2027 - 6 months (Munich)
-  - Cisco — ASIC Engineer - Spring Internship hiring. (Bengaluru)
-  - Microsoft — Research Intern - AI GPU Optimization for Inference (Seattle)
-  - MongoDB — 2027 - Software Engineering Intern, AMER (SF Bay Area)
-  - Qualcomm — EDT - FY27 Intern - Engineering Internship 2027 - 6 months, Cork (Europe (Other))
-  - Qualcomm — FY27 Intern - CHERI-Based Prototype for Root of Trust Security -  6 months, Sophia (Europe (Other))
-  - Qualcomm — FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Linköping, Sweden (Europe (Other))
-  - Qualcomm — FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork (Europe (Other))
+  - Amazon — Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) (US (Other))
+  - Apple — QA Automation Test Engineering Intern - Dublin, Ireland (Dublin)
+  - HPE — Supply Planning & Analytics Intern (SF Bay Area)
+  - HPE — Wireless Hardware Engineering Intern (SF Bay Area)
+  - Meta — Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD) (Seattle)
+  - Meta — Research Scientist Intern, Foundation Model Optimization (PhD) (SF Bay Area)
+  - Oracle — OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027 (US (Other))
+  - Oracle — OCI Undergrad Technical Intern - Return Internship, Summer 2027 (US (Other))
+  - Qualcomm — FY27 Intern - Automotive Engineering Internship - Canada (16 months) (Canada (Other))
+  - Rubrik — Software Engineer (UI) - Winter Intern (Bengaluru)
+  - Salesforce — Summer 2027 Intern - Software Engineer (Bengaluru)
 
 [FAILED SCRAPERS]
+  × AMD: request failed after 3 attempts: GET https://careers.amd.com/api/jobs (HTTPSConn
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
+  × Adobe: request failed after 3 attempts: POST https://adobe.wd5.myworkdayjobs.com/wday/c
   × Autodesk: request failed after 3 attempts: POST https://autodesk.wd1.myworkdayjobs.com/wda
   × Barclays: request failed after 3 attempts: POST https://barclays.wd3.myworkdayjobs.com/wda
   × Broadcom (VMware): request failed after 3 attempts: POST https://broadcom.wd1.myworkdayjobs.com/wda
   × CrowdStrike: request failed after 3 attempts: POST https://crowdstrike.wd5.myworkdayjobs.com/
+  × GitHub: request failed after 3 attempts: GET https://www.github.careers/api/jobs (HTTPSC
   × Intel: request failed after 3 attempts: POST https://intel.wd1.myworkdayjobs.com/wday/c
   × JPMorgan Chase: Expecting value: line 1 column 1 (char 0)
   × Mastercard: request failed after 3 attempts: POST https://mastercard.wd1.myworkdayjobs.com/w
@@ -59,10 +64,9 @@ Changes Detected:
   × NVIDIA: request failed after 3 attempts: POST https://nvidia.wd5.myworkdayjobs.com/wday/
   × Palo Alto Networks: request failed after 3 attempts: POST https://paloaltonetworks.wd5.myworkdayjobs
   × PayPal: request failed after 3 attempts: POST https://paypal.wd1.myworkdayjobs.com/wday/
-  × Red Hat: request failed after 3 attempts: POST https://redhat.wd5.myworkdayjobs.com/wday/
-  × Target: request failed after 3 attempts: POST https://target.wd5.myworkdayjobs.com/wday/
   × Visa: request failed after 3 attempts: POST https://visa.wd5.myworkdayjobs.com/wday/cx
   × Walmart Global Tech: request failed after 3 attempts: POST https://walmart.wd504.myworkdayjobs.com/wd
   × Wells Fargo: request failed after 3 attempts: POST https://wf.wd1.myworkdayjobs.com/wday/cxs/
+  × Workday: request failed after 3 attempts: POST https://workday.wd5.myworkdayjobs.com/wday
 
 ========================================================================

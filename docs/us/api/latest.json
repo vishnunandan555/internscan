@@ -1,60 +1,15 @@
 {
   "version": "2.0.0",
   "country": "us",
-  "updated_at": "2026-12-17T01:52:28Z",
-  "new_count": 5,
-  "reopened_count": 1,
-  "total_active": 444,
+  "updated_at": "2026-12-18T00:55:03Z",
+  "new_count": 3,
+  "reopened_count": 2,
+  "total_active": 442,
   "new_jobs": [
     {
-      "company": "Amazon",
-      "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
-      "url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
-      "locations": [
-        "Boston, Massachusetts, USA"
-      ],
-      "city_tag": "Boston",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Research Intern - Efficient AI",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
-      "locations": [
-        "United States, Washington, Redmond"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Security Research: Internship Opportunities, SPEAR Team",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
-      "locations": [
-        "United States, Washington, Redmond"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "Security",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    },
-    {
       "company": "Nokia",
-      "title": "Bell Labs Machine Learning & AI Intern",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732",
+      "title": "Bell Labs AI-RAN Systems Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891",
       "locations": [
         "United States"
       ],
@@ -62,42 +17,72 @@
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "company": "Nokia",
+      "title": "Bell Labs Applied AI/ML Research Solutions Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     },
     {
       "company": "Meta",
-      "title": "Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD)",
-      "url": "https://www.metacareers.com/jobs/1019098644606906",
+      "title": "Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)",
+      "url": "https://www.metacareers.com/jobs/1559676779328422",
       "locations": [
-        "Menlo Park, CA"
+        "Burlingame, CA"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    }
+  ],
+  "reopened_jobs": [
+    {
+      "company": "Microsoft",
+      "title": "Research Intern - AI GPU Optimization for Inference",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+      "locations": [
+        "United States, Washington, Redmond"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Applied Science: PhD Internship Opportunities - Multiple Locations",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556986140",
+      "locations": [
+        "United States, California, Mountain View",
+        "United States, Washington, Redmond"
       ],
       "city_tag": "SF Bay Area",
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    }
-  ],
-  "reopened_jobs": [
-    {
-      "company": "Cisco",
-      "title": "Data Engineer I (Intern) - United States",
-      "url": "https://careers.cisco.com/global/en/job/2030131",
-      "locations": [
-        "Research Triangle Park, North Carolina, United States of America",
-        "San Jose, California, United States of America"
-      ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "Data",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-17"
+      "posted": "2026-12-17",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-18"
     }
   ]
 }

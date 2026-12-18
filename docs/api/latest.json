@@ -1,134 +1,123 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-17T01:52:28Z",
+  "updated_at": "2026-12-18T00:55:03Z",
   "new_count": 10,
-  "reopened_count": 2,
-  "total_active": 687,
+  "reopened_count": 6,
+  "total_active": 692,
   "new_jobs": [
     {
       "company": "Qualcomm",
-      "title": "FY27 Intern - Artificial Intelligence Internship: PhD Student Level, Barcelona",
-      "url": "https://careers.qualcomm.com/careers/job/446722367577?domain=qualcomm.com",
+      "title": "FY27 Intern - Product Security - 6 months, Germany",
+      "url": "https://careers.qualcomm.com/careers/job/446722784045?domain=qualcomm.com",
       "locations": [
-        "Spain - Remote, Spain"
+        "Amsterdam, North Holland, Netherlands",
+        "Berlin, Germany"
       ],
-      "city_tag": "Remote (EU)",
+      "city_tag": "Berlin",
       "country": "eu",
       "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    },
-    {
-      "company": "AMD",
-      "title": "LLM Inference Optimisation Intern",
-      "url": "https://careers.amd.com/careers-home/jobs/106818",
-      "locations": [
-        "Helsinki, Finland"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "category": "Security",
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     },
     {
       "company": "Amazon",
-      "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
-      "url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
+      "title": "Software Dev Engineer Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern",
       "locations": [
-        "Boston, Massachusetts, USA"
+        "Berlin, Berlin, DEU"
       ],
-      "city_tag": "Boston",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "city_tag": "Berlin",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "company": "HPE",
+      "title": "Hybrid Cloud Intern (Placement Year)",
+      "url": "https://careers.hpe.com/us/en/job/1216768",
+      "locations": [
+        "Winnersh, Berkshire, RG41 5TP",
+        "Winnersh, Berkshire, United Kingdom"
+      ],
+      "city_tag": "UK (Other)",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Backend/Infra",
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     },
     {
       "company": "Microsoft",
-      "title": "Research Intern - Efficient AI",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
+      "title": "Cambridge Research Intern - Systems for efficient LLM inference",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139610",
       "locations": [
-        "United States, Washington, Redmond"
+        "United Kingdom, Cambridgeshire, Cambridge"
       ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
+      "city_tag": "Cambridge / Oxford",
+      "country": "uk",
+      "region": "EMEA",
       "category": "AI/ML",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     },
     {
-      "company": "Microsoft",
-      "title": "Software Engineering INTERN",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138795",
+      "company": "Red Hat",
+      "title": "Apprentice - Associate Software Engineer",
+      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
       "locations": [
-        "Spain, Barcelona, Barcelona"
+        "Pune - Tower 6",
+        "Pune, Tower 6"
+      ],
+      "city_tag": "Pune",
+      "country": "in",
+      "region": "APAC",
+      "category": "Software",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "company": "Red Hat",
+      "title": "Apprentice – Associate Data Scientist (AI & Data)",
+      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
+      "locations": [
+        "Pune - Tower 6",
+        "Pune, Tower 6"
+      ],
+      "city_tag": "Pune",
+      "country": "in",
+      "region": "APAC",
+      "category": "Data",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "company": "Nokia",
+      "title": "Internship Integrated high-speed circuits design",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42360",
+      "locations": [
+        "France"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Applied Scientist Intern - AI Agent Safety",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138802",
-      "locations": [
-        "United Kingdom, Cambridgeshire, Cambridge"
-      ],
-      "city_tag": "Cambridge / Oxford",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Research Intern - AI Agents, LLM Efficiency & GPU Optimization",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138809",
-      "locations": [
-        "United Kingdom, Cambridgeshire, Cambridge"
-      ],
-      "city_tag": "Cambridge / Oxford",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Security Research: Internship Opportunities, SPEAR Team",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
-      "locations": [
-        "United States, Washington, Redmond"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "Security",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     },
     {
       "company": "Nokia",
-      "title": "Bell Labs Machine Learning & AI Intern",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732",
+      "title": "Bell Labs AI-RAN Systems Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891",
       "locations": [
         "United States"
       ],
@@ -136,58 +125,132 @@
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "company": "Nokia",
+      "title": "Bell Labs Applied AI/ML Research Solutions Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     },
     {
       "company": "Meta",
-      "title": "Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD)",
-      "url": "https://www.metacareers.com/jobs/1019098644606906",
+      "title": "Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)",
+      "url": "https://www.metacareers.com/jobs/1559676779328422",
       "locations": [
-        "Menlo Park, CA"
+        "Burlingame, CA"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    }
+  ],
+  "reopened_jobs": [
+    {
+      "company": "Qualcomm",
+      "title": "EDT - FY27 Intern - Engineering Internship 2027 - 6 months, Cork",
+      "url": "https://careers.qualcomm.com/careers/job/446721045034?domain=qualcomm.com",
+      "locations": [
+        "Cork, Ireland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-09-23",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Linköping, Sweden",
+      "url": "https://careers.qualcomm.com/careers/job/446722444291?domain=qualcomm.com",
+      "locations": [
+        "Linkoping, Sweden"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-01",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork",
+      "url": "https://careers.qualcomm.com/careers/job/446722561204?domain=qualcomm.com",
+      "locations": [
+        "Cork, Ireland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-12-09",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "company": "Amazon",
+      "title": "Business Developer Intern - 2027 - 6 months",
+      "url": "https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months",
+      "locations": [
+        "Munich, Bavaria, DEU"
+      ],
+      "city_tag": "Munich",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Research Intern - AI GPU Optimization for Inference",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+      "locations": [
+        "United States, Washington, Redmond"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Applied Science: PhD Internship Opportunities - Multiple Locations",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556986140",
+      "locations": [
+        "United States, California, Mountain View",
+        "United States, Washington, Redmond"
       ],
       "city_tag": "SF Bay Area",
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    }
-  ],
-  "reopened_jobs": [
-    {
-      "company": "Salesforce",
-      "title": "Summer 2027 Intern - Software Engineer",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715",
-      "locations": [
-        "2 Locations",
-        "India, Bangalore"
-      ],
-      "city_tag": "Bengaluru",
-      "country": "in",
-      "region": "APAC",
-      "category": "Software",
       "posted": "2026-12-17",
-      "first_seen": "2026-09-17",
-      "last_seen": "2026-12-17"
-    },
-    {
-      "company": "Cisco",
-      "title": "Data Engineer I (Intern) - United States",
-      "url": "https://careers.cisco.com/global/en/job/2030131",
-      "locations": [
-        "Research Triangle Park, North Carolina, United States of America",
-        "San Jose, California, United States of America"
-      ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "Data",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-17"
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-18"
     }
   ]
 }
