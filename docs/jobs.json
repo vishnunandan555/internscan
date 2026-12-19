@@ -10383,7 +10383,7 @@
       "country": "us",
       "external_id": "210774454",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
       "locations": [
         "Columbus, OH, United States",
         "New York, NY, United States",
@@ -10477,7 +10477,7 @@
       "country": "us",
       "external_id": "210800354",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
       "locations": [
         "New York, NY, United States"
       ],
@@ -10494,7 +10494,7 @@
       "country": "uk",
       "external_id": "210800615",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
       "locations": [
         "LONDON, United Kingdom"
       ],
@@ -20878,9 +20878,10 @@
       "url": "https://careers.qualcomm.com/careers/job/446722172701?domain=qualcomm.com"
     },
     "qualcomm:446722176432": {
-      "active": true,
+      "active": false,
       "category": "AI/ML",
       "city_tag": "Canada (Other)",
+      "closed": "2026-12-19",
       "company": "Qualcomm",
       "country": "ca",
       "external_id": "446722176432",
@@ -20895,9 +20896,10 @@
       "url": "https://careers.qualcomm.com/careers/job/446722176432?domain=qualcomm.com"
     },
     "qualcomm:446722197636": {
-      "active": true,
+      "active": false,
       "category": "Software",
       "city_tag": "UK (Other)",
+      "closed": "2026-12-19",
       "company": "Qualcomm",
       "country": "uk",
       "external_id": "446722197636",
@@ -21151,6 +21153,23 @@
       "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
       "url": "https://careers.qualcomm.com/careers/job/446722788318?domain=qualcomm.com"
     },
+    "qualcomm:446722813260": {
+      "active": true,
+      "category": "AI/ML",
+      "city_tag": "Amsterdam",
+      "company": "Qualcomm",
+      "country": "eu",
+      "external_id": "446722813260",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "locations": [
+        "Amsterdam, North Holland, Netherlands"
+      ],
+      "posted": "2026-12-18",
+      "region": "EMEA",
+      "title": "FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam",
+      "url": "https://careers.qualcomm.com/careers/job/446722813260?domain=qualcomm.com"
+    },
     "red-hat:R-058560": {
       "active": false,
       "category": "Software",
@@ -21380,7 +21399,7 @@
         "2 Locations",
         "California, San Francisco"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "region": "AMER",
       "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
@@ -21490,7 +21509,7 @@
         "New York - New York",
         "New York, New York"
       ],
-      "posted": "2026-12-15",
+      "posted": "2026-12-14",
       "region": "AMER",
       "title": "Summer 2027 Intern - AI Builder",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1"
@@ -22963,5 +22982,5 @@
       "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/CHARLOTTE-NC/XMLNAME-2027-Technology-Summer-Internship---Early-Careers--Cybersecurity-_R-583417"
     }
   },
-  "updated_at": "2026-12-19T00:49:35Z"
+  "updated_at": "2026-12-19T23:59:10Z"
 }

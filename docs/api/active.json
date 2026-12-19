@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-19T00:49:35Z",
-  "total_active": 693,
+  "updated_at": "2026-12-19T23:59:10Z",
+  "total_active": 692,
   "jobs": [
     {
       "company": "Rubrik",
@@ -34,31 +34,16 @@
       "last_seen": "2026-12-19"
     },
     {
-      "company": "Nokia",
-      "title": "Mobile Network System Intern",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43143",
+      "company": "Qualcomm",
+      "title": "FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam",
+      "url": "https://careers.qualcomm.com/careers/job/446722813260?domain=qualcomm.com",
       "locations": [
-        "United States"
+        "Amsterdam, North Holland, Netherlands"
       ],
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "category": "Mobile",
-      "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
-      "company": "Nokia",
-      "title": "Mobile Network System Intern",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43144",
-      "locations": [
-        "United States"
-      ],
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "category": "Mobile",
+      "city_tag": "Amsterdam",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
       "posted": "2026-12-18",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19"
@@ -82,21 +67,6 @@
       "company": "Nokia",
       "title": "PhD Internship Programmable Hardware Acceleration for Fully Homomorphic Encryption (FHE)",
       "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42816",
-      "locations": [
-        "Belgium"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Hardware/Silicon",
-      "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
-      "company": "Nokia",
-      "title": "Master Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42819",
       "locations": [
         "Belgium"
       ],
@@ -139,6 +109,51 @@
       "last_seen": "2026-12-19"
     },
     {
+      "company": "Nokia",
+      "title": "Master Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42819",
+      "locations": [
+        "Belgium"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Nokia",
+      "title": "Mobile Network System Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43143",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Mobile",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Nokia",
+      "title": "Mobile Network System Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43144",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Mobile",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
       "company": "Microsoft",
       "title": "Research Intern - AI Systems Architecture & Codesign",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
@@ -156,21 +171,6 @@
     },
     {
       "company": "Meta",
-      "title": "Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)",
-      "url": "https://www.metacareers.com/jobs/2700681457060166",
-      "locations": [
-        "London, UK"
-      ],
-      "city_tag": "London",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
-      "company": "Meta",
       "title": "Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI",
       "url": "https://www.metacareers.com/jobs/1584010830440215",
       "locations": [
@@ -181,6 +181,21 @@
       "region": "EMEA",
       "category": "AI/ML",
       "posted": "2026-12-16",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)",
+      "url": "https://www.metacareers.com/jobs/2700681457060166",
+      "locations": [
+        "London, UK"
+      ],
+      "city_tag": "London",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-18",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19"
     },
@@ -216,21 +231,6 @@
     },
     {
       "company": "Amazon",
-      "title": "Hardware Development Intern - Testing, RIVR",
-      "url": "https://www.amazon.jobs/en/jobs/10633251/hardware-development-intern-testing-rivr",
-      "locations": [
-        "Zurich, Zurich, CHE"
-      ],
-      "city_tag": "Zurich",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Hardware/Silicon",
-      "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
-      "company": "Amazon",
       "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
       "url": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition",
       "locations": [
@@ -240,6 +240,21 @@
       "country": "eu",
       "region": "EMEA",
       "category": "AI/ML",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Amazon",
+      "title": "Hardware Development Intern - Testing, RIVR",
+      "url": "https://www.amazon.jobs/en/jobs/10633251/hardware-development-intern-testing-rivr",
+      "locations": [
+        "Zurich, Zurich, CHE"
+      ],
+      "city_tag": "Zurich",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
       "posted": "2026-12-18",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19"
@@ -740,7 +755,7 @@
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-15",
+      "posted": "2026-12-14",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-19"
     },
@@ -909,7 +924,7 @@
       "country": "us",
       "region": "AMER",
       "category": "Backend/Infra",
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-19"
     },
@@ -2624,21 +2639,6 @@
     },
     {
       "company": "Qualcomm",
-      "title": "FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough",
-      "url": "https://careers.qualcomm.com/careers/job/446722197636?domain=qualcomm.com",
-      "locations": [
-        "Farnborough, United Kingdom"
-      ],
-      "city_tag": "UK (Other)",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-11-18",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
-    },
-    {
-      "company": "Qualcomm",
       "title": "FY27 Intern - Engineering Internship - 3 months, Farnborough",
       "url": "https://careers.qualcomm.com/careers/job/446722197770?domain=qualcomm.com",
       "locations": [
@@ -2805,21 +2805,6 @@
       "category": "Backend/Infra",
       "posted": "2026-11-18",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - AI/Machine Learning Internship Internship - Canada (16 months)",
-      "url": "https://careers.qualcomm.com/careers/job/446722176432?domain=qualcomm.com",
-      "locations": [
-        "Markham, Ontario, Canada"
-      ],
-      "city_tag": "Canada (Other)",
-      "country": "ca",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-11-17",
-      "first_seen": "2026-11-18",
       "last_seen": "2026-12-19"
     },
     {
@@ -6818,7 +6803,7 @@
       "category": "AI/ML",
       "posted": "2026-10-15",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-19"
     },
     {
       "company": "Intel",
@@ -8396,7 +8381,7 @@
       "category": "Data",
       "posted": "2026-12-03",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-19"
     },
     {
       "company": "JPMorgan Chase",
@@ -8411,7 +8396,7 @@
       "category": "AI/ML",
       "posted": "2026-10-14",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-19"
     },
     {
       "company": "Intel",

@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-19T00:49:35Z",
-  "total_active_global": 693,
+  "updated_at": "2026-12-19T23:59:10Z",
+  "total_active_global": 692,
   "countries": {
     "in": {
       "name": "India",
@@ -38,7 +38,7 @@
       "name": "Canada",
       "flag": "🇨🇦",
       "currency": "CAD",
-      "active_count": 36,
+      "active_count": 35,
       "tracked_companies": 53,
       "hubs": [
         "Toronto",
@@ -52,7 +52,7 @@
       "name": "United Kingdom",
       "flag": "🇬🇧",
       "currency": "GBP",
-      "active_count": 53,
+      "active_count": 52,
       "tracked_companies": 53,
       "hubs": [
         "London",
@@ -64,7 +64,7 @@
       "name": "Europe",
       "flag": "🇪🇺",
       "currency": "EUR",
-      "active_count": 144,
+      "active_count": 145,
       "tracked_companies": 53,
       "hubs": [
         "Berlin",

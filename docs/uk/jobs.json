@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-19T00:49:35Z",
+  "updated_at": "2026-12-19T23:59:10Z",
   "jobs": {
     "meta:2700681457060166": {
       "uid": "meta:2700681457060166",
+      "active": true,
+      "category": "AI/ML",
+      "city_tag": "London",
       "company": "Meta",
+      "country": "uk",
       "external_id": "2700681457060166",
-      "title": "Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)",
-      "url": "https://www.metacareers.com/jobs/2700681457060166",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "locations": [
         "London, UK"
       ],
-      "category": "AI/ML",
-      "city_tag": "London",
-      "country": "uk",
-      "region": "EMEA",
       "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "active": true
+      "region": "EMEA",
+      "title": "Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)",
+      "url": "https://www.metacareers.com/jobs/2700681457060166"
     },
     "microsoft:1970393557139610": {
       "uid": "microsoft:1970393557139610",
@@ -326,24 +326,6 @@
       "region": "EMEA",
       "title": "Research Intern - Machine Learning for Biology and Healthcare",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557075448"
-    },
-    "qualcomm:446722197636": {
-      "uid": "qualcomm:446722197636",
-      "active": true,
-      "category": "Software",
-      "city_tag": "UK (Other)",
-      "company": "Qualcomm",
-      "country": "uk",
-      "external_id": "446722197636",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-19",
-      "locations": [
-        "Farnborough, United Kingdom"
-      ],
-      "posted": "2026-11-18",
-      "region": "EMEA",
-      "title": "FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough",
-      "url": "https://careers.qualcomm.com/careers/job/446722197636?domain=qualcomm.com"
     },
     "qualcomm:446722197770": {
       "uid": "qualcomm:446722197770",
@@ -811,7 +793,7 @@
       "country": "uk",
       "external_id": "210800615",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
       "locations": [
         "LONDON, United Kingdom"
       ],

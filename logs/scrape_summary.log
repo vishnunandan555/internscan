@@ -1,69 +1,24 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-19 00:46:39 UTC
+SCRAPE RUN SUMMARY — 2026-12-19 23:56:35 UTC
 ========================================================================
-Runtime:            176.4 seconds
+Runtime:            155.6 seconds
 Companies Scraped:  65 total
-  - Succeeded:      43
-  - Failed:         22
-Active India Roles: 545
+  - Succeeded:      45
+  - Failed:         20
+Active India Roles: 547
 Changes Detected:
-  - New Additions:  +16
-  - Closed Roles:   -17
-  - Reopened Roles: ~2
+  - New Additions:  +1
+  - Closed Roles:   -2
+  - Reopened Roles: ~0
 ------------------------------------------------------------------------
 
 [NEW INTERNSHIPS ADDED]
-  + Google — Research Scientist PhD Intern, Summer 2027 (Hyderabad) [AI/ML]
-    Apply: https://www.google.com/about/careers/applications/jobs/results/116926126638408390
-  + Apple — Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation (Boston) [Data]
-    Apply: https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation
-  + Qualcomm — FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg (Europe (Other)) [AI/ML]
-    Apply: https://careers.qualcomm.com/careers/job/446722788318?domain=qualcomm.com
-  + Amazon — Hardware Development Intern - Testing, RIVR (Zurich) [Hardware/Silicon]
-    Apply: https://www.amazon.jobs/en/jobs/10633251/hardware-development-intern-testing-rivr
-  + Amazon — 2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition (Zurich) [AI/ML]
-    Apply: https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition
-  + Microsoft — Research Intern - AI Systems Architecture & Codesign (SF Bay Area) [AI/ML]
-    Apply: https://apply.careers.microsoft.com/careers/job/1970393557140508
-  + Meta — Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD) (London) [AI/ML]
-    Apply: https://www.metacareers.com/jobs/2700681457060166
-  + Meta — Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI (Zurich) [AI/ML]
-    Apply: https://www.metacareers.com/jobs/1584010830440215
-  + Nokia — Mobile Network System Intern (US (Other)) [Mobile]
-    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43143
-  + Nokia — Mobile Network System Intern (US (Other)) [Mobile]
-    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43144
-  + Nokia — Quantum Optics and RF Hardware Intern (US (Other)) [Hardware/Silicon]
-    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42799
-  + Nokia — PhD Internship Programmable Hardware Acceleration for Fully Homomorphic Encryption (FHE) (Europe (Other)) [Hardware/Silicon]
-    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42816
-  + Nokia — Master Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms (Europe (Other)) [Hardware/Silicon]
-    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42819
-  + Nokia — PhD Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms for optical communications (Europe (Other)) [Hardware/Silicon]
-    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42817
-  + Nokia — Master Internship on hardware implementation for data movement of AI/ML algorithms and/or complex digital signal processing (Europe (Other)) [Hardware/Silicon]
-    Apply: https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42818
-  + Rubrik — Software Engineering Intern, Summer 2027 (SF Bay Area) [Software]
-    Apply: https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334
+  + Qualcomm — FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam (Amsterdam) [AI/ML]
+    Apply: https://careers.qualcomm.com/careers/job/446722813260?domain=qualcomm.com
 
 [INTERNSHIPS CLOSED]
-  - Amazon — Robotics - Software Development Engineer Intern (Toronto)
-  - Bloomberg — 2027 Bloomberg Apprenticeship: Digital Technology Solutions Level 6 - Software Engineering (London)
-  - Cisco — Software Engineer Embedded Systems I (Intern) - United States (SF Bay Area)
-  - Cisco — Hardware Engineer I (Intern) - United States (SF Bay Area)
-  - Cisco — Hardware Engineer II Intern - United States (SF Bay Area)
-  - Cisco — Software Consulting Engineer I (Intern) United States (US (Other))
-  - Datadog — Applied Science Intern (Europe (Other))
-  - HPE — Networking & Cybersecurity Intern (SF Bay Area)
-  - HPE — Wireless Networking Intern (SF Bay Area)
-  - Meta — Research Scientist Intern, Multimodal Behavioral Modeling, Hearing Science (PhD) (Seattle)
-  - Meta — Research Scientist Intern - Omnilingual - FAIR (Europe (Other))
-  - Meta — Research Scientist Intern, Agentic Robot Policy (PhD) (Seattle)
-  - Meta — Research Scientist Intern, FAIR – Multi-Agent Systems and Memory (PhD) (Seattle)
-  - Meta — Production Systems Engineering Intern (SF Bay Area)
-  - Microsoft — Software Engineering Intern - CTJ - TS (Seattle)
-  - Microsoft — Software Engineering Intern - CTJ - TS (US (Other))
-  - Microsoft — Research Intern - AI Systems Architecture and Efficient LLM Inference (Seattle)
+  - Qualcomm — FY27 Intern - AI/Machine Learning Internship Internship - Canada (16 months) (Canada (Other))
+  - Qualcomm — FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough (UK (Other))
 
 [FAILED SCRAPERS]
   × AMD: request failed after 3 attempts: GET https://careers.amd.com/api/jobs (HTTPSConn
@@ -73,9 +28,7 @@ Changes Detected:
   × Barclays: request failed after 3 attempts: POST https://barclays.wd3.myworkdayjobs.com/wda
   × Broadcom (VMware): request failed after 3 attempts: POST https://broadcom.wd1.myworkdayjobs.com/wda
   × CrowdStrike: request failed after 3 attempts: POST https://crowdstrike.wd5.myworkdayjobs.com/
-  × GitHub: request failed after 3 attempts: GET https://www.github.careers/api/jobs (HTTPSC
   × Intel: request failed after 3 attempts: POST https://intel.wd1.myworkdayjobs.com/wday/c
-  × JPMorgan Chase: Expecting value: line 1 column 1 (char 0)
   × Mastercard: request failed after 3 attempts: POST https://mastercard.wd1.myworkdayjobs.com/w
   × Micron: request failed after 3 attempts: POST https://micron.wd1.myworkdayjobs.com/wday/
   × Morgan Stanley: request failed after 3 attempts: POST https://ms.wd5.myworkdayjobs.com/wday/cxs/

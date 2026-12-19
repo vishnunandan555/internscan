@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-19T00:49:35Z",
-  "total_active": 144,
+  "updated_at": "2026-12-19T23:59:10Z",
+  "total_active": 145,
   "jobs": [
     {
       "company": "Qualcomm",
@@ -20,24 +20,24 @@
       "last_seen": "2026-12-19"
     },
     {
-      "company": "Nokia",
-      "title": "PhD Internship Programmable Hardware Acceleration for Fully Homomorphic Encryption (FHE)",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42816",
+      "company": "Qualcomm",
+      "title": "FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam",
+      "url": "https://careers.qualcomm.com/careers/job/446722813260?domain=qualcomm.com",
       "locations": [
-        "Belgium"
+        "Amsterdam, North Holland, Netherlands"
       ],
-      "city_tag": "Europe (Other)",
+      "city_tag": "Amsterdam",
       "country": "eu",
       "region": "EMEA",
-      "category": "Hardware/Silicon",
+      "category": "AI/ML",
       "posted": "2026-12-18",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19"
     },
     {
       "company": "Nokia",
-      "title": "Master Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42819",
+      "title": "PhD Internship Programmable Hardware Acceleration for Fully Homomorphic Encryption (FHE)",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42816",
       "locations": [
         "Belgium"
       ],
@@ -80,6 +80,21 @@
       "last_seen": "2026-12-19"
     },
     {
+      "company": "Nokia",
+      "title": "Master Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42819",
+      "locations": [
+        "Belgium"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
       "company": "Meta",
       "title": "Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI",
       "url": "https://www.metacareers.com/jobs/1584010830440215",
@@ -96,21 +111,6 @@
     },
     {
       "company": "Amazon",
-      "title": "Hardware Development Intern - Testing, RIVR",
-      "url": "https://www.amazon.jobs/en/jobs/10633251/hardware-development-intern-testing-rivr",
-      "locations": [
-        "Zurich, Zurich, CHE"
-      ],
-      "city_tag": "Zurich",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Hardware/Silicon",
-      "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
-      "company": "Amazon",
       "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
       "url": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition",
       "locations": [
@@ -120,6 +120,21 @@
       "country": "eu",
       "region": "EMEA",
       "category": "AI/ML",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Amazon",
+      "title": "Hardware Development Intern - Testing, RIVR",
+      "url": "https://www.amazon.jobs/en/jobs/10633251/hardware-development-intern-testing-rivr",
+      "locations": [
+        "Zurich, Zurich, CHE"
+      ],
+      "city_tag": "Zurich",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
       "posted": "2026-12-18",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19"

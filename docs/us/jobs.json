@@ -1,114 +1,114 @@
 {
-  "updated_at": "2026-12-19T00:49:35Z",
+  "updated_at": "2026-12-19T23:59:10Z",
   "jobs": {
     "rubrik:8187334": {
       "uid": "rubrik:8187334",
+      "active": true,
+      "category": "Software",
+      "city_tag": "SF Bay Area",
       "company": "Rubrik",
+      "country": "us",
       "external_id": "8187334",
-      "title": "Software Engineering Intern, Summer 2027",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "locations": [
         "Palo Alto, CA"
       ],
-      "category": "Software",
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
       "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "active": true
-    },
-    "nokia:43143": {
-      "uid": "nokia:43143",
-      "company": "Nokia",
-      "external_id": "43143",
-      "title": "Mobile Network System Intern",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43143",
-      "locations": [
-        "United States"
-      ],
-      "category": "Mobile",
-      "city_tag": "US (Other)",
-      "country": "us",
       "region": "AMER",
-      "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "active": true
-    },
-    "nokia:43144": {
-      "uid": "nokia:43144",
-      "company": "Nokia",
-      "external_id": "43144",
-      "title": "Mobile Network System Intern",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43144",
-      "locations": [
-        "United States"
-      ],
-      "category": "Mobile",
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "active": true
+      "title": "Software Engineering Intern, Summer 2027",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334"
     },
     "nokia:42799": {
       "uid": "nokia:42799",
+      "active": true,
+      "category": "Hardware/Silicon",
+      "city_tag": "US (Other)",
       "company": "Nokia",
+      "country": "us",
       "external_id": "42799",
-      "title": "Quantum Optics and RF Hardware Intern",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42799",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "locations": [
         "United States"
       ],
-      "category": "Hardware/Silicon",
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
       "posted": "2026-12-18",
+      "region": "AMER",
+      "title": "Quantum Optics and RF Hardware Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42799"
+    },
+    "nokia:43143": {
+      "uid": "nokia:43143",
+      "active": true,
+      "category": "Mobile",
+      "city_tag": "US (Other)",
+      "company": "Nokia",
+      "country": "us",
+      "external_id": "43143",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "active": true
+      "locations": [
+        "United States"
+      ],
+      "posted": "2026-12-18",
+      "region": "AMER",
+      "title": "Mobile Network System Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43143"
+    },
+    "nokia:43144": {
+      "uid": "nokia:43144",
+      "active": true,
+      "category": "Mobile",
+      "city_tag": "US (Other)",
+      "company": "Nokia",
+      "country": "us",
+      "external_id": "43144",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "locations": [
+        "United States"
+      ],
+      "posted": "2026-12-18",
+      "region": "AMER",
+      "title": "Mobile Network System Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43144"
     },
     "microsoft:1970393557140508": {
       "uid": "microsoft:1970393557140508",
+      "active": true,
+      "category": "AI/ML",
+      "city_tag": "SF Bay Area",
       "company": "Microsoft",
+      "country": "us",
       "external_id": "1970393557140508",
-      "title": "Research Intern - AI Systems Architecture & Codesign",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "locations": [
         "United States, California, Mountain View",
         "United States, Washington, Redmond"
       ],
-      "category": "AI/ML",
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
       "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "active": true
+      "region": "AMER",
+      "title": "Research Intern - AI Systems Architecture & Codesign",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508"
     },
     "apple:200701681": {
       "uid": "apple:200701681",
+      "active": true,
+      "category": "Data",
+      "city_tag": "Boston",
       "company": "Apple",
+      "country": "us",
       "external_id": "200701681",
-      "title": "Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation",
-      "url": "https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "locations": [
         "Cambridge"
       ],
-      "category": "Data",
-      "city_tag": "Boston",
-      "country": "us",
-      "region": "AMER",
       "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "active": true
+      "region": "AMER",
+      "title": "Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation",
+      "url": "https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation"
     },
     "nokia:42891": {
       "uid": "nokia:42891",
@@ -412,7 +412,7 @@
         "New York - New York",
         "New York, New York"
       ],
-      "posted": "2026-12-15",
+      "posted": "2026-12-14",
       "region": "AMER",
       "title": "Summer 2027 Intern - AI Builder",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1"
@@ -578,7 +578,7 @@
         "2 Locations",
         "California, San Francisco"
       ],
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "region": "AMER",
       "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
@@ -6233,7 +6233,7 @@
       "country": "us",
       "external_id": "210774454",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
       "locations": [
         "Columbus, OH, United States",
         "New York, NY, United States",
@@ -6254,7 +6254,7 @@
       "country": "us",
       "external_id": "210800354",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
       "locations": [
         "New York, NY, United States"
       ],

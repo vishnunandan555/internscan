@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-19T00:49:35Z",
+  "updated_at": "2026-12-19T23:59:10Z",
   "jobs": {
     "google:116926126638408390": {
       "uid": "google:116926126638408390",
+      "active": true,
+      "category": "AI/ML",
+      "city_tag": "Hyderabad",
       "company": "Google",
+      "country": "in",
       "external_id": "116926126638408390",
-      "title": "Research Scientist PhD Intern, Summer 2027",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/116926126638408390",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "locations": [
         "Hyderabad, Telangana, India"
       ],
-      "category": "AI/ML",
-      "city_tag": "Hyderabad",
-      "country": "in",
-      "region": "APAC",
       "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "active": true
+      "region": "APAC",
+      "title": "Research Scientist PhD Intern, Summer 2027",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/116926126638408390"
     },
     "red-hat:R-061138": {
       "uid": "red-hat:R-061138",
