@@ -1,41 +1,25 @@
 {
   "version": "2.0.0",
   "country": "uk",
-  "updated_at": "2026-12-18T00:55:03Z",
-  "new_count": 2,
+  "updated_at": "2026-12-19T00:49:35Z",
+  "new_count": 1,
   "reopened_count": 0,
   "total_active": 53,
   "new_jobs": [
     {
-      "company": "HPE",
-      "title": "Hybrid Cloud Intern (Placement Year)",
-      "url": "https://careers.hpe.com/us/en/job/1216768",
+      "company": "Meta",
+      "title": "Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)",
+      "url": "https://www.metacareers.com/jobs/2700681457060166",
       "locations": [
-        "Winnersh, Berkshire, RG41 5TP",
-        "Winnersh, Berkshire, United Kingdom"
+        "London, UK"
       ],
-      "city_tag": "UK (Other)",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "Backend/Infra",
-      "posted": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Cambridge Research Intern - Systems for efficient LLM inference",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139610",
-      "locations": [
-        "United Kingdom, Cambridgeshire, Cambridge"
-      ],
-      "city_tag": "Cambridge / Oxford",
+      "city_tag": "London",
       "country": "uk",
       "region": "EMEA",
       "category": "AI/ML",
-      "posted": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     }
   ],
   "reopened_jobs": []

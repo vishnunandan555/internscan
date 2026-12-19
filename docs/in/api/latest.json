@@ -1,43 +1,42 @@
 {
   "version": "2.0.0",
   "country": "in",
-  "updated_at": "2026-12-18T00:55:03Z",
-  "new_count": 2,
-  "reopened_count": 0,
-  "total_active": 21,
+  "updated_at": "2026-12-19T00:49:35Z",
+  "new_count": 1,
+  "reopened_count": 1,
+  "total_active": 23,
   "new_jobs": [
     {
-      "company": "Red Hat",
-      "title": "Apprentice - Associate Software Engineer",
-      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
+      "company": "Google",
+      "title": "Research Scientist PhD Intern, Summer 2027",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/116926126638408390",
       "locations": [
-        "Pune - Tower 6",
-        "Pune, Tower 6"
+        "Hyderabad, Telangana, India"
       ],
-      "city_tag": "Pune",
+      "city_tag": "Hyderabad",
+      "country": "in",
+      "region": "APAC",
+      "category": "AI/ML",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    }
+  ],
+  "reopened_jobs": [
+    {
+      "company": "Rubrik",
+      "title": "Software Engineer (CPD) - Winter Intern",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537",
+      "locations": [
+        "Bangalore"
+      ],
+      "city_tag": "Bengaluru",
       "country": "in",
       "region": "APAC",
       "category": "Software",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Red Hat",
-      "title": "Apprentice – Associate Data Scientist (AI & Data)",
-      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
-      "locations": [
-        "Pune - Tower 6",
-        "Pune, Tower 6"
-      ],
-      "city_tag": "Pune",
-      "country": "in",
-      "region": "APAC",
-      "category": "Data",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "posted": "2026-12-18",
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-12-19"
     }
-  ],
-  "reopened_jobs": []
+  ]
 }

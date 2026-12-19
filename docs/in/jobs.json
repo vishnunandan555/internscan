@@ -1,43 +1,61 @@
 {
-  "updated_at": "2026-12-18T00:55:03Z",
+  "updated_at": "2026-12-19T00:49:35Z",
   "jobs": {
-    "red-hat:R-061139": {
-      "uid": "red-hat:R-061139",
-      "company": "Red Hat",
-      "external_id": "R-061139",
-      "title": "Apprentice - Associate Software Engineer",
-      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
+    "google:116926126638408390": {
+      "uid": "google:116926126638408390",
+      "company": "Google",
+      "external_id": "116926126638408390",
+      "title": "Research Scientist PhD Intern, Summer 2027",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/116926126638408390",
       "locations": [
-        "Pune - Tower 6",
-        "Pune, Tower 6"
+        "Hyderabad, Telangana, India"
       ],
-      "category": "Software",
-      "city_tag": "Pune",
+      "category": "AI/ML",
+      "city_tag": "Hyderabad",
       "country": "in",
       "region": "APAC",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "active": true
     },
     "red-hat:R-061138": {
       "uid": "red-hat:R-061138",
+      "active": true,
+      "category": "Data",
+      "city_tag": "Pune",
       "company": "Red Hat",
+      "country": "in",
       "external_id": "R-061138",
-      "title": "Apprentice – Associate Data Scientist (AI & Data)",
-      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
       "locations": [
         "Pune - Tower 6",
         "Pune, Tower 6"
       ],
-      "category": "Data",
-      "city_tag": "Pune",
-      "country": "in",
-      "region": "APAC",
       "posted": "2026-12-16",
+      "region": "APAC",
+      "title": "Apprentice – Associate Data Scientist (AI & Data)",
+      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138"
+    },
+    "red-hat:R-061139": {
+      "uid": "red-hat:R-061139",
+      "active": true,
+      "category": "Software",
+      "city_tag": "Pune",
+      "company": "Red Hat",
+      "country": "in",
+      "external_id": "R-061139",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "active": true
+      "locations": [
+        "Pune - Tower 6",
+        "Pune, Tower 6"
+      ],
+      "posted": "2026-12-16",
+      "region": "APAC",
+      "title": "Apprentice - Associate Software Engineer",
+      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139"
     },
     "google:139460656104383174": {
       "uid": "google:139460656104383174",
@@ -48,7 +66,7 @@
       "country": "in",
       "external_id": "139460656104383174",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Bengaluru, Karnataka, India"
       ],
@@ -66,7 +84,7 @@
       "country": "in",
       "external_id": "1970393557022190",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "India, Multiple Locations, Multiple Locations"
       ],
@@ -84,7 +102,7 @@
       "country": "in",
       "external_id": "6272366004",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Bengaluru, Karnataka, India"
       ],
@@ -102,7 +120,7 @@
       "country": "in",
       "external_id": "1191423",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Bengaluru, Karnātaka, 560048",
         "Bengaluru, Karnātaka, India"
@@ -140,7 +158,7 @@
       "country": "in",
       "external_id": "1823027662342331",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Bangalore, India"
       ],
@@ -158,7 +176,7 @@
       "country": "in",
       "external_id": "1970393556917519",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "India, Multiple Locations, Multiple Locations"
       ],
@@ -176,7 +194,7 @@
       "country": "in",
       "external_id": "125740",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Bangalore, India",
         "Mangaluru, India"
@@ -195,7 +213,7 @@
       "country": "in",
       "external_id": "155175",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Bangalore, India"
       ],
@@ -213,7 +231,7 @@
       "country": "in",
       "external_id": "91847",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Bangalore"
       ],
@@ -231,7 +249,7 @@
       "country": "in",
       "external_id": "6115382004",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Bengaluru, Karnataka, India"
       ],
@@ -249,7 +267,7 @@
       "country": "in",
       "external_id": "1123459746795309",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Bangalore, India"
       ],
@@ -276,6 +294,24 @@
       "title": "(IND) Grad Intern - No Work Experience",
       "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935"
     },
+    "rubrik:8166537": {
+      "uid": "rubrik:8166537",
+      "active": true,
+      "category": "Software",
+      "city_tag": "Bengaluru",
+      "company": "Rubrik",
+      "country": "in",
+      "external_id": "8166537",
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-12-19",
+      "locations": [
+        "Bangalore"
+      ],
+      "posted": "2026-12-18",
+      "region": "APAC",
+      "title": "Software Engineer (CPD) - Winter Intern",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537"
+    },
     "qualcomm:446719784824": {
       "uid": "qualcomm:446719784824",
       "active": true,
@@ -285,7 +321,7 @@
       "country": "in",
       "external_id": "446719784824",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Bangalore, India",
         "Hyderabad, Telangāna, India"
@@ -304,7 +340,7 @@
       "country": "in",
       "external_id": "446719785836",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Hyderabad, Telangāna, India"
       ],
@@ -341,7 +377,7 @@
       "country": "in",
       "external_id": "1211843",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Bengaluru, Karnātaka, 560048",
         "Bengaluru, Karnātaka, India"
@@ -360,7 +396,7 @@
       "country": "in",
       "external_id": "109375266236572358",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Bengaluru, Karnataka, India",
         "Hyderabad, Telangana, India"
@@ -379,7 +415,7 @@
       "country": "in",
       "external_id": "109976286780105414",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "locations": [
         "Bengaluru, Karnataka, India",
         "Hyderabad, Telangana, India",

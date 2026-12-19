@@ -2,14 +2,14 @@
 
 # 🇮🇳 India — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-18 06:25:03 IST** · 📌 **21** open verified internships
+> 🕐 Last updated: **2026-12-19 06:19:35 IST** · 📌 **23** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (70)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/) · [⚡ **REST API**](https://internscan.vercel.app/in/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **India**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (21)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (23)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -17,7 +17,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|:---:|
 | [CloudSEK](#cloudsek) | **2** |
 | [Discover Dollar](#discover-dollar) | **3** |
-| [Google](#google) | **3** |
+| [Google](#google) | **4** |
 | [HPE](#hpe) | **2** |
 | [Meta](#meta) | **2** |
 | [Microsoft](#microsoft) | **2** |
@@ -25,6 +25,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [PayPal](#paypal) | **1** |
 | [Qualcomm](#qualcomm) | **2** |
 | [Red Hat](#red-hat) | **2** |
+| [Rubrik](#rubrik) | **1** |
 | [Walmart Global Tech](#walmart-global-tech) | **1** |
 
 ---
@@ -56,6 +57,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [Research Scientist PhD Intern, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/116926126638408390) ✨ | AI/ML | Hyderabad | 2026-12-18 | 2026-12-19 |
 | [Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)](https://www.google.com/about/careers/applications/jobs/results/139460656104383174) | Software | Bengaluru | 2026-12-10 | 2026-12-10 |
 | [Software Engineering PhD Intern, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/109976286780105414) | Software | Bengaluru | 2026-09-07 | 2026-09-17 |
 | [Silicon Engineering Intern, PhD, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/109375266236572358) | Hardware/Silicon | Bengaluru | 2026-09-07 | 2026-09-17 |
@@ -120,6 +122,14 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|---|---|---|---|
 | [Apprentice – Associate Data Scientist (AI & Data)](https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138) ✨ | Data | Pune | 2026-12-16 | 2026-12-18 |
 | [Apprentice - Associate Software Engineer](https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139) ✨ | Software | Pune | 2026-12-16 | 2026-12-18 |
+
+[⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
+
+### Rubrik
+
+| Role | Category | Hub / Location | Posted | First seen |
+|---|---|---|---|---|
+| [Software Engineer (CPD) - Winter Intern](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) | Software | Bengaluru | 2026-12-18 | 2026-09-17 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 

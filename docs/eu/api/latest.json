@@ -1,118 +1,131 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-18T00:55:03Z",
-  "new_count": 3,
-  "reopened_count": 4,
-  "total_active": 138,
+  "updated_at": "2026-12-19T00:49:35Z",
+  "new_count": 8,
+  "reopened_count": 0,
+  "total_active": 144,
   "new_jobs": [
     {
       "company": "Qualcomm",
-      "title": "FY27 Intern - Product Security - 6 months, Germany",
-      "url": "https://careers.qualcomm.com/careers/job/446722784045?domain=qualcomm.com",
+      "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
+      "url": "https://careers.qualcomm.com/careers/job/446722788318?domain=qualcomm.com",
       "locations": [
-        "Amsterdam, North Holland, Netherlands",
-        "Berlin, Germany"
-      ],
-      "city_tag": "Berlin",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Security",
-      "posted": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Amazon",
-      "title": "Software Dev Engineer Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern",
-      "locations": [
-        "Berlin, Berlin, DEU"
-      ],
-      "city_tag": "Berlin",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Nokia",
-      "title": "Internship Integrated high-speed circuits design",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42360",
-      "locations": [
-        "France"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Hardware/Silicon",
-      "posted": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
-    }
-  ],
-  "reopened_jobs": [
-    {
-      "company": "Qualcomm",
-      "title": "EDT - FY27 Intern - Engineering Internship 2027 - 6 months, Cork",
-      "url": "https://careers.qualcomm.com/careers/job/446721045034?domain=qualcomm.com",
-      "locations": [
-        "Cork, Ireland"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-09-23",
-      "first_seen": "2026-10-15",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Linköping, Sweden",
-      "url": "https://careers.qualcomm.com/careers/job/446722444291?domain=qualcomm.com",
-      "locations": [
-        "Linkoping, Sweden"
+        "Salzburg, Austria"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
       "category": "AI/ML",
-      "posted": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18"
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork",
-      "url": "https://careers.qualcomm.com/careers/job/446722561204?domain=qualcomm.com",
+      "company": "Amazon",
+      "title": "Hardware Development Intern - Testing, RIVR",
+      "url": "https://www.amazon.jobs/en/jobs/10633251/hardware-development-intern-testing-rivr",
       "locations": [
-        "Cork, Ireland"
+        "Zurich, Zurich, CHE"
+      ],
+      "city_tag": "Zurich",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Amazon",
+      "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
+      "url": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition",
+      "locations": [
+        "Zurich, Zurich, CHE"
+      ],
+      "city_tag": "Zurich",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI",
+      "url": "https://www.metacareers.com/jobs/1584010830440215",
+      "locations": [
+        "Zurich, Switzerland"
+      ],
+      "city_tag": "Zurich",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Nokia",
+      "title": "PhD Internship Programmable Hardware Acceleration for Fully Homomorphic Encryption (FHE)",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42816",
+      "locations": [
+        "Belgium"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-12-09",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-18"
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
-      "company": "Amazon",
-      "title": "Business Developer Intern - 2027 - 6 months",
-      "url": "https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months",
+      "company": "Nokia",
+      "title": "Master Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42819",
       "locations": [
-        "Munich, Bavaria, DEU"
+        "Belgium"
       ],
-      "city_tag": "Munich",
+      "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Nokia",
+      "title": "PhD Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms for optical communications",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42817",
+      "locations": [
+        "Belgium"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Nokia",
+      "title": "Master Internship on hardware implementation for data movement of AI/ML algorithms and/or complex digital signal processing",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42818",
+      "locations": [
+        "Belgium"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     }
-  ]
+  ],
+  "reopened_jobs": []
 }

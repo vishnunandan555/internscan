@@ -1,245 +1,89 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-18T00:55:03Z",
-  "new_count": 10,
-  "reopened_count": 6,
-  "total_active": 692,
+  "updated_at": "2026-12-19T00:49:35Z",
+  "new_count": 16,
+  "reopened_count": 2,
+  "total_active": 693,
   "new_jobs": [
     {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - Product Security - 6 months, Germany",
-      "url": "https://careers.qualcomm.com/careers/job/446722784045?domain=qualcomm.com",
+      "company": "Google",
+      "title": "Research Scientist PhD Intern, Summer 2027",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/116926126638408390",
       "locations": [
-        "Amsterdam, North Holland, Netherlands",
-        "Berlin, Germany"
+        "Hyderabad, Telangana, India"
       ],
-      "city_tag": "Berlin",
+      "city_tag": "Hyderabad",
+      "country": "in",
+      "region": "APAC",
+      "category": "AI/ML",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Apple",
+      "title": "Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation",
+      "url": "https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation",
+      "locations": [
+        "Cambridge"
+      ],
+      "city_tag": "Boston",
+      "country": "us",
+      "region": "AMER",
+      "category": "Data",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
+      "url": "https://careers.qualcomm.com/careers/job/446722788318?domain=qualcomm.com",
+      "locations": [
+        "Salzburg, Austria"
+      ],
+      "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "Security",
-      "posted": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "category": "AI/ML",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "company": "Amazon",
-      "title": "Software Dev Engineer Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern",
+      "title": "Hardware Development Intern - Testing, RIVR",
+      "url": "https://www.amazon.jobs/en/jobs/10633251/hardware-development-intern-testing-rivr",
       "locations": [
-        "Berlin, Berlin, DEU"
+        "Zurich, Zurich, CHE"
       ],
-      "city_tag": "Berlin",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "HPE",
-      "title": "Hybrid Cloud Intern (Placement Year)",
-      "url": "https://careers.hpe.com/us/en/job/1216768",
-      "locations": [
-        "Winnersh, Berkshire, RG41 5TP",
-        "Winnersh, Berkshire, United Kingdom"
-      ],
-      "city_tag": "UK (Other)",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "Backend/Infra",
-      "posted": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Cambridge Research Intern - Systems for efficient LLM inference",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139610",
-      "locations": [
-        "United Kingdom, Cambridgeshire, Cambridge"
-      ],
-      "city_tag": "Cambridge / Oxford",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Red Hat",
-      "title": "Apprentice - Associate Software Engineer",
-      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
-      "locations": [
-        "Pune - Tower 6",
-        "Pune, Tower 6"
-      ],
-      "city_tag": "Pune",
-      "country": "in",
-      "region": "APAC",
-      "category": "Software",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Red Hat",
-      "title": "Apprentice – Associate Data Scientist (AI & Data)",
-      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
-      "locations": [
-        "Pune - Tower 6",
-        "Pune, Tower 6"
-      ],
-      "city_tag": "Pune",
-      "country": "in",
-      "region": "APAC",
-      "category": "Data",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Nokia",
-      "title": "Internship Integrated high-speed circuits design",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42360",
-      "locations": [
-        "France"
-      ],
-      "city_tag": "Europe (Other)",
+      "city_tag": "Zurich",
       "country": "eu",
       "region": "EMEA",
       "category": "Hardware/Silicon",
-      "posted": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Nokia",
-      "title": "Bell Labs AI-RAN Systems Intern",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891",
-      "locations": [
-        "United States"
-      ],
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Nokia",
-      "title": "Bell Labs Applied AI/ML Research Solutions Intern",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941",
-      "locations": [
-        "United States"
-      ],
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)",
-      "url": "https://www.metacareers.com/jobs/1559676779328422",
-      "locations": [
-        "Burlingame, CA"
-      ],
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-15",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
-    }
-  ],
-  "reopened_jobs": [
-    {
-      "company": "Qualcomm",
-      "title": "EDT - FY27 Intern - Engineering Internship 2027 - 6 months, Cork",
-      "url": "https://careers.qualcomm.com/careers/job/446721045034?domain=qualcomm.com",
-      "locations": [
-        "Cork, Ireland"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-09-23",
-      "first_seen": "2026-10-15",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Linköping, Sweden",
-      "url": "https://careers.qualcomm.com/careers/job/446722444291?domain=qualcomm.com",
-      "locations": [
-        "Linkoping, Sweden"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork",
-      "url": "https://careers.qualcomm.com/careers/job/446722561204?domain=qualcomm.com",
-      "locations": [
-        "Cork, Ireland"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-12-09",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-18"
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "company": "Amazon",
-      "title": "Business Developer Intern - 2027 - 6 months",
-      "url": "https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months",
+      "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
+      "url": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition",
       "locations": [
-        "Munich, Bavaria, DEU"
+        "Zurich, Zurich, CHE"
       ],
-      "city_tag": "Munich",
+      "city_tag": "Zurich",
       "country": "eu",
       "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-12-16",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Research Intern - AI GPU Optimization for Inference",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
-      "locations": [
-        "United States, Washington, Redmond"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-15",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "company": "Microsoft",
-      "title": "Applied Science: PhD Internship Opportunities - Multiple Locations",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556986140",
+      "title": "Research Intern - AI Systems Architecture & Codesign",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
       "locations": [
         "United States, California, Mountain View",
         "United States, Washington, Redmond"
@@ -248,9 +92,194 @@
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-17",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)",
+      "url": "https://www.metacareers.com/jobs/2700681457060166",
+      "locations": [
+        "London, UK"
+      ],
+      "city_tag": "London",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI",
+      "url": "https://www.metacareers.com/jobs/1584010830440215",
+      "locations": [
+        "Zurich, Switzerland"
+      ],
+      "city_tag": "Zurich",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Nokia",
+      "title": "Mobile Network System Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43143",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Mobile",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Nokia",
+      "title": "Mobile Network System Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43144",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Mobile",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Nokia",
+      "title": "Quantum Optics and RF Hardware Intern",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42799",
+      "locations": [
+        "United States"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Nokia",
+      "title": "PhD Internship Programmable Hardware Acceleration for Fully Homomorphic Encryption (FHE)",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42816",
+      "locations": [
+        "Belgium"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Nokia",
+      "title": "Master Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42819",
+      "locations": [
+        "Belgium"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Nokia",
+      "title": "PhD Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms for optical communications",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42817",
+      "locations": [
+        "Belgium"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Nokia",
+      "title": "Master Internship on hardware implementation for data movement of AI/ML algorithms and/or complex digital signal processing",
+      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42818",
+      "locations": [
+        "Belgium"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Rubrik",
+      "title": "Software Engineering Intern, Summer 2027",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    }
+  ],
+  "reopened_jobs": [
+    {
+      "company": "Cisco",
+      "title": "Software Engineer Full Stack / Backend I (Intern) – United States",
+      "url": "https://careers.cisco.com/global/en/job/2025924",
+      "locations": [
+        "Milpitas, California, United States of America",
+        "Research Triangle Park, North Carolina, United States of America",
+        "San Francisco, California, United States of America",
+        "San Jose, California, United States of America"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-12-18",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
+    },
+    {
+      "company": "Rubrik",
+      "title": "Software Engineer (CPD) - Winter Intern",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537",
+      "locations": [
+        "Bangalore"
+      ],
+      "city_tag": "Bengaluru",
+      "country": "in",
+      "region": "APAC",
+      "category": "Software",
+      "posted": "2026-12-18",
+      "first_seen": "2026-09-17",
+      "last_seen": "2026-12-19"
     }
   ]
 }

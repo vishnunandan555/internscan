@@ -2,7 +2,7 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-18 06:25:03 IST** · 📌 **53** open verified internships
+> 🕐 Last updated: **2026-12-19 06:19:35 IST** · 📌 **53** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
@@ -19,12 +19,11 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Amazon](#amazon) | **11** |
 | [Apple](#apple) | **4** |
 | [Barclays](#barclays) | **2** |
-| [Bloomberg](#bloomberg) | **1** |
 | [Databricks](#databricks) | **1** |
 | [Google](#google) | **1** |
 | [HPE](#hpe) | **4** |
 | [JPMorgan Chase](#jpmorgan-chase) | **1** |
-| [Meta](#meta) | **10** |
+| [Meta](#meta) | **11** |
 | [Microsoft](#microsoft) | **8** |
 | [Qualcomm](#qualcomm) | **5** |
 | [Stripe](#stripe) | **1** |
@@ -82,14 +81,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 [⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
 
-### Bloomberg
-
-| Role | Category | Hub / Location | Posted | First seen |
-|---|---|---|---|---|
-| [2027 Bloomberg Apprenticeship: Digital Technology Solutions Level 6 - Software Engineering](https://bloomberg.avature.net/careers/JobDetail/2027-Bloomberg-Apprenticeship-Digital-Technology-Solutions-Level-6-Software-Engineering/46587) ✨ | Software | London | — | 2026-12-15 |
-
-[⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
-
 ### Databricks
 
 | Role | Category | Hub / Location | Posted | First seen |
@@ -129,6 +120,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)](https://www.metacareers.com/jobs/2700681457060166) ✨ | AI/ML | London | 2026-12-18 | 2026-12-19 |
 | [Research Scientist Intern, Audio, Machine Learning and Computer Vision (PhD)](https://www.metacareers.com/jobs/1382697917119311) | AI/ML | Cambridge / Oxford | 2026-11-12 | 2026-11-13 |
 | [Research Scientist Intern, Generative AI (PhD) (multiple locations)](https://www.metacareers.com/jobs/1139996808441103) | AI/ML | London | 2026-11-04 | 2026-11-05 |
 | [Research Scientist Intern, Photorealistic Telepresence (PhD)](https://www.metacareers.com/jobs/1122232790428355) | AI/ML | London | 2026-10-30 | 2026-11-21 |
