@@ -1,24 +1,20 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-19 23:56:35 UTC
+SCRAPE RUN SUMMARY — 2026-12-21 00:34:10 UTC
 ========================================================================
-Runtime:            155.6 seconds
+Runtime:            153.2 seconds
 Companies Scraped:  65 total
   - Succeeded:      45
   - Failed:         20
 Active India Roles: 547
 Changes Detected:
-  - New Additions:  +1
+  - New Additions:  +0
   - Closed Roles:   -2
-  - Reopened Roles: ~0
+  - Reopened Roles: ~2
 ------------------------------------------------------------------------
 
-[NEW INTERNSHIPS ADDED]
-  + Qualcomm — FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam (Amsterdam) [AI/ML]
-    Apply: https://careers.qualcomm.com/careers/job/446722813260?domain=qualcomm.com
-
 [INTERNSHIPS CLOSED]
-  - Qualcomm — FY27 Intern - AI/Machine Learning Internship Internship - Canada (16 months) (Canada (Other))
-  - Qualcomm — FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough (UK (Other))
+  - Cisco — Software Engineer Full Stack / Backend I (Intern) – United States (SF Bay Area)
+  - Microsoft — Research Intern - Machine Learning for Biology and Healthcare (Cambridge / Oxford)
 
 [FAILED SCRAPERS]
   × AMD: request failed after 3 attempts: GET https://careers.amd.com/api/jobs (HTTPSConn
