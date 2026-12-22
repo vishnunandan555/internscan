@@ -1,40 +1,176 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-21T00:36:43Z",
-  "new_count": 0,
-  "reopened_count": 2,
-  "total_active": 692,
-  "new_jobs": [],
-  "reopened_jobs": [
+  "updated_at": "2026-12-22T02:49:46Z",
+  "new_count": 11,
+  "reopened_count": 0,
+  "total_active": 685,
+  "new_jobs": [
     {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - AI/Machine Learning Internship Internship - Canada (16 months)",
-      "url": "https://careers.qualcomm.com/careers/job/446722176432?domain=qualcomm.com",
+      "company": "Cisco",
+      "title": "Site Reliability Engineer I (Intern) - United States",
+      "url": "https://careers.cisco.com/global/en/job/2029867",
       "locations": [
-        "Markham, Ontario, Canada"
+        "Research Triangle Park, North Carolina, United States of America"
       ],
-      "city_tag": "Canada (Other)",
-      "country": "ca",
+      "city_tag": "US (Other)",
+      "country": "us",
       "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-11-17",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-12-21"
+      "category": "Backend/Infra",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
     },
     {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough",
-      "url": "https://careers.qualcomm.com/careers/job/446722197636?domain=qualcomm.com",
+      "company": "Cisco",
+      "title": "Software Engineer Intern (Frontend)",
+      "url": "https://careers.cisco.com/global/en/job/2034846",
       "locations": [
-        "Farnborough, United Kingdom"
+        "Krakow, Poland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "Cisco",
+      "title": "Software Engineer Intern (Backend)",
+      "url": "https://careers.cisco.com/global/en/job/2034845",
+      "locations": [
+        "Krakow, Poland"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Research Intern - MSR AI Interaction and Learning",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557141753",
+      "locations": [
+        "United States, California, Mountain View",
+        "United States, Washington, Redmond"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Applied Scientist Intern - Multi-Person Tracking",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557140133",
+      "locations": [
+        "United Kingdom, Cambridgeshire, Cambridge"
+      ],
+      "city_tag": "Cambridge / Oxford",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Scientist Intern, Soft Materials",
+      "url": "https://www.metacareers.com/jobs/1086502401129423",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "Oracle",
+      "title": "AI Platform & Strategy Intern",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354944",
+      "locations": [
+        "LONDON, United Kingdom"
+      ],
+      "city_tag": "London",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "Oracle",
+      "title": "Account Cloud Engineer (ACE) Intern",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354943",
+      "locations": [
+        "LONDON, United Kingdom"
+      ],
+      "city_tag": "London",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Backend/Infra",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "Oracle",
+      "title": "Cloud Service Centre Site Reliability Developer Intern",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354955",
+      "locations": [
+        "READING, United Kingdom"
       ],
       "city_tag": "UK (Other)",
       "country": "uk",
       "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-11-18",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-21"
+      "category": "Backend/Infra",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "Oracle",
+      "title": "Cloud Service Centre Site Reliability Developer Intern",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354954",
+      "locations": [
+        "READING, United Kingdom"
+      ],
+      "city_tag": "UK (Other)",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Backend/Infra",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "CloudSEK",
+      "title": "Security Researcher - Intern",
+      "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6251277004",
+      "locations": [
+        "Bengaluru, Karnataka, India"
+      ],
+      "city_tag": "Bengaluru",
+      "country": "in",
+      "region": "APAC",
+      "category": "Security",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
     }
-  ]
+  ],
+  "reopened_jobs": []
 }

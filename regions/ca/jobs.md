@@ -2,14 +2,14 @@
 
 # 🇨🇦 Canada — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-21 06:06:43 IST** · 📌 **36** open verified internships
+> 🕐 Last updated: **2026-12-22 08:19:46 IST** · 📌 **34** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/ca/) · [⚡ **REST API**](https://internscan.vercel.app/ca/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **Canada**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (36)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (34)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -22,7 +22,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Microsoft](#microsoft) | **2** |
 | [NVIDIA](#nvidia) | **2** |
 | [Qualcomm](#qualcomm) | **15** |
-| [Stripe](#stripe) | **5** |
+| [Stripe](#stripe) | **3** |
 
 ---
 
@@ -116,9 +116,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|---|---|---|---|
 | [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8130805) | Software | Toronto | 2026-12-15 | 2026-10-15 |
 | [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664) | AI/ML | Toronto | 2026-12-15 | 2026-10-31 |
-| [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285) | Data | Toronto | 2026-12-15 | 2026-10-15 |
 | [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122) | AI/ML | Toronto | 2026-12-15 | 2026-10-31 |
-| [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287) | Data | Toronto | 2026-12-15 | 2026-10-15 |
 
 [⬆️ Back to Top](#top) · [📋 View Canada Companies](companies.md)
 

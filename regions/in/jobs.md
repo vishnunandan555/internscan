@@ -2,22 +2,22 @@
 
 # 🇮🇳 India — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-21 06:06:43 IST** · 📌 **23** open verified internships
+> 🕐 Last updated: **2026-12-22 08:19:46 IST** · 📌 **22** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (70)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/) · [⚡ **REST API**](https://internscan.vercel.app/in/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **India**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (23)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (22)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
 | Company | Open Internships in India |
 |---|:---:|
-| [CloudSEK](#cloudsek) | **2** |
-| [Discover Dollar](#discover-dollar) | **3** |
-| [Google](#google) | **4** |
+| [CloudSEK](#cloudsek) | **3** |
+| [Discover Dollar](#discover-dollar) | **2** |
+| [Google](#google) | **3** |
 | [HPE](#hpe) | **2** |
 | [Meta](#meta) | **2** |
 | [Microsoft](#microsoft) | **2** |
@@ -38,6 +38,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
+| [Security Researcher - Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) ✨ | Security | Bengaluru | 2026-12-21 | 2026-12-22 |
 | [Security Consultant Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6115382004) | Security | Bengaluru | 2026-11-27 | 2026-10-27 |
 | [Customer Threat Advisor - Intern (Offensive)](https://job-boards.greenhouse.io/cloudsek/jobs/6272366004) | Security | Bengaluru | 2026-11-27 | 2026-11-28 |
 
@@ -48,7 +49,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Data Analysis Intern](https://discoverdollar.keka.com/careers/jobdetails/125740) | Data | Bengaluru | 2026-09-17 | 2026-10-27 |
-| [AI Engineer Intern](https://discoverdollar.keka.com/careers/jobdetails/155175) | AI/ML | Bengaluru | 2026-08-06 | 2026-10-27 |
 | [Analytics/AI Engineer Intern](https://discoverdollar.keka.com/careers/jobdetails/91847) | Data | Bengaluru | 2026-07-21 | 2026-10-27 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
@@ -58,7 +58,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Research Scientist PhD Intern, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/116926126638408390) ✨ | AI/ML | Hyderabad | 2026-12-18 | 2026-12-19 |
-| [Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)](https://www.google.com/about/careers/applications/jobs/results/139460656104383174) | Software | Bengaluru | 2026-12-10 | 2026-12-10 |
 | [Software Engineering PhD Intern, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/109976286780105414) | Software | Bengaluru | 2026-09-07 | 2026-09-17 |
 | [Silicon Engineering Intern, PhD, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/109375266236572358) | Hardware/Silicon | Bengaluru | 2026-09-07 | 2026-09-17 |
 
@@ -137,7 +136,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [(IND) Grad Intern - No Work Experience](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935) | Software | Bengaluru | 2026-11-11 | 2026-09-17 |
+| [(IND) Grad Intern - No Work Experience](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935) | Software | Bengaluru | 2026-11-22 | 2026-09-17 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 

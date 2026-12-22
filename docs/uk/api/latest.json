@@ -1,26 +1,86 @@
 {
   "version": "2.0.0",
   "country": "uk",
-  "updated_at": "2026-12-21T00:36:43Z",
-  "new_count": 0,
-  "reopened_count": 1,
-  "total_active": 52,
-  "new_jobs": [],
-  "reopened_jobs": [
+  "updated_at": "2026-12-22T02:49:46Z",
+  "new_count": 5,
+  "reopened_count": 0,
+  "total_active": 57,
+  "new_jobs": [
     {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough",
-      "url": "https://careers.qualcomm.com/careers/job/446722197636?domain=qualcomm.com",
+      "company": "Microsoft",
+      "title": "Applied Scientist Intern - Multi-Person Tracking",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557140133",
       "locations": [
-        "Farnborough, United Kingdom"
+        "United Kingdom, Cambridgeshire, Cambridge"
+      ],
+      "city_tag": "Cambridge / Oxford",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "Oracle",
+      "title": "AI Platform & Strategy Intern",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354944",
+      "locations": [
+        "LONDON, United Kingdom"
+      ],
+      "city_tag": "London",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "AI/ML",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "Oracle",
+      "title": "Account Cloud Engineer (ACE) Intern",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354943",
+      "locations": [
+        "LONDON, United Kingdom"
+      ],
+      "city_tag": "London",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Backend/Infra",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "Oracle",
+      "title": "Cloud Service Centre Site Reliability Developer Intern",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354955",
+      "locations": [
+        "READING, United Kingdom"
       ],
       "city_tag": "UK (Other)",
       "country": "uk",
       "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-11-18",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-21"
+      "category": "Backend/Infra",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "Oracle",
+      "title": "Cloud Service Centre Site Reliability Developer Intern",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354954",
+      "locations": [
+        "READING, United Kingdom"
+      ],
+      "city_tag": "UK (Other)",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Backend/Infra",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
     }
-  ]
+  ],
+  "reopened_jobs": []
 }

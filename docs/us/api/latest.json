@@ -1,10 +1,57 @@
 {
   "version": "2.0.0",
   "country": "us",
-  "updated_at": "2026-12-21T00:36:43Z",
-  "new_count": 0,
+  "updated_at": "2026-12-22T02:49:46Z",
+  "new_count": 3,
   "reopened_count": 0,
-  "total_active": 435,
-  "new_jobs": [],
+  "total_active": 433,
+  "new_jobs": [
+    {
+      "company": "Cisco",
+      "title": "Site Reliability Engineer I (Intern) - United States",
+      "url": "https://careers.cisco.com/global/en/job/2029867",
+      "locations": [
+        "Research Triangle Park, North Carolina, United States of America"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Backend/Infra",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Research Intern - MSR AI Interaction and Learning",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557141753",
+      "locations": [
+        "United States, California, Mountain View",
+        "United States, Washington, Redmond"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "company": "Meta",
+      "title": "Research Scientist Intern, Soft Materials",
+      "url": "https://www.metacareers.com/jobs/1086502401129423",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "city_tag": "Seattle",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    }
+  ],
   "reopened_jobs": []
 }

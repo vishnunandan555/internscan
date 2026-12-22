@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:36:43Z",
+  "updated_at": "2026-12-22T02:49:46Z",
   "jobs": {
     "qualcomm:446722470696": {
       "uid": "qualcomm:446722470696",
@@ -10,7 +10,7 @@
       "country": "ca",
       "external_id": "446722470696",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -28,7 +28,7 @@
       "country": "ca",
       "external_id": "446722433802",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -46,7 +46,7 @@
       "country": "ca",
       "external_id": "1970393557076203",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Canada, British Columbia, Vancouver"
       ],
@@ -64,7 +64,7 @@
       "country": "ca",
       "external_id": "446722198182",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -82,7 +82,7 @@
       "country": "ca",
       "external_id": "446722176432",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -100,7 +100,7 @@
       "country": "ca",
       "external_id": "446722038614",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Toronto, Ontario, Canada"
       ],
@@ -118,7 +118,7 @@
       "country": "ca",
       "external_id": "446722003454",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -136,7 +136,7 @@
       "country": "ca",
       "external_id": "446722005254",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Toronto, Ontario, Canada"
       ],
@@ -154,7 +154,7 @@
       "country": "ca",
       "external_id": "446721989047",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -172,7 +172,7 @@
       "country": "ca",
       "external_id": "446721913898",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -190,7 +190,7 @@
       "country": "ca",
       "external_id": "446721914045",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -208,7 +208,7 @@
       "country": "ca",
       "external_id": "8328664",
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Toronto"
       ],
@@ -226,7 +226,7 @@
       "country": "ca",
       "external_id": "8333122",
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Toronto"
       ],
@@ -244,7 +244,7 @@
       "country": "ca",
       "external_id": "446721829462",
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Vancouver, British Columbia, Canada"
       ],
@@ -262,7 +262,7 @@
       "country": "ca",
       "external_id": "446721858024",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -280,7 +280,7 @@
       "country": "ca",
       "external_id": "446721678733",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Vancouver, British Columbia, Canada"
       ],
@@ -317,7 +317,7 @@
       "country": "ca",
       "external_id": "1214294",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "St. Laurent, Quebec, Canada",
         "St. Laurent, Quebec, H4S 0A4"
@@ -374,7 +374,7 @@
       "country": "ca",
       "external_id": "8130805",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Toronto"
       ],
@@ -382,42 +382,6 @@
       "region": "AMER",
       "title": "Software Engineer, Intern (Summer)",
       "url": "https://stripe.com/jobs/search?gh_jid=8130805"
-    },
-    "stripe:8194285": {
-      "uid": "stripe:8194285",
-      "active": true,
-      "category": "Data",
-      "city_tag": "Toronto",
-      "company": "Stripe",
-      "country": "ca",
-      "external_id": "8194285",
-      "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
-      "locations": [
-        "Toronto"
-      ],
-      "posted": "2026-12-15",
-      "region": "AMER",
-      "title": "PhD Data Scientist, Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194285"
-    },
-    "stripe:8194287": {
-      "uid": "stripe:8194287",
-      "active": true,
-      "category": "Data",
-      "city_tag": "Toronto",
-      "company": "Stripe",
-      "country": "ca",
-      "external_id": "8194287",
-      "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
-      "locations": [
-        "Toronto"
-      ],
-      "posted": "2026-12-15",
-      "region": "AMER",
-      "title": "Data Analyst, Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194287"
     },
     "qualcomm:446721141411": {
       "uid": "qualcomm:446721141411",
@@ -428,7 +392,7 @@
       "country": "ca",
       "external_id": "446721141411",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Toronto, Ontario, Canada"
       ],
@@ -446,7 +410,7 @@
       "country": "ca",
       "external_id": "446721229661",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Markham, Ontario, Canada"
       ],
@@ -483,7 +447,7 @@
       "country": "ca",
       "external_id": "1970393557040927",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Canada, Québec, Montreal"
       ],
@@ -501,7 +465,7 @@
       "country": "ca",
       "external_id": "104405499448828614",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Montreal, QC, Canada"
       ],
@@ -519,7 +483,7 @@
       "country": "ca",
       "external_id": "112518690523488966",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Toronto, ON, Canada",
         "Waterloo, ON, Canada"
@@ -538,7 +502,7 @@
       "country": "ca",
       "external_id": "114416552819729094",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Toronto, ON, Canada",
         "Waterloo, ON, Canada"
@@ -557,7 +521,7 @@
       "country": "ca",
       "external_id": "141525012002546374",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Montreal, QC, Canada"
       ],
@@ -575,7 +539,7 @@
       "country": "ca",
       "external_id": "75043041429070534",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Toronto, ON, Canada",
         "Waterloo, ON, Canada"
@@ -594,7 +558,7 @@
       "country": "ca",
       "external_id": "10535280",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Toronto, Ontario, CAN"
       ],
@@ -612,7 +576,7 @@
       "country": "ca",
       "external_id": "10538066",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Toronto, Ontario, CAN"
       ],
@@ -630,7 +594,7 @@
       "country": "ca",
       "external_id": "10553947",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Vancouver, British Columbia, CAN"
       ],
@@ -648,7 +612,7 @@
       "country": "ca",
       "external_id": "10564588",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "locations": [
         "Vancouver, British Columbia, CAN"
       ],
