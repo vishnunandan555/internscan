@@ -2,14 +2,14 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-22 08:19:46 IST** · 📌 **57** open verified internships
+> 🕐 Last updated: **2026-12-23 07:04:21 IST** · 📌 **56** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **United Kingdom**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (57)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (56)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -23,7 +23,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Google](#google) | **1** |
 | [HPE](#hpe) | **4** |
 | [JPMorgan Chase](#jpmorgan-chase) | **1** |
-| [Meta](#meta) | **11** |
+| [Meta](#meta) | **10** |
 | [Microsoft](#microsoft) | **8** |
 | [Oracle](#oracle) | **4** |
 | [Qualcomm](#qualcomm) | **5** |
@@ -128,7 +128,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Research Scientist Intern, Muse RL and Agents Team (PhD)](https://www.metacareers.com/jobs/2082008865811696) | AI/ML | London | 2026-10-29 | 2026-10-30 |
 | [Research Scientist Intern, AI Core Machine Learning (PhD)](https://www.metacareers.com/jobs/1847186939636437) | AI/ML | London | 2026-10-29 | 2026-10-30 |
 | [Research Scientist Intern, AI Research - Speech & Audio (PhD)](https://www.metacareers.com/jobs/1811645993254851) | AI/ML | London | 2026-10-27 | 2026-10-28 |
-| [Research Scientist Intern, AI Core Machine Learning (PhD)](https://www.metacareers.com/jobs/1418948513778654) | AI/ML | London | 2026-10-26 | 2026-10-27 |
 | [Research Scientist Intern, Audio, Machine Learning and Computer Vision (PhD)](https://www.metacareers.com/jobs/2288012098648243) | AI/ML | Cambridge / Oxford | 2026-10-21 | 2026-10-22 |
 | [Research Scientist Intern – Robotics, World Models & Embodied AI (PhD)](https://www.metacareers.com/jobs/2281070982817094) | AI/ML | London | 2026-10-21 | 2026-10-22 |
 | [Research Intern - Self-Improving Agentic Systems and AI Research Agents](https://www.metacareers.com/jobs/994737396214791) | AI/ML | London | 2026-10-20 | 2026-10-21 |
@@ -143,7 +142,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Cambridge Research Intern - Systems for efficient LLM inference](https://apply.careers.microsoft.com/careers/job/1970393557139610) ✨ | AI/ML | Cambridge / Oxford | 2026-12-17 | 2026-12-18 |
 | [Research Intern - AI Agents, LLM Efficiency & GPU Optimization](https://apply.careers.microsoft.com/careers/job/1970393557138809) ✨ | AI/ML | Cambridge / Oxford | 2026-12-16 | 2026-12-17 |
 | [Applied Scientist Intern - AI Agent Safety](https://apply.careers.microsoft.com/careers/job/1970393557138802) ✨ | AI/ML | Cambridge / Oxford | 2026-12-16 | 2026-12-17 |
-| [Applied Scientist Intern - Spoken-Language Text Generation](https://apply.careers.microsoft.com/careers/job/1970393557138179) ✨ | AI/ML | Cambridge / Oxford | 2026-12-15 | 2026-12-15 |
+| [Applied Scientist Intern - Spoken-Language Text Generation](https://apply.careers.microsoft.com/careers/job/1970393557138179) | AI/ML | Cambridge / Oxford | 2026-12-15 | 2026-12-15 |
 | [Applied Scientist Intern - Robust Multi-Person Detection](https://apply.careers.microsoft.com/careers/job/1970393557138162) ✨ | AI/ML | Cambridge / Oxford | 2026-12-15 | 2026-12-16 |
 | [Applied Scientist Intern - Conversational Agents](https://apply.careers.microsoft.com/careers/job/1970393557138158) ✨ | AI/ML | Cambridge / Oxford | 2026-12-15 | 2026-12-16 |
 | [Cambridge Research Intern - Distributed AI systems for agentic workflows](https://apply.careers.microsoft.com/careers/job/1970393557106762) | Backend/Infra | Cambridge / Oxford | 2026-11-27 | 2026-11-28 |
@@ -154,8 +153,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Cloud Service Centre Site Reliability Developer Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354955) ✨ | Backend/Infra | Reading | 2026-12-21 | 2026-12-22 |
 | [Cloud Service Centre Site Reliability Developer Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354954) ✨ | Backend/Infra | Reading | 2026-12-21 | 2026-12-22 |
+| [Cloud Service Centre Site Reliability Developer Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354955) ✨ | Backend/Infra | Reading | 2026-12-21 | 2026-12-22 |
 | [Account Cloud Engineer (ACE) Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354943) ✨ | Backend/Infra | London | 2026-12-21 | 2026-12-22 |
 | [AI Platform & Strategy Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354944) ✨ | AI/ML | London | 2026-12-21 | 2026-12-22 |
 

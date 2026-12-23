@@ -1,176 +1,56 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-22T02:49:46Z",
-  "new_count": 11,
-  "reopened_count": 0,
-  "total_active": 685,
+  "updated_at": "2026-12-23T01:34:21Z",
+  "new_count": 1,
+  "reopened_count": 2,
+  "total_active": 681,
   "new_jobs": [
     {
-      "company": "Cisco",
-      "title": "Site Reliability Engineer I (Intern) - United States",
-      "url": "https://careers.cisco.com/global/en/job/2029867",
+      "company": "Meta",
+      "title": "Research Intern, Machine Perception for Input and Interaction (PhD)",
+      "url": "https://www.metacareers.com/jobs/954075164459022",
       "locations": [
-        "Research Triangle Park, North Carolina, United States of America"
-      ],
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "category": "Backend/Infra",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "company": "Cisco",
-      "title": "Software Engineer Intern (Frontend)",
-      "url": "https://careers.cisco.com/global/en/job/2034846",
-      "locations": [
-        "Krakow, Poland"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "company": "Cisco",
-      "title": "Software Engineer Intern (Backend)",
-      "url": "https://careers.cisco.com/global/en/job/2034845",
-      "locations": [
-        "Krakow, Poland"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Research Intern - MSR AI Interaction and Learning",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557141753",
-      "locations": [
-        "United States, California, Mountain View",
-        "United States, Washington, Redmond"
+        "Sunnyvale, CA"
       ],
       "city_tag": "SF Bay Area",
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Applied Scientist Intern - Multi-Person Tracking",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557140133",
-      "locations": [
-        "United Kingdom, Cambridgeshire, Cambridge"
-      ],
-      "city_tag": "Cambridge / Oxford",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Scientist Intern, Soft Materials",
-      "url": "https://www.metacareers.com/jobs/1086502401129423",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "company": "Oracle",
-      "title": "AI Platform & Strategy Intern",
-      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354944",
-      "locations": [
-        "LONDON, United Kingdom"
-      ],
-      "city_tag": "London",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "company": "Oracle",
-      "title": "Account Cloud Engineer (ACE) Intern",
-      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354943",
-      "locations": [
-        "LONDON, United Kingdom"
-      ],
-      "city_tag": "London",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "Backend/Infra",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "company": "Oracle",
-      "title": "Cloud Service Centre Site Reliability Developer Intern",
-      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354955",
-      "locations": [
-        "READING, United Kingdom"
-      ],
-      "city_tag": "UK (Other)",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "Backend/Infra",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "company": "Oracle",
-      "title": "Cloud Service Centre Site Reliability Developer Intern",
-      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354954",
-      "locations": [
-        "READING, United Kingdom"
-      ],
-      "city_tag": "UK (Other)",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "Backend/Infra",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "company": "CloudSEK",
-      "title": "Security Researcher - Intern",
-      "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6251277004",
-      "locations": [
-        "Bengaluru, Karnataka, India"
-      ],
-      "city_tag": "Bengaluru",
-      "country": "in",
-      "region": "APAC",
-      "category": "Security",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
+      "posted": "2026-12-22",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
     }
   ],
-  "reopened_jobs": []
+  "reopened_jobs": [
+    {
+      "company": "Qualcomm",
+      "title": "FY27 Summer Intern - Build Tools and Data Solutions for Smarter Vehicles - Linkoping, Sweden",
+      "url": "https://careers.qualcomm.com/careers/job/446722309859?domain=qualcomm.com",
+      "locations": [
+        "Linkoping, Sweden"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Data",
+      "posted": "2026-12-22",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "FY27 - Software Test Modernization Summer Intern - June-Aug 2027, Linköping, Sweden",
+      "url": "https://careers.qualcomm.com/careers/job/446722311211?domain=qualcomm.com",
+      "locations": [
+        "Linkoping, Sweden"
+      ],
+      "city_tag": "Europe (Other)",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "QA",
+      "posted": "2026-12-22",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-23"
+    }
+  ]
 }

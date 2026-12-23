@@ -1,24 +1,9 @@
 {
   "version": "2.0.0",
   "country": "uk",
-  "updated_at": "2026-12-22T02:49:46Z",
-  "total_active": 57,
+  "updated_at": "2026-12-23T01:34:21Z",
+  "total_active": 56,
   "jobs": [
-    {
-      "company": "Oracle",
-      "title": "AI Platform & Strategy Intern",
-      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354944",
-      "locations": [
-        "LONDON, United Kingdom"
-      ],
-      "city_tag": "London",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
     {
       "company": "Oracle",
       "title": "Account Cloud Engineer (ACE) Intern",
@@ -32,22 +17,22 @@
       "category": "Backend/Infra",
       "posted": "2026-12-21",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Oracle",
-      "title": "Cloud Service Centre Site Reliability Developer Intern",
-      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354955",
+      "title": "AI Platform & Strategy Intern",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354944",
       "locations": [
-        "READING, United Kingdom"
+        "LONDON, United Kingdom"
       ],
-      "city_tag": "UK (Other)",
+      "city_tag": "London",
       "country": "uk",
       "region": "EMEA",
-      "category": "Backend/Infra",
+      "category": "AI/ML",
       "posted": "2026-12-21",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Oracle",
@@ -62,7 +47,22 @@
       "category": "Backend/Infra",
       "posted": "2026-12-21",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
+    },
+    {
+      "company": "Oracle",
+      "title": "Cloud Service Centre Site Reliability Developer Intern",
+      "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354955",
+      "locations": [
+        "READING, United Kingdom"
+      ],
+      "city_tag": "UK (Other)",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Backend/Infra",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Microsoft",
@@ -77,7 +77,7 @@
       "category": "AI/ML",
       "posted": "2026-12-21",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Meta",
@@ -92,7 +92,7 @@
       "category": "AI/ML",
       "posted": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Microsoft",
@@ -107,7 +107,7 @@
       "category": "AI/ML",
       "posted": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "HPE",
@@ -123,7 +123,7 @@
       "category": "Backend/Infra",
       "posted": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Microsoft",
@@ -138,7 +138,7 @@
       "category": "AI/ML",
       "posted": "2026-12-16",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Microsoft",
@@ -153,7 +153,7 @@
       "category": "AI/ML",
       "posted": "2026-12-16",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Microsoft",
@@ -168,7 +168,7 @@
       "category": "AI/ML",
       "posted": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Microsoft",
@@ -183,7 +183,7 @@
       "category": "AI/ML",
       "posted": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Microsoft",
@@ -198,7 +198,7 @@
       "category": "AI/ML",
       "posted": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Amazon",
@@ -213,7 +213,7 @@
       "category": "Software",
       "posted": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Apple",
@@ -228,7 +228,7 @@
       "category": "Backend/Infra",
       "posted": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Apple",
@@ -243,7 +243,7 @@
       "category": "AI/ML",
       "posted": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Apple",
@@ -258,7 +258,7 @@
       "category": "Backend/Infra",
       "posted": "2026-10-22",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Microsoft",
@@ -273,7 +273,7 @@
       "category": "Backend/Infra",
       "posted": "2026-11-27",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Amazon",
@@ -288,7 +288,7 @@
       "category": "Software",
       "posted": "2026-11-14",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Amazon",
@@ -303,7 +303,7 @@
       "category": "Software",
       "posted": "2026-09-15",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Qualcomm",
@@ -318,7 +318,7 @@
       "category": "Software",
       "posted": "2026-11-20",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Meta",
@@ -334,7 +334,7 @@
       "category": "AI/ML",
       "posted": "2026-10-30",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Qualcomm",
@@ -349,7 +349,7 @@
       "category": "Software",
       "posted": "2026-11-18",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Qualcomm",
@@ -364,7 +364,7 @@
       "category": "Software",
       "posted": "2026-11-18",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "HPE",
@@ -380,7 +380,7 @@
       "category": "Backend/Infra",
       "posted": "2026-11-18",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Qualcomm",
@@ -395,7 +395,7 @@
       "category": "Backend/Infra",
       "posted": "2026-11-24",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Adobe",
@@ -426,7 +426,7 @@
       "category": "AI/ML",
       "posted": "2026-11-13",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Visa",
@@ -489,7 +489,7 @@
       "category": "AI/ML",
       "posted": "2026-11-12",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Qualcomm",
@@ -504,7 +504,7 @@
       "category": "QA",
       "posted": "2026-11-11",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Amazon",
@@ -519,7 +519,7 @@
       "category": "Data",
       "posted": "2026-11-11",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Apple",
@@ -534,7 +534,7 @@
       "category": "Backend/Infra",
       "posted": "2026-11-10",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Meta",
@@ -550,7 +550,7 @@
       "category": "AI/ML",
       "posted": "2026-11-04",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Barclays",
@@ -595,7 +595,7 @@
       "category": "Software",
       "posted": "2026-10-30",
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Meta",
@@ -610,7 +610,7 @@
       "category": "AI/ML",
       "posted": "2026-10-29",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Meta",
@@ -626,7 +626,7 @@
       "category": "AI/ML",
       "posted": "2026-10-29",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Meta",
@@ -641,22 +641,7 @@
       "category": "AI/ML",
       "posted": "2026-10-27",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "company": "Meta",
-      "title": "Research Scientist Intern, AI Core Machine Learning (PhD)",
-      "url": "https://www.metacareers.com/jobs/1418948513778654",
-      "locations": [
-        "London, UK"
-      ],
-      "city_tag": "London",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-10-26",
-      "first_seen": "2026-10-27",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Amazon",
@@ -671,7 +656,7 @@
       "category": "Software",
       "posted": "2026-10-26",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Amazon",
@@ -686,7 +671,7 @@
       "category": "Software",
       "posted": "2026-10-26",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Meta",
@@ -701,7 +686,7 @@
       "category": "AI/ML",
       "posted": "2026-10-21",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Meta",
@@ -716,7 +701,7 @@
       "category": "AI/ML",
       "posted": "2026-10-21",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Meta",
@@ -731,7 +716,7 @@
       "category": "AI/ML",
       "posted": "2026-10-20",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "JPMorgan Chase",
@@ -746,7 +731,7 @@
       "category": "AI/ML",
       "posted": "2026-10-15",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "HPE",
@@ -762,7 +747,7 @@
       "category": "Backend/Infra",
       "posted": "2026-10-28",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Stripe",
@@ -777,7 +762,7 @@
       "category": "Software",
       "posted": "2026-12-15",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Google",
@@ -800,7 +785,7 @@
       "category": "AI/ML",
       "posted": "2026-10-05",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Databricks",
@@ -815,7 +800,7 @@
       "category": "Software",
       "posted": "2026-12-04",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Amazon",
@@ -830,7 +815,7 @@
       "category": "Software",
       "posted": "2026-09-21",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Amazon",
@@ -845,7 +830,7 @@
       "category": "Data",
       "posted": "2026-10-02",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Amazon",
@@ -860,7 +845,7 @@
       "category": "AI/ML",
       "posted": "2026-10-02",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "company": "Amazon",
@@ -875,7 +860,7 @@
       "category": "Security",
       "posted": "2026-10-13",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     }
   ]
 }

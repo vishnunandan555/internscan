@@ -1,41 +1,41 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-22T02:49:46Z",
-  "new_count": 2,
-  "reopened_count": 0,
-  "total_active": 138,
-  "new_jobs": [
+  "updated_at": "2026-12-23T01:34:21Z",
+  "new_count": 0,
+  "reopened_count": 2,
+  "total_active": 137,
+  "new_jobs": [],
+  "reopened_jobs": [
     {
-      "company": "Cisco",
-      "title": "Software Engineer Intern (Frontend)",
-      "url": "https://careers.cisco.com/global/en/job/2034846",
+      "company": "Qualcomm",
+      "title": "FY27 Summer Intern - Build Tools and Data Solutions for Smarter Vehicles - Linkoping, Sweden",
+      "url": "https://careers.qualcomm.com/careers/job/446722309859?domain=qualcomm.com",
       "locations": [
-        "Krakow, Poland"
+        "Linkoping, Sweden"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
+      "category": "Data",
+      "posted": "2026-12-22",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-23"
     },
     {
-      "company": "Cisco",
-      "title": "Software Engineer Intern (Backend)",
-      "url": "https://careers.cisco.com/global/en/job/2034845",
+      "company": "Qualcomm",
+      "title": "FY27 - Software Test Modernization Summer Intern - June-Aug 2027, Linköping, Sweden",
+      "url": "https://careers.qualcomm.com/careers/job/446722311211?domain=qualcomm.com",
       "locations": [
-        "Krakow, Poland"
+        "Linkoping, Sweden"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-12-21",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
+      "category": "QA",
+      "posted": "2026-12-22",
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-23"
     }
-  ],
-  "reopened_jobs": []
+  ]
 }

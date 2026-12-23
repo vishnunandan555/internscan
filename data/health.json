@@ -1,6 +1,6 @@
 {
   "failed": {
-    "AMD": "request failed after 3 attempts: GET https://careers.amd.com/api/jobs (HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f50d07a96a0>, 'Connection to careers.amd.com timed out. (connect timeout=15)')))",
+    "AMD": "request failed after 3 attempts: GET https://careers.amd.com/api/jobs (HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f3c207e3470>, 'Connection to careers.amd.com timed out. (connect timeout=15)')))",
     "Accenture": "request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs (HTTP 429)",
     "Adobe": "request failed after 3 attempts: POST https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs (HTTP 429)",
     "Autodesk": "request failed after 3 attempts: POST https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs (HTTP 429)",
