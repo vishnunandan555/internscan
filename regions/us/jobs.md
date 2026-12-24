@@ -2,14 +2,14 @@
 
 # 🇺🇸 United States — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-23 07:04:21 IST** · 📌 **431** open verified internships
+> 🕐 Last updated: **2026-12-24 07:11:06 IST** · 📌 **427** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (58)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/us/) · [⚡ **REST API**](https://internscan.vercel.app/us/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **United States**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (431)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (427)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -17,7 +17,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|:---:|
 | [Adobe](#adobe) | **5** |
 | [Amazon](#amazon) | **59** |
-| [Apple](#apple) | **20** |
+| [Apple](#apple) | **19** |
 | [Barclays](#barclays) | **2** |
 | [Cisco](#cisco) | **1** |
 | [CrowdStrike](#crowdstrike) | **3** |
@@ -28,7 +28,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Intel](#intel) | **16** |
 | [JPMorgan Chase](#jpmorgan-chase) | **2** |
 | [Jane Street](#jane-street) | **7** |
-| [Meta](#meta) | **116** |
+| [Meta](#meta) | **113** |
 | [Micron](#micron) | **2** |
 | [Microsoft](#microsoft) | **44** |
 | [MongoDB](#mongodb) | **1** |
@@ -65,8 +65,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [NLP Engineer Intern - Summer 2027, Artificial General Intelligence](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) ✨ | AI/ML | Boston | 2026-12-16 | 2026-12-17 |
-| [2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)](https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd) ✨ | Software | Seattle | 2026-12-16 | 2026-12-16 |
-| [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern) ✨ | Software | SF Bay Area | 2026-12-15 | 2026-12-16 |
+| [2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)](https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd) | Software | Seattle | 2026-12-16 | 2026-12-16 |
+| [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern) | Software | SF Bay Area | 2026-12-15 | 2026-12-16 |
 | [Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027](https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027) | Backend/Infra | Austin | 2026-12-14 | 2026-12-15 |
 | [Associate Engagement Manager Intern- National Security, AWS Professional Services](https://www.amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services) | Security | Arlington, VA | 2026-12-11 | 2026-12-12 |
 | [Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo](https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) | Hardware/Silicon | Seattle | 2026-12-11 | 2026-12-11 |
@@ -131,7 +131,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation](https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation) ✨ | Data | Boston | 2026-12-18 | 2026-12-19 |
-| [Machine Learning Research Intern (PhD), Science of Training, Cambridge UK](https://jobs.apple.com/en-us/details/200697050/machine-learning-research-intern-phd-science-of-training-cambridge-uk) | AI/ML | Boston | 2026-12-01 | 2026-12-02 |
 | [Camera Software (Intern)](https://jobs.apple.com/en-us/details/200694477/camera-software-intern) | Software | Boston | 2026-11-12 | 2026-11-13 |
 | [Machine Learning Engineering Intern, Personal Agentic Search](https://jobs.apple.com/en-us/details/200694037/machine-learning-engineering-intern-personal-agentic-search) | AI/ML | Boston | 2026-11-10 | 2026-11-11 |
 | [Applied Data Solutions Program, Internships – Summer 2027](https://jobs.apple.com/en-us/details/200673612/applied-data-solutions-program-internships-summer-2027) | Data | SF Bay Area | 2026-08-27 | 2026-10-15 |
@@ -331,8 +330,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD)](https://www.metacareers.com/jobs/1019098644606906) ✨ | AI/ML | SF Bay Area | 2026-12-16 | 2026-12-17 |
 | [Research Scientist Intern, Physical Foundational Model (PhD)](https://www.metacareers.com/jobs/2220426085498247) | AI/ML | Seattle | 2026-12-15 | 2026-12-15 |
 | [Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)](https://www.metacareers.com/jobs/1559676779328422) ✨ | AI/ML | Burlingame, CA | 2026-12-15 | 2026-12-18 |
-| [Research Science Intern - Optimization and ML](https://www.metacareers.com/jobs/1209043004893414) ✨ | AI/ML | Seattle | 2026-12-15 | 2026-12-16 |
-| [Research Scientist Intern, Flexible and Stretchable Electronics (PhD)](https://www.metacareers.com/jobs/1455976896722903) ✨ | AI/ML | Seattle | 2026-12-14 | 2026-12-16 |
+| [Research Science Intern - Optimization and ML](https://www.metacareers.com/jobs/1209043004893414) | AI/ML | Seattle | 2026-12-15 | 2026-12-16 |
+| [Research Scientist Intern, Flexible and Stretchable Electronics (PhD)](https://www.metacareers.com/jobs/1455976896722903) | AI/ML | Seattle | 2026-12-14 | 2026-12-16 |
 | [Research Scientist Intern, Machine Perception for Input and Interaction (PhD)](https://www.metacareers.com/jobs/1129574636745960) | AI/ML | SF Bay Area | 2026-12-11 | 2026-12-12 |
 | [Research Scientist Intern, Actuation Materials & Devices (PhD)](https://www.metacareers.com/jobs/1510227117690776) | AI/ML | Seattle | 2026-12-10 | 2026-12-11 |
 | [Research Scientist Intern, Optical Design and Fabrication (PhD)](https://www.metacareers.com/jobs/989634800608919) | AI/ML | Seattle | 2026-12-09 | 2026-12-10 |
@@ -342,11 +341,11 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Research Scientist Intern, Image Sensor Design and Characterization (PhD)](https://www.metacareers.com/jobs/2317716962106354) | AI/ML | Seattle | 2026-12-08 | 2026-12-10 |
 | [Research Scientist Intern, Eye Tracking and Health (PhD)](https://www.metacareers.com/jobs/2406739783423460) | AI/ML | Seattle | 2026-12-08 | 2026-12-09 |
 | [Research Scientist Intern, Exocentric-to-Egocentric Video Generation (PhD)](https://www.metacareers.com/jobs/1700962954937243) | AI/ML | Burlingame, CA | 2026-12-08 | 2026-12-09 |
-| [Optical Engineering Intern (PhD), AR Display Engines](https://www.metacareers.com/jobs/3579602805553049) ✨ | Software | Seattle | 2026-12-07 | 2026-12-16 |
-| [Optical Engineering Intern — Display Systems Engineering, Reality Labs](https://www.metacareers.com/jobs/1468763265366666) ✨ | Software | Seattle | 2026-12-04 | 2026-12-16 |
+| [Optical Engineering Intern (PhD), AR Display Engines](https://www.metacareers.com/jobs/3579602805553049) | Software | Seattle | 2026-12-07 | 2026-12-16 |
+| [Optical Engineering Intern — Display Systems Engineering, Reality Labs](https://www.metacareers.com/jobs/1468763265366666) | Software | Seattle | 2026-12-04 | 2026-12-16 |
 | [Research Scientist Intern, Applied Perception Science (PhD)](https://www.metacareers.com/jobs/1416472113892601) | AI/ML | Seattle | 2026-12-01 | 2026-12-02 |
-| [Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD)](https://www.metacareers.com/jobs/4748097332169551) | AI/ML | SF Bay Area | 2026-11-30 | 2026-12-01 |
 | [Research Scientist Intern, AI Core Machine Learning (PhD)](https://www.metacareers.com/jobs/2725531314532977) | AI/ML | New York | 2026-11-30 | 2026-12-01 |
+| [Research Scientist Intern - Multimodal Agentic Post-Training (PhD)](https://www.metacareers.com/jobs/4748097332169551) | AI/ML | SF Bay Area | 2026-11-30 | 2026-12-01 |
 | [Research Scientist Intern, PyTorch On-Device (PhD)](https://www.metacareers.com/jobs/1446699654285629) | AI/ML | SF Bay Area | 2026-11-29 | 2026-11-30 |
 | [Research Scientist Intern, Machine Learning for Robust 3D Perception (PhD)](https://www.metacareers.com/jobs/1482835147112669) | AI/ML | Seattle | 2026-11-24 | 2026-11-25 |
 | [Battery Engineering Intern, Battery Systems Engineering](https://www.metacareers.com/jobs/1165674205921515) | Software | SF Bay Area | 2026-11-24 | 2026-11-25 |
@@ -375,10 +374,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Battery Algorithms Engineering Intern](https://www.metacareers.com/jobs/1161973130109332) | Software | SF Bay Area | 2026-11-06 | 2026-11-07 |
 | [Research Scientist Intern, Spatial Reasoning & Localization (PhD)](https://www.metacareers.com/jobs/1218542847568705) | AI/ML | Seattle | 2026-11-04 | 2026-11-05 |
 | [Research Scientist Intern, Monetization Ranking & AI Foundations (PhD)](https://www.metacareers.com/jobs/1920724172670221) | AI/ML | SF Bay Area | 2026-11-04 | 2026-11-05 |
-| [Research Scientist Intern, Generative AI & Computational Photography (PhD)](https://www.metacareers.com/jobs/2572072169967580) | AI/ML | SF Bay Area | 2026-11-04 | 2026-11-05 |
 | [Hardware Systems Architecture Intern, Performance & Workload Analysis](https://www.metacareers.com/jobs/1296272445973940) | Hardware/Silicon | Seattle | 2026-11-04 | 2026-11-05 |
 | [ASIC EDA Infrastructure Engineer Intern](https://www.metacareers.com/jobs/1883872846321140) | Hardware/Silicon | SF Bay Area | 2026-11-04 | 2026-11-05 |
-| [Research Scientist Intern, GenAI Safety (PhD)](https://www.metacareers.com/jobs/993713283787464) | AI/ML | SF Bay Area | 2026-11-03 | 2026-11-04 |
 | [Research Scientist Intern, FM Quality ML (PhD)](https://www.metacareers.com/jobs/1125383989877928) | AI/ML | SF Bay Area | 2026-11-03 | 2026-11-04 |
 | [Research Scientist Intern, Ads Quality (PhD)](https://www.metacareers.com/jobs/1838454487574865) | AI/ML | SF Bay Area | 2026-11-03 | 2026-11-04 |
 | [Research Scientist Intern, AI Maps (PhD)](https://www.metacareers.com/jobs/2439439363131036) | AI/ML | Seattle | 2026-11-03 | 2026-11-05 |
@@ -398,14 +395,13 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Research Scientist Intern, Search (PhD)](https://www.metacareers.com/jobs/2171476533578976) | AI/ML | SF Bay Area | 2026-10-26 | 2026-10-27 |
 | [Research Scientist Intern, Robotics](https://www.metacareers.com/jobs/1471718241508516) | AI/ML | Burlingame, CA | 2026-10-26 | 2026-10-27 |
 | [Research Scientist Intern, Generative Recommendation Systems (PhD)](https://www.metacareers.com/jobs/3265378000517806) | AI/ML | SF Bay Area | 2026-10-26 | 2026-10-27 |
-| [Research Scientist Intern, Audio AI (PhD)](https://www.metacareers.com/jobs/1160814043168431) | AI/ML | SF Bay Area | 2026-10-26 | 2026-10-27 |
 | [Research Scientist Intern, Meta Recommendation Systems - Core ML (PhD)](https://www.metacareers.com/jobs/1023154190171838) | AI/ML | SF Bay Area | 2026-10-23 | 2026-10-23 |
 | [Research Scientist Intern, Meta Recommendation Systems (PhD)](https://www.metacareers.com/jobs/1416549056773684) | AI/ML | SF Bay Area | 2026-10-23 | 2026-10-23 |
 | [Research Scientist Intern, Video Recommendations (PhD)](https://www.metacareers.com/jobs/932919123033502) | AI/ML | SF Bay Area | 2026-10-22 | 2026-10-23 |
-| [Research Scientist Intern, MSL Agents (PhD)](https://www.metacareers.com/jobs/1136354555738164) | AI/ML | SF Bay Area | 2026-10-22 | 2026-10-23 |
 | [Research Scientist Intern, Feed Recommendations (PhD)](https://www.metacareers.com/jobs/29044546168568671) | AI/ML | SF Bay Area | 2026-10-22 | 2026-10-23 |
 | [Research Scientist Intern, FAIR - Physical Engineering AI (PhD)](https://www.metacareers.com/jobs/1081255008061721) | AI/ML | Seattle | 2026-10-22 | 2026-10-23 |
 | [Research Scientist Intern, Central Applied Science (PhD)](https://www.metacareers.com/jobs/1582569213186235) | AI/ML | SF Bay Area | 2026-10-22 | 2026-10-23 |
+| [Research Scientist Intern, Agents (PhD)](https://www.metacareers.com/jobs/1136354555738164) | AI/ML | SF Bay Area | 2026-10-22 | 2026-10-23 |
 | [Research Scientist Intern, AI Core Machine Learning (PhD)](https://www.metacareers.com/jobs/1648122343381284) | AI/ML | SF Bay Area | 2026-10-22 | 2026-10-23 |
 | [Research Scientist Intern, Multimodal Learning for Robotics (PhD)](https://www.metacareers.com/jobs/1656954472496223) | AI/ML | Burlingame, CA | 2026-10-21 | 2026-10-22 |
 | [Research Scientist Intern, PhD — Meta Superintelligence Labs](https://www.metacareers.com/jobs/1510576574212840) | AI/ML | SF Bay Area | 2026-10-20 | 2026-10-21 |
@@ -462,7 +458,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Research Intern - AI Systems Architecture & Codesign](https://apply.careers.microsoft.com/careers/job/1970393557140508) ✨ | AI/ML | SF Bay Area | 2026-12-18 | 2026-12-19 |
 | [Applied Science: PhD Internship Opportunities - Multiple Locations](https://apply.careers.microsoft.com/careers/job/1970393556986140) | AI/ML | SF Bay Area | 2026-12-17 | 2026-10-15 |
 | [Research Intern - Efficient AI](https://apply.careers.microsoft.com/careers/job/1970393557139312) ✨ | AI/ML | Seattle | 2026-12-16 | 2026-12-17 |
-| [Research Intern - AI GPU Optimization for Inference](https://apply.careers.microsoft.com/careers/job/1970393557138831) ✨ | AI/ML | Seattle | 2026-12-15 | 2026-12-16 |
+| [Research Intern - AI GPU Optimization for Inference](https://apply.careers.microsoft.com/careers/job/1970393557138831) | AI/ML | Seattle | 2026-12-15 | 2026-12-16 |
 | [Research Intern - Data Accelerator Pathfinding](https://apply.careers.microsoft.com/careers/job/1970393557138196) | Data | SF Bay Area | 2026-12-14 | 2026-12-15 |
 | [Research Intern - Compiler and Runtime Optimization of LLM Inference](https://apply.careers.microsoft.com/careers/job/1970393557132582) | Backend/Infra | SF Bay Area | 2026-12-10 | 2026-12-11 |
 | [Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA](https://apply.careers.microsoft.com/careers/job/1970393557114913) | Software | Seattle | 2026-12-07 | 2026-12-08 |
@@ -628,10 +624,10 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Summer 2027 Intern - DevOps Engineer - Security & Government](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) | Backend/Infra | SF Bay Area | 2026-12-11 | 2026-12-11 |
-| [Summer 2027 Intern - Software Engineer (Security/Government)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) | Software | SF Bay Area | 2026-11-23 | 2026-10-20 |
-| [Summer 2027 Intern - AI Research Incubator](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655) | AI/ML | SF Bay Area | 2026-11-23 | 2026-11-11 |
-| [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1) | AI/ML | SF Bay Area | 2026-11-23 | 2026-10-21 |
-| [AI Labs Summer Internship, Emerging Talent](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248) | AI/ML | SF Bay Area | 2026-11-23 | 2026-10-31 |
+| [Summer 2027 Intern - Software Engineer (Security/Government)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) | Software | SF Bay Area | 2026-11-24 | 2026-10-20 |
+| [Summer 2027 Intern - AI Research Incubator](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655) | AI/ML | SF Bay Area | 2026-11-24 | 2026-11-11 |
+| [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1) | AI/ML | SF Bay Area | 2026-11-24 | 2026-10-21 |
+| [AI Labs Summer Internship, Emerging Talent](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248) | AI/ML | SF Bay Area | 2026-11-24 | 2026-10-31 |
 
 [⬆️ Back to Top](#top) · [📋 View United States Companies](companies.md)
 

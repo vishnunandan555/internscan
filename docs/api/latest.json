@@ -1,56 +1,57 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-23T01:34:21Z",
+  "updated_at": "2026-12-24T01:41:06Z",
   "new_count": 1,
   "reopened_count": 2,
-  "total_active": 681,
+  "total_active": 671,
   "new_jobs": [
     {
-      "company": "Meta",
-      "title": "Research Intern, Machine Perception for Input and Interaction (PhD)",
-      "url": "https://www.metacareers.com/jobs/954075164459022",
+      "company": "Qualcomm",
+      "title": "FY27 Intern - V&M HW  - 3 - 6  months, Cambridge",
+      "url": "https://careers.qualcomm.com/careers/job/446721846554?domain=qualcomm.com",
       "locations": [
-        "Sunnyvale, CA"
+        "Cambridge, United Kingdom"
       ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-22",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "city_tag": "Cambridge / Oxford",
+      "country": "uk",
+      "region": "EMEA",
+      "category": "Hardware/Silicon",
+      "posted": "2026-12-23",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     }
   ],
   "reopened_jobs": [
     {
       "company": "Qualcomm",
-      "title": "FY27 Summer Intern - Build Tools and Data Solutions for Smarter Vehicles - Linkoping, Sweden",
-      "url": "https://careers.qualcomm.com/careers/job/446722309859?domain=qualcomm.com",
+      "title": "FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France",
+      "url": "https://careers.qualcomm.com/careers/job/446721911135?domain=qualcomm.com",
       "locations": [
-        "Linkoping, Sweden"
+        "Issy Les Moulineaux, France",
+        "Lannion, Cotes-d'Armor, France"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "Data",
-      "posted": "2026-12-22",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-23"
+      "category": "Software",
+      "posted": "2026-12-23",
+      "first_seen": "2026-11-03",
+      "last_seen": "2026-12-24"
     },
     {
-      "company": "Qualcomm",
-      "title": "FY27 - Software Test Modernization Summer Intern - June-Aug 2027, Linköping, Sweden",
-      "url": "https://careers.qualcomm.com/careers/job/446722311211?domain=qualcomm.com",
+      "company": "Amazon",
+      "title": "Operations Engineering Intern -  start date Q2 2027",
+      "url": "https://www.amazon.jobs/en/jobs/10541508/operations-engineering-intern-start-date-q2-2027",
       "locations": [
-        "Linkoping, Sweden"
+        "Clichy, Ile-de-France, FRA"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "QA",
-      "posted": "2026-12-22",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-23"
+      "category": "Software",
+      "posted": "2026-09-15",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-24"
     }
   ]
 }

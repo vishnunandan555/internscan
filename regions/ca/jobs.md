@@ -2,14 +2,14 @@
 
 # 🇨🇦 Canada — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-23 07:04:21 IST** · 📌 **34** open verified internships
+> 🕐 Last updated: **2026-12-24 07:11:06 IST** · 📌 **32** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/ca/) · [⚡ **REST API**](https://internscan.vercel.app/ca/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **Canada**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (34)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (32)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -21,7 +21,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Intel](#intel) | **2** |
 | [Microsoft](#microsoft) | **2** |
 | [NVIDIA](#nvidia) | **2** |
-| [Qualcomm](#qualcomm) | **15** |
+| [Qualcomm](#qualcomm) | **13** |
 | [Stripe](#stripe) | **3** |
 
 ---
@@ -92,7 +92,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [FY27 Intern - Firmware Engineering Internship - Canada (16 months)](https://careers.qualcomm.com/careers/job/446722038614?domain=qualcomm.com) | Backend/Infra | Toronto | 2026-12-03 | 2026-11-10 |
 | [FY27 Intern - AI/ML Research - Autonomous Agents - Canada (4 Months)](https://careers.qualcomm.com/careers/job/446722470696?domain=qualcomm.com) | AI/ML | Markham, ON | 2026-12-02 | 2026-12-03 |
 | [FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)](https://careers.qualcomm.com/careers/job/446722433802?domain=qualcomm.com) | Backend/Infra | Markham, ON | 2026-11-30 | 2026-12-01 |
 | [FY27 Intern - GPU Compiler Development Internship - Canada (4 months)](https://careers.qualcomm.com/careers/job/446722198182?domain=qualcomm.com) | Backend/Infra | Markham, ON | 2026-11-18 | 2026-11-19 |
@@ -104,7 +103,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [FY27 Intern - Deep Learning Research Internship - Canada (4 Months)](https://careers.qualcomm.com/careers/job/446721913898?domain=qualcomm.com) | AI/ML | Markham, ON | 2026-11-02 | 2026-11-03 |
 | [FY27 Intern - Camera HW ASIC Verification Intern - Canada (12 or 16 months)](https://careers.qualcomm.com/careers/job/446721829462?domain=qualcomm.com) | Hardware/Silicon | Vancouver | 2026-10-30 | 2026-10-31 |
 | [FY27 Intern - Deep Learning Research Internship - Embodied AI - Canada (4 Months)](https://careers.qualcomm.com/careers/job/446721858024?domain=qualcomm.com) | AI/ML | Markham, ON | 2026-10-29 | 2026-10-30 |
-| [FY27 Intern - Applied AI Engineering Intern (Hardware Systems) - Canada (16 months)](https://careers.qualcomm.com/careers/job/446721678733?domain=qualcomm.com) | AI/ML | Vancouver | 2026-10-22 | 2026-10-23 |
 | [FY27 Intern - PAL Firmware Development Internship - Canada (16 months)](https://careers.qualcomm.com/careers/job/446721229661?domain=qualcomm.com) | Backend/Infra | Markham, ON | 2026-09-23 | 2026-10-15 |
 | [FY27 Intern - Firmware/Embedded Software Engineering Internship - Canada (12 or 16 months)](https://careers.qualcomm.com/careers/job/446721141411?domain=qualcomm.com) | Backend/Infra | Toronto | 2026-09-17 | 2026-10-15 |
 

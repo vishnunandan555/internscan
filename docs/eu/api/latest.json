@@ -1,41 +1,42 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-23T01:34:21Z",
+  "updated_at": "2026-12-24T01:41:06Z",
   "new_count": 0,
   "reopened_count": 2,
-  "total_active": 137,
+  "total_active": 135,
   "new_jobs": [],
   "reopened_jobs": [
     {
       "company": "Qualcomm",
-      "title": "FY27 Summer Intern - Build Tools and Data Solutions for Smarter Vehicles - Linkoping, Sweden",
-      "url": "https://careers.qualcomm.com/careers/job/446722309859?domain=qualcomm.com",
+      "title": "FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France",
+      "url": "https://careers.qualcomm.com/careers/job/446721911135?domain=qualcomm.com",
       "locations": [
-        "Linkoping, Sweden"
+        "Issy Les Moulineaux, France",
+        "Lannion, Cotes-d'Armor, France"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "Data",
-      "posted": "2026-12-22",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-23"
+      "category": "Software",
+      "posted": "2026-12-23",
+      "first_seen": "2026-11-03",
+      "last_seen": "2026-12-24"
     },
     {
-      "company": "Qualcomm",
-      "title": "FY27 - Software Test Modernization Summer Intern - June-Aug 2027, Linköping, Sweden",
-      "url": "https://careers.qualcomm.com/careers/job/446722311211?domain=qualcomm.com",
+      "company": "Amazon",
+      "title": "Operations Engineering Intern -  start date Q2 2027",
+      "url": "https://www.amazon.jobs/en/jobs/10541508/operations-engineering-intern-start-date-q2-2027",
       "locations": [
-        "Linkoping, Sweden"
+        "Clichy, Ile-de-France, FRA"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "QA",
-      "posted": "2026-12-22",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-23"
+      "category": "Software",
+      "posted": "2026-09-15",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-24"
     }
   ]
 }

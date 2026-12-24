@@ -2,14 +2,14 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-23 07:04:21 IST** · 📌 **56** open verified internships
+> 🕐 Last updated: **2026-12-24 07:11:06 IST** · 📌 **54** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **United Kingdom**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (56)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (54)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -26,7 +26,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Meta](#meta) | **10** |
 | [Microsoft](#microsoft) | **8** |
 | [Oracle](#oracle) | **4** |
-| [Qualcomm](#qualcomm) | **5** |
+| [Qualcomm](#qualcomm) | **3** |
 | [Stripe](#stripe) | **1** |
 | [Visa](#visa) | **3** |
 
@@ -143,8 +143,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Research Intern - AI Agents, LLM Efficiency & GPU Optimization](https://apply.careers.microsoft.com/careers/job/1970393557138809) ✨ | AI/ML | Cambridge / Oxford | 2026-12-16 | 2026-12-17 |
 | [Applied Scientist Intern - AI Agent Safety](https://apply.careers.microsoft.com/careers/job/1970393557138802) ✨ | AI/ML | Cambridge / Oxford | 2026-12-16 | 2026-12-17 |
 | [Applied Scientist Intern - Spoken-Language Text Generation](https://apply.careers.microsoft.com/careers/job/1970393557138179) | AI/ML | Cambridge / Oxford | 2026-12-15 | 2026-12-15 |
-| [Applied Scientist Intern - Robust Multi-Person Detection](https://apply.careers.microsoft.com/careers/job/1970393557138162) ✨ | AI/ML | Cambridge / Oxford | 2026-12-15 | 2026-12-16 |
-| [Applied Scientist Intern - Conversational Agents](https://apply.careers.microsoft.com/careers/job/1970393557138158) ✨ | AI/ML | Cambridge / Oxford | 2026-12-15 | 2026-12-16 |
+| [Applied Scientist Intern - Robust Multi-Person Detection](https://apply.careers.microsoft.com/careers/job/1970393557138162) | AI/ML | Cambridge / Oxford | 2026-12-15 | 2026-12-16 |
+| [Applied Scientist Intern - Conversational Agents](https://apply.careers.microsoft.com/careers/job/1970393557138158) | AI/ML | Cambridge / Oxford | 2026-12-15 | 2026-12-16 |
 | [Cambridge Research Intern - Distributed AI systems for agentic workflows](https://apply.careers.microsoft.com/careers/job/1970393557106762) | Backend/Infra | Cambridge / Oxford | 2026-11-27 | 2026-11-28 |
 
 [⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
@@ -164,10 +164,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [FY27 Intern -  GPU Compiler - 3 months, Cambridge](https://careers.qualcomm.com/careers/job/446722152489?domain=qualcomm.com) | Backend/Infra | Cambridge / Oxford | 2026-11-24 | 2026-11-17 |
-| [FY27 Intern - Software - Systems Engineering Team (Data Center Group)- 6 months, Cambridge](https://careers.qualcomm.com/careers/job/446722247294?domain=qualcomm.com) | Software | Cambridge / Oxford | 2026-11-20 | 2026-11-21 |
+| [FY27 Intern - V&M HW  - 3 - 6  months, Cambridge](https://careers.qualcomm.com/careers/job/446721846554?domain=qualcomm.com) ✨ | Hardware/Silicon | Cambridge / Oxford | 2026-12-23 | 2026-12-24 |
 | [FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough](https://careers.qualcomm.com/careers/job/446722197636?domain=qualcomm.com) | Software | Farnborough | 2026-11-18 | 2026-11-19 |
-| [FY27 Intern - Engineering Internship - 3 months, Farnborough](https://careers.qualcomm.com/careers/job/446722197770?domain=qualcomm.com) | Software | Farnborough | 2026-11-18 | 2026-11-19 |
 | [FY27 Intern - RF Systems & Cell Validation Engineering - 6 months, Cambridge](https://careers.qualcomm.com/careers/job/446722069792?domain=qualcomm.com) | QA | Cambridge / Oxford | 2026-11-11 | 2026-11-12 |
 
 [⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
