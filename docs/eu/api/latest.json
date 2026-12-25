@@ -1,42 +1,26 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-24T01:41:06Z",
+  "updated_at": "2026-12-25T01:33:14Z",
   "new_count": 0,
-  "reopened_count": 2,
-  "total_active": 135,
+  "reopened_count": 1,
+  "total_active": 136,
   "new_jobs": [],
   "reopened_jobs": [
     {
       "company": "Qualcomm",
-      "title": "FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France",
-      "url": "https://careers.qualcomm.com/careers/job/446721911135?domain=qualcomm.com",
+      "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
+      "url": "https://careers.qualcomm.com/careers/job/446722788318?domain=qualcomm.com",
       "locations": [
-        "Issy Les Moulineaux, France",
-        "Lannion, Cotes-d'Armor, France"
+        "Salzburg, Austria"
       ],
       "city_tag": "Europe (Other)",
       "country": "eu",
       "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-12-23",
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "company": "Amazon",
-      "title": "Operations Engineering Intern -  start date Q2 2027",
-      "url": "https://www.amazon.jobs/en/jobs/10541508/operations-engineering-intern-start-date-q2-2027",
-      "locations": [
-        "Clichy, Ile-de-France, FRA"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-09-15",
-      "first_seen": "2026-10-15",
-      "last_seen": "2026-12-24"
+      "category": "AI/ML",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-25"
     }
   ]
 }

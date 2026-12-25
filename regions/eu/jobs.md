@@ -2,14 +2,14 @@
 
 # 🇪🇺 Europe — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-24 07:11:06 IST** · 📌 **135** open verified internships
+> 🕐 Last updated: **2026-12-25 07:03:14 IST** · 📌 **136** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/eu/) · [⚡ **REST API**](https://internscan.vercel.app/eu/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **Europe**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (135)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (136)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -30,7 +30,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [MongoDB](#mongodb) | **1** |
 | [NVIDIA](#nvidia) | **14** |
 | [Nokia](#nokia) | **7** |
-| [Qualcomm](#qualcomm) | **15** |
+| [Qualcomm](#qualcomm) | **16** |
 | [Snowflake](#snowflake) | **4** |
 | [Stripe](#stripe) | **2** |
 | [Visa](#visa) | **1** |
@@ -45,7 +45,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [LLM Inference Optimisation Intern](https://careers.amd.com/careers-home/jobs/106818) ✨ | AI/ML | Helsinki, Finland | 2026-12-16 | 2026-12-17 |
+| [LLM Inference Optimisation Intern](https://careers.amd.com/careers-home/jobs/106818) | AI/ML | Helsinki, Finland | 2026-12-16 | 2026-12-17 |
 | [AI Engineer Intern (Life Sciences)](https://careers.amd.com/careers-home/jobs/105267) | AI/ML | Helsinki, Finland | 2026-12-07 | 2026-12-08 |
 
 [⬆️ Back to Top](#top) · [📋 View Europe Companies](companies.md)
@@ -211,7 +211,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557138795) ✨ | Software | Barcelona, Spain | 2026-12-16 | 2026-12-17 |
+| [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557138795) | Software | Barcelona, Spain | 2026-12-16 | 2026-12-17 |
 | [Copilot & AI Solution Engineer Intern](https://apply.careers.microsoft.com/careers/job/1970393556998782) | AI/ML | Brussels, Brussels Region | 2026-09-15 | 2026-10-16 |
 
 [⬆️ Back to Top](#top) · [📋 View Europe Companies](companies.md)
@@ -265,8 +265,9 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|---|---|---|---|
 | [FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France](https://careers.qualcomm.com/careers/job/446721911135?domain=qualcomm.com) | Software | Issy Les Moulineaux, France; Lannion, Cotes-D'Armor | 2026-12-23 | 2026-11-03 |
 | [FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam](https://careers.qualcomm.com/careers/job/446722813260?domain=qualcomm.com) ✨ | AI/ML | Amsterdam | 2026-12-18 | 2026-12-19 |
+| [FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg](https://careers.qualcomm.com/careers/job/446722788318?domain=qualcomm.com) ✨ | AI/ML | Salzburg, Austria | 2026-12-18 | 2026-12-19 |
 | [FY27 Intern - Product Security - 6 months, Germany](https://careers.qualcomm.com/careers/job/446722784045?domain=qualcomm.com) ✨ | Security | Berlin | 2026-12-17 | 2026-12-18 |
-| [FY27 Intern - Artificial Intelligence Internship: PhD Student Level, Barcelona](https://careers.qualcomm.com/careers/job/446722367577?domain=qualcomm.com) ✨ | AI/ML | Remote (EU) | 2026-12-16 | 2026-12-17 |
+| [FY27 Intern - Artificial Intelligence Internship: PhD Student Level, Barcelona](https://careers.qualcomm.com/careers/job/446722367577?domain=qualcomm.com) | AI/ML | Remote (EU) | 2026-12-16 | 2026-12-17 |
 | [FY27 Intern - Engineering Internship 2027 - 6 months, Cork](https://careers.qualcomm.com/careers/job/446718345493?domain=qualcomm.com) | Software | Cork, Ireland | 2026-12-10 | 2026-10-15 |
 | [FY27 Intern - ADAS, AD Solution, Software Engineering – 12 months, Timisoara, Romania](https://careers.qualcomm.com/careers/job/446722247054?domain=qualcomm.com) | Software | Timisoara, Romania | 2026-11-26 | 2026-11-21 |
 | [FY27 Intern - Deep Learning Researcher Internship - 4 months, Amsterdam](https://careers.qualcomm.com/careers/job/446721932621?domain=qualcomm.com) | AI/ML | Amsterdam | 2026-11-23 | 2026-11-04 |
