@@ -1,56 +1,40 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-25T01:33:14Z",
-  "new_count": 1,
-  "reopened_count": 2,
-  "total_active": 673,
+  "updated_at": "2026-12-26T01:30:07Z",
+  "new_count": 2,
+  "reopened_count": 0,
+  "total_active": 675,
   "new_jobs": [
     {
-      "company": "Microsoft",
-      "title": "Research Internship - Robotics and Control",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988",
+      "company": "Adobe",
+      "title": "2027 Intern - GTM AI Engineer Intern",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
       "locations": [
-        "United Kingdom, Cambridgeshire, Cambridge"
+        "San Jose"
       ],
-      "city_tag": "Cambridge / Oxford",
-      "country": "uk",
-      "region": "EMEA",
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
       "category": "AI/ML",
       "posted": "2026-12-24",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
-    }
-  ],
-  "reopened_jobs": [
-    {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
-      "url": "https://careers.qualcomm.com/careers/job/446722788318?domain=qualcomm.com",
-      "locations": [
-        "Salzburg, Austria"
-      ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "AI/ML",
-      "posted": "2026-12-18",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25"
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
     },
     {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - Firmware Engineering Internship - Canada (16 months)",
-      "url": "https://careers.qualcomm.com/careers/job/446722038614?domain=qualcomm.com",
+      "company": "Adobe",
+      "title": "2027 Intern - GTM AI Product Management Intern",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
       "locations": [
-        "Toronto, Ontario, Canada"
+        "San Jose"
       ],
-      "city_tag": "Toronto",
-      "country": "ca",
+      "city_tag": "SF Bay Area",
+      "country": "us",
       "region": "AMER",
-      "category": "Backend/Infra",
-      "posted": "2026-12-03",
-      "first_seen": "2026-11-10",
-      "last_seen": "2026-12-25"
+      "category": "AI/ML",
+      "posted": "2026-12-24",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
     }
-  ]
+  ],
+  "reopened_jobs": []
 }

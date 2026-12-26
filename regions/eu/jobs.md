@@ -2,7 +2,7 @@
 
 # 🇪🇺 Europe — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-25 07:03:14 IST** · 📌 **136** open verified internships
+> 🕐 Last updated: **2026-12-26 07:00:07 IST** · 📌 **136** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/eu/) · [⚡ **REST API**](https://internscan.vercel.app/eu/api/active.json)
@@ -71,7 +71,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|---|---|---|---|
 | [Hardware Development Intern - Testing, RIVR](https://www.amazon.jobs/en/jobs/10633251/hardware-development-intern-testing-rivr) ✨ | Hardware/Silicon | Zurich | 2026-12-18 | 2026-12-19 |
 | [2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition) ✨ | AI/ML | Zurich | 2026-12-18 | 2026-12-19 |
-| [Software Dev Engineer Internship, Database,  DBS Redshift](https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift) ✨ | Software | Berlin | 2026-12-17 | 2026-12-18 |
+| [Software Dev Engineer Internship, Database,  DBS Redshift](https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift) | Software | Berlin | 2026-12-17 | 2026-12-18 |
 | [Business Developer Intern - 2027 - 6 months](https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months) | Software | Munich | 2026-12-16 | 2026-12-16 |
 | [Hardware Development Intern, RIVR](https://www.amazon.jobs/en/jobs/10623064/hardware-development-intern-rivr) | Hardware/Silicon | Zurich | 2026-12-10 | 2026-12-11 |
 | [Hardware Development Intern, RIVR](https://www.amazon.jobs/en/jobs/10623039/hardware-development-intern-rivr) | Hardware/Silicon | Zurich | 2026-12-08 | 2026-12-09 |
@@ -253,7 +253,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [PhD Internship Programmable Hardware Acceleration for Fully Homomorphic Encryption (FHE)](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42816) ✨ | Hardware/Silicon | Belgium | 2026-12-18 | 2026-12-19 |
 | [Master Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42819) ✨ | Hardware/Silicon | Belgium | 2026-12-18 | 2026-12-19 |
 | [Master Internship on hardware implementation for data movement of AI/ML algorithms and/or complex digital signal processing](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42818) ✨ | Hardware/Silicon | Belgium | 2026-12-18 | 2026-12-19 |
-| [Internship Integrated high-speed circuits design](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42360) ✨ | Hardware/Silicon | France | 2026-12-17 | 2026-12-18 |
+| [Internship Integrated high-speed circuits design](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42360) | Hardware/Silicon | France | 2026-12-17 | 2026-12-18 |
 | [Internship on AI-based signal processing in passive optical networks](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42546) | AI/ML | Belgium | 2026-12-09 | 2026-12-11 |
 | [Electronics & Telecommunications Engineering Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41103) | Software | Italy | 2026-11-26 | 2026-11-27 |
 
@@ -266,7 +266,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France](https://careers.qualcomm.com/careers/job/446721911135?domain=qualcomm.com) | Software | Issy Les Moulineaux, France; Lannion, Cotes-D'Armor | 2026-12-23 | 2026-11-03 |
 | [FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam](https://careers.qualcomm.com/careers/job/446722813260?domain=qualcomm.com) ✨ | AI/ML | Amsterdam | 2026-12-18 | 2026-12-19 |
 | [FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg](https://careers.qualcomm.com/careers/job/446722788318?domain=qualcomm.com) ✨ | AI/ML | Salzburg, Austria | 2026-12-18 | 2026-12-19 |
-| [FY27 Intern - Product Security - 6 months, Germany](https://careers.qualcomm.com/careers/job/446722784045?domain=qualcomm.com) ✨ | Security | Berlin | 2026-12-17 | 2026-12-18 |
+| [FY27 Intern - Product Security - 6 months, Germany](https://careers.qualcomm.com/careers/job/446722784045?domain=qualcomm.com) | Security | Berlin | 2026-12-17 | 2026-12-18 |
 | [FY27 Intern - Artificial Intelligence Internship: PhD Student Level, Barcelona](https://careers.qualcomm.com/careers/job/446722367577?domain=qualcomm.com) | AI/ML | Remote (EU) | 2026-12-16 | 2026-12-17 |
 | [FY27 Intern - Engineering Internship 2027 - 6 months, Cork](https://careers.qualcomm.com/careers/job/446718345493?domain=qualcomm.com) | Software | Cork, Ireland | 2026-12-10 | 2026-10-15 |
 | [FY27 Intern - ADAS, AD Solution, Software Engineering – 12 months, Timisoara, Romania](https://careers.qualcomm.com/careers/job/446722247054?domain=qualcomm.com) | Software | Timisoara, Romania | 2026-11-26 | 2026-11-21 |

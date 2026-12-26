@@ -2,7 +2,7 @@
 
 # 🇮🇳 India — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-25 07:03:14 IST** · 📌 **22** open verified internships
+> 🕐 Last updated: **2026-12-26 07:00:07 IST** · 📌 **22** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (70)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/) · [⚡ **REST API**](https://internscan.vercel.app/in/api/active.json)
@@ -119,8 +119,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Apprentice – Associate Data Scientist (AI & Data)](https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138) ✨ | Data | Pune | 2026-12-16 | 2026-12-18 |
-| [Apprentice - Associate Software Engineer](https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139) ✨ | Software | Pune | 2026-12-16 | 2026-12-18 |
+| [Apprentice – Associate Data Scientist (AI & Data)](https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138) | Data | Pune | 2026-12-16 | 2026-12-18 |
+| [Apprentice - Associate Software Engineer](https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139) | Software | Pune | 2026-12-16 | 2026-12-18 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 

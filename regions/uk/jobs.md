@@ -2,7 +2,7 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-25 07:03:14 IST** · 📌 **54** open verified internships
+> 🕐 Last updated: **2026-12-26 07:00:07 IST** · 📌 **54** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
@@ -40,7 +40,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [2027 Intern - Research Scientist](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/London/XMLNAME-2027-Intern---Research-Scientist_R173345) | AI/ML | London | 2026-11-17 | 2026-11-15 |
+| [2027 Intern - Research Scientist](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/London/XMLNAME-2027-Intern---Research-Scientist_R173345) | AI/ML | London | 2026-11-26 | 2026-11-15 |
 
 [⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
 
@@ -102,7 +102,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Hybrid Cloud Intern (Placement Year)](https://careers.hpe.com/us/en/job/1216768) ✨ | Backend/Infra | Winnersh, Berkshire | 2026-12-17 | 2026-12-18 |
+| [Hybrid Cloud Intern (Placement Year)](https://careers.hpe.com/us/en/job/1216768) | Backend/Infra | Winnersh, Berkshire | 2026-12-17 | 2026-12-18 |
 | [Business Cloud Intern](https://careers.hpe.com/us/en/job/1216748) | Backend/Infra | Winnersh, Berkshire | 2026-11-18 | 2026-11-19 |
 | [Sales Programmes Intern - High Performance Computing & AI](https://careers.hpe.com/us/en/job/1216776) | AI/ML | Winnersh, Berkshire | 2026-11-13 | 2026-11-14 |
 | [Networking Intern - Placement Year](https://careers.hpe.com/us/en/job/1216282) | Backend/Infra | Winnersh | 2026-10-28 | 2026-10-16 |
@@ -140,7 +140,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|---|---|---|---|
 | [Research Internship - Robotics and Control](https://apply.careers.microsoft.com/careers/job/1970393557158988) ✨ | AI/ML | Cambridge / Oxford | 2026-12-24 | 2026-12-25 |
 | [Applied Scientist Intern - Multi-Person Tracking](https://apply.careers.microsoft.com/careers/job/1970393557140133) ✨ | AI/ML | Cambridge / Oxford | 2026-12-21 | 2026-12-22 |
-| [Cambridge Research Intern - Systems for efficient LLM inference](https://apply.careers.microsoft.com/careers/job/1970393557139610) ✨ | AI/ML | Cambridge / Oxford | 2026-12-17 | 2026-12-18 |
+| [Cambridge Research Intern - Systems for efficient LLM inference](https://apply.careers.microsoft.com/careers/job/1970393557139610) | AI/ML | Cambridge / Oxford | 2026-12-17 | 2026-12-18 |
 | [Research Intern - AI Agents, LLM Efficiency & GPU Optimization](https://apply.careers.microsoft.com/careers/job/1970393557138809) | AI/ML | Cambridge / Oxford | 2026-12-16 | 2026-12-17 |
 | [Applied Scientist Intern - AI Agent Safety](https://apply.careers.microsoft.com/careers/job/1970393557138802) | AI/ML | Cambridge / Oxford | 2026-12-16 | 2026-12-17 |
 | [Applied Scientist Intern - Spoken-Language Text Generation](https://apply.careers.microsoft.com/careers/job/1970393557138179) | AI/ML | Cambridge / Oxford | 2026-12-15 | 2026-12-15 |

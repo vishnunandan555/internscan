@@ -1,28 +1,27 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-25 01:30:39 UTC
+SCRAPE RUN SUMMARY — 2026-12-26 01:27:33 UTC
 ========================================================================
-Runtime:            154.8 seconds
+Runtime:            154.1 seconds
 Companies Scraped:  65 total
-  - Succeeded:      46
-  - Failed:         19
-Active India Roles: 534
+  - Succeeded:      45
+  - Failed:         20
+Active India Roles: 533
 Changes Detected:
-  - New Additions:  +1
-  - Closed Roles:   -1
-  - Reopened Roles: ~2
+  - New Additions:  +2
+  - Closed Roles:   -0
+  - Reopened Roles: ~0
 ------------------------------------------------------------------------
 
 [NEW INTERNSHIPS ADDED]
-  + Microsoft — Research Internship - Robotics and Control (Cambridge / Oxford) [AI/ML]
-    Apply: https://apply.careers.microsoft.com/careers/job/1970393557158988
-
-[INTERNSHIPS CLOSED]
-  - Oracle — AI Platform & Strategy Intern (London)
+  + Adobe — 2027 Intern - GTM AI Engineer Intern (SF Bay Area) [AI/ML]
+    Apply: https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509
+  + Adobe — 2027 Intern - GTM AI Product Management Intern (SF Bay Area) [AI/ML]
+    Apply: https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510
 
 [FAILED SCRAPERS]
   × AMD: request failed after 3 attempts: GET https://careers.amd.com/api/jobs (HTTPSConn
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
-  × Adobe: request failed after 3 attempts: POST https://adobe.wd5.myworkdayjobs.com/wday/c
+  × Autodesk: request failed after 3 attempts: POST https://autodesk.wd1.myworkdayjobs.com/wda
   × Barclays: request failed after 3 attempts: POST https://barclays.wd3.myworkdayjobs.com/wda
   × Broadcom (VMware): request failed after 3 attempts: POST https://broadcom.wd1.myworkdayjobs.com/wda
   × CrowdStrike: request failed after 3 attempts: POST https://crowdstrike.wd5.myworkdayjobs.com/
@@ -37,6 +36,7 @@ Changes Detected:
   × Red Hat: request failed after 3 attempts: POST https://redhat.wd5.myworkdayjobs.com/wday/
   × Target: request failed after 3 attempts: POST https://target.wd5.myworkdayjobs.com/wday/
   × Visa: request failed after 3 attempts: POST https://visa.wd5.myworkdayjobs.com/wday/cx
+  × Walmart Global Tech: request failed after 3 attempts: POST https://walmart.wd504.myworkdayjobs.com/wd
   × Wells Fargo: request failed after 3 attempts: POST https://wf.wd1.myworkdayjobs.com/wday/cxs/
   × Workday: request failed after 3 attempts: POST https://workday.wd5.myworkdayjobs.com/wday
 

@@ -1,10 +1,41 @@
 {
   "version": "2.0.0",
   "country": "us",
-  "updated_at": "2026-12-25T01:33:14Z",
-  "new_count": 0,
+  "updated_at": "2026-12-26T01:30:07Z",
+  "new_count": 2,
   "reopened_count": 0,
-  "total_active": 427,
-  "new_jobs": [],
+  "total_active": 429,
+  "new_jobs": [
+    {
+      "company": "Adobe",
+      "title": "2027 Intern - GTM AI Engineer Intern",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+      "locations": [
+        "San Jose"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-24",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    },
+    {
+      "company": "Adobe",
+      "title": "2027 Intern - GTM AI Product Management Intern",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
+      "locations": [
+        "San Jose"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-12-24",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
+    }
+  ],
   "reopened_jobs": []
 }
