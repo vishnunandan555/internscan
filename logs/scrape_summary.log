@@ -1,26 +1,27 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-26 01:27:33 UTC
+SCRAPE RUN SUMMARY — 2026-12-27 00:58:26 UTC
 ========================================================================
-Runtime:            154.1 seconds
+Runtime:            154.7 seconds
 Companies Scraped:  65 total
-  - Succeeded:      45
-  - Failed:         20
-Active India Roles: 533
+  - Succeeded:      44
+  - Failed:         21
+Active India Roles: 523
 Changes Detected:
-  - New Additions:  +2
-  - Closed Roles:   -0
+  - New Additions:  +0
+  - Closed Roles:   -4
   - Reopened Roles: ~0
 ------------------------------------------------------------------------
 
-[NEW INTERNSHIPS ADDED]
-  + Adobe — 2027 Intern - GTM AI Engineer Intern (SF Bay Area) [AI/ML]
-    Apply: https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509
-  + Adobe — 2027 Intern - GTM AI Product Management Intern (SF Bay Area) [AI/ML]
-    Apply: https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510
+[INTERNSHIPS CLOSED]
+  - Qualcomm — FY27 Intern - V&M HW  - 3 - 6  months, Cambridge (Cambridge / Oxford)
+  - Qualcomm — FY27 Intern - Qualcomm SoC Engineering Internship - Canada (16 months) (Canada (Other))
+  - Qualcomm — FY27 Intern - CPU Engineering Internship 2027 - 6 months, Cork (Europe (Other))
+  - Qualcomm — FY27 Intern - HW/FW Architecture for Post-Quantum Cryptography - 6 months, Sophia (Europe (Other))
 
 [FAILED SCRAPERS]
   × AMD: request failed after 3 attempts: GET https://careers.amd.com/api/jobs (HTTPSConn
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
+  × Adobe: request failed after 3 attempts: POST https://adobe.wd5.myworkdayjobs.com/wday/c
   × Autodesk: request failed after 3 attempts: POST https://autodesk.wd1.myworkdayjobs.com/wda
   × Barclays: request failed after 3 attempts: POST https://barclays.wd3.myworkdayjobs.com/wda
   × Broadcom (VMware): request failed after 3 attempts: POST https://broadcom.wd1.myworkdayjobs.com/wda

@@ -2,14 +2,14 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-26 07:00:07 IST** · 📌 **54** open verified internships
+> 🕐 Last updated: **2026-12-27 06:31:01 IST** · 📌 **53** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **United Kingdom**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (54)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (53)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -26,7 +26,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Meta](#meta) | **10** |
 | [Microsoft](#microsoft) | **9** |
 | [Oracle](#oracle) | **3** |
-| [Qualcomm](#qualcomm) | **3** |
+| [Qualcomm](#qualcomm) | **2** |
 | [Stripe](#stripe) | **1** |
 | [Visa](#visa) | **3** |
 
@@ -121,7 +121,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)](https://www.metacareers.com/jobs/2700681457060166) ✨ | AI/ML | London | 2026-12-18 | 2026-12-19 |
+| [Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)](https://www.metacareers.com/jobs/2700681457060166) | AI/ML | London | 2026-12-18 | 2026-12-19 |
 | [Research Scientist Intern, Audio, Machine Learning and Computer Vision (PhD)](https://www.metacareers.com/jobs/1382697917119311) | AI/ML | Cambridge / Oxford | 2026-11-12 | 2026-11-13 |
 | [Research Scientist Intern, Generative AI (PhD) (multiple locations)](https://www.metacareers.com/jobs/1139996808441103) | AI/ML | London | 2026-11-04 | 2026-11-05 |
 | [Research Scientist Intern, Photorealistic Telepresence (PhD)](https://www.metacareers.com/jobs/1122232790428355) | AI/ML | London | 2026-10-30 | 2026-11-21 |
@@ -164,7 +164,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [FY27 Intern - V&M HW  - 3 - 6  months, Cambridge](https://careers.qualcomm.com/careers/job/446721846554?domain=qualcomm.com) ✨ | Hardware/Silicon | Cambridge / Oxford | 2026-12-23 | 2026-12-24 |
 | [FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough](https://careers.qualcomm.com/careers/job/446722197636?domain=qualcomm.com) | Software | Farnborough | 2026-11-18 | 2026-11-19 |
 | [FY27 Intern - RF Systems & Cell Validation Engineering - 6 months, Cambridge](https://careers.qualcomm.com/careers/job/446722069792?domain=qualcomm.com) | QA | Cambridge / Oxford | 2026-11-11 | 2026-11-12 |
 
