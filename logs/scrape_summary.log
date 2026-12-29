@@ -1,20 +1,28 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-28 01:27:22 UTC
+SCRAPE RUN SUMMARY — 2026-12-29 03:50:49 UTC
 ========================================================================
-Runtime:            154.1 seconds
+Runtime:            153.5 seconds
 Companies Scraped:  65 total
-  - Succeeded:      44
-  - Failed:         21
-Active India Roles: 523
+  - Succeeded:      45
+  - Failed:         20
+Active India Roles: 524
 Changes Detected:
-  - New Additions:  +0
-  - Closed Roles:   -2
-  - Reopened Roles: ~4
+  - New Additions:  +2
+  - Closed Roles:   -4
+  - Reopened Roles: ~0
 ------------------------------------------------------------------------
 
+[NEW INTERNSHIPS ADDED]
+  + Amazon — Technical Infrastructure Program Manager Intern (Mumbai) [Backend/Infra]
+    Apply: https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern
+  + Microsoft — Research Intern - AI Frameworks (Seattle) [AI/ML]
+    Apply: https://apply.careers.microsoft.com/careers/job/1970393557167996
+
 [INTERNSHIPS CLOSED]
-  - Meta — Research Scientist Intern, TPU(PhD) (SF Bay Area)
-  - Microsoft — Cambridge Research Intern - Distributed AI systems for agentic workflows (Cambridge / Oxford)
+  - Meta — ASIC Engineer Intern, Design Verification (Bengaluru)
+  - Microsoft — Copilot & AI Solution Engineer Intern (Europe (Other))
+  - MongoDB — 2027 - AI and People Transformation Intern, NYC (New York)
+  - Oracle — Account Cloud Engineer (ACE) Intern (London)
 
 [FAILED SCRAPERS]
   × AMD: request failed after 3 attempts: GET https://careers.amd.com/api/jobs (HTTPSConn
@@ -25,7 +33,6 @@ Changes Detected:
   × Broadcom (VMware): request failed after 3 attempts: POST https://broadcom.wd1.myworkdayjobs.com/wda
   × CrowdStrike: request failed after 3 attempts: POST https://crowdstrike.wd5.myworkdayjobs.com/
   × Intel: request failed after 3 attempts: POST https://intel.wd1.myworkdayjobs.com/wday/c
-  × JPMorgan Chase: Expecting value: line 1 column 1 (char 0)
   × Mastercard: request failed after 3 attempts: POST https://mastercard.wd1.myworkdayjobs.com/w
   × Micron: request failed after 3 attempts: POST https://micron.wd1.myworkdayjobs.com/wday/
   × Morgan Stanley: request failed after 3 attempts: POST https://ms.wd5.myworkdayjobs.com/wday/cxs/

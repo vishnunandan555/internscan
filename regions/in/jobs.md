@@ -2,7 +2,7 @@
 
 # 🇮🇳 India — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-28 06:59:56 IST** · 📌 **22** open verified internships
+> 🕐 Last updated: **2026-12-29 09:23:22 IST** · 📌 **22** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (70)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/) · [⚡ **REST API**](https://internscan.vercel.app/in/api/active.json)
@@ -15,11 +15,12 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Company | Open Internships in India |
 |---|:---:|
+| [Amazon](#amazon) | **1** |
 | [CloudSEK](#cloudsek) | **3** |
 | [Discover Dollar](#discover-dollar) | **2** |
 | [Google](#google) | **3** |
 | [HPE](#hpe) | **2** |
-| [Meta](#meta) | **2** |
+| [Meta](#meta) | **1** |
 | [Microsoft](#microsoft) | **2** |
 | [NVIDIA](#nvidia) | **1** |
 | [PayPal](#paypal) | **1** |
@@ -33,6 +34,14 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 <a id="open-internships"></a>
 
 ## 💼 Open Internship Postings
+
+### Amazon
+
+| Role | Category | Hub / Location | Posted | First seen |
+|---|---|---|---|---|
+| [Technical Infrastructure Program Manager Intern](https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern) ✨ | Backend/Infra | Mumbai | 2026-12-28 | 2026-12-29 |
+
+[⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 
 ### CloudSEK
 
@@ -77,7 +86,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [ASIC Engineer Intern, Physical Design](https://www.metacareers.com/jobs/1823027662342331) | Hardware/Silicon | Bengaluru | 2026-10-27 | 2026-10-30 |
-| [ASIC Engineer Intern, Design Verification](https://www.metacareers.com/jobs/1123459746795309) | Hardware/Silicon | Bengaluru | 2026-10-13 | 2026-10-15 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)
 

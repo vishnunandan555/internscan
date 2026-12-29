@@ -2,14 +2,14 @@
 
 # 🇪🇺 Europe — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-28 06:59:56 IST** · 📌 **136** open verified internships
+> 🕐 Last updated: **2026-12-29 09:23:22 IST** · 📌 **135** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/eu/) · [⚡ **REST API**](https://internscan.vercel.app/eu/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **Europe**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (136)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (135)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -26,7 +26,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Intel](#intel) | **17** |
 | [Meta](#meta) | **9** |
 | [Micron](#micron) | **1** |
-| [Microsoft](#microsoft) | **2** |
+| [Microsoft](#microsoft) | **1** |
 | [MongoDB](#mongodb) | **1** |
 | [NVIDIA](#nvidia) | **14** |
 | [Nokia](#nokia) | **7** |
@@ -212,7 +212,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Software Engineering INTERN](https://apply.careers.microsoft.com/careers/job/1970393557138795) | Software | Barcelona, Spain | 2026-12-16 | 2026-12-17 |
-| [Copilot & AI Solution Engineer Intern](https://apply.careers.microsoft.com/careers/job/1970393556998782) | AI/ML | Brussels, Brussels Region | 2026-09-15 | 2026-10-16 |
 
 [⬆️ Back to Top](#top) · [📋 View Europe Companies](companies.md)
 

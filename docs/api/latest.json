@@ -1,70 +1,40 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-28T01:29:56Z",
-  "new_count": 0,
-  "reopened_count": 4,
-  "total_active": 673,
-  "new_jobs": [],
-  "reopened_jobs": [
+  "updated_at": "2026-12-29T03:53:22Z",
+  "new_count": 2,
+  "reopened_count": 0,
+  "total_active": 671,
+  "new_jobs": [
     {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - CPU Engineering Internship 2027 - 6 months, Cork",
-      "url": "https://careers.qualcomm.com/careers/job/446721979476?domain=qualcomm.com",
+      "company": "Amazon",
+      "title": "Technical Infrastructure Program Manager Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern",
       "locations": [
-        "Cork, Ireland"
+        "Mumbai, Maharashtra, IND"
       ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Software",
-      "posted": "2026-11-05",
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-12-28"
+      "city_tag": "Mumbai",
+      "country": "in",
+      "region": "APAC",
+      "category": "Backend/Infra",
+      "posted": "2026-12-28",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
     },
     {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - HW/FW Architecture for Post-Quantum Cryptography - 6 months, Sophia",
-      "url": "https://careers.qualcomm.com/careers/job/446721986592?domain=qualcomm.com",
+      "company": "Microsoft",
+      "title": "Research Intern - AI Frameworks",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
       "locations": [
-        "Sophia Antipolis, France"
+        "United States, Washington, Redmond"
       ],
-      "city_tag": "Europe (Other)",
-      "country": "eu",
-      "region": "EMEA",
-      "category": "Hardware/Silicon",
-      "posted": "2026-11-05",
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-12-28"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - Qualcomm SoC Engineering Internship - Canada (16 months)",
-      "url": "https://careers.qualcomm.com/careers/job/446721914045?domain=qualcomm.com",
-      "locations": [
-        "Markham, Ontario, Canada"
-      ],
-      "city_tag": "Canada (Other)",
-      "country": "ca",
+      "city_tag": "Seattle",
+      "country": "us",
       "region": "AMER",
-      "category": "Software",
-      "posted": "2026-11-02",
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-12-28"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "FY27 Intern - V&M HW  - 3 - 6  months, Cambridge",
-      "url": "https://careers.qualcomm.com/careers/job/446721846554?domain=qualcomm.com",
-      "locations": [
-        "Cambridge, United Kingdom"
-      ],
-      "city_tag": "Cambridge / Oxford",
-      "country": "uk",
-      "region": "EMEA",
-      "category": "Hardware/Silicon",
-      "posted": "2026-12-23",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-28"
+      "category": "AI/ML",
+      "posted": "2026-12-28",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
     }
-  ]
+  ],
+  "reopened_jobs": []
 }

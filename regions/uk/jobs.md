@@ -2,14 +2,14 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-28 06:59:56 IST** · 📌 **53** open verified internships
+> 🕐 Last updated: **2026-12-29 09:23:22 IST** · 📌 **52** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **United Kingdom**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (53)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (52)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -25,7 +25,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [JPMorgan Chase](#jpmorgan-chase) | **1** |
 | [Meta](#meta) | **10** |
 | [Microsoft](#microsoft) | **8** |
-| [Oracle](#oracle) | **3** |
+| [Oracle](#oracle) | **2** |
 | [Qualcomm](#qualcomm) | **3** |
 | [Stripe](#stripe) | **1** |
 | [Visa](#visa) | **3** |
@@ -155,7 +155,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|---|---|---|---|
 | [Cloud Service Centre Site Reliability Developer Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354954) ✨ | Backend/Infra | Reading | 2026-12-21 | 2026-12-22 |
 | [Cloud Service Centre Site Reliability Developer Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354955) ✨ | Backend/Infra | Reading | 2026-12-21 | 2026-12-22 |
-| [Account Cloud Engineer (ACE) Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354943) ✨ | Backend/Infra | London | 2026-12-21 | 2026-12-22 |
 
 [⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
 
