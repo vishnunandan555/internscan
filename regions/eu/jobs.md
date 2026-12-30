@@ -2,14 +2,14 @@
 
 # 🇪🇺 Europe — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-29 09:23:22 IST** · 📌 **135** open verified internships
+> 🕐 Last updated: **2026-12-30 07:34:06 IST** · 📌 **128** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/eu/) · [⚡ **REST API**](https://internscan.vercel.app/eu/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **Europe**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (135)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (128)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -17,7 +17,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 |---|:---:|
 | [AMD](#amd) | **2** |
 | [Accenture](#accenture) | **8** |
-| [Amazon](#amazon) | **25** |
+| [Amazon](#amazon) | **24** |
 | [Apple](#apple) | **11** |
 | [Cisco](#cisco) | **4** |
 | [Databricks](#databricks) | **2** |
@@ -30,7 +30,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [MongoDB](#mongodb) | **1** |
 | [NVIDIA](#nvidia) | **14** |
 | [Nokia](#nokia) | **7** |
-| [Qualcomm](#qualcomm) | **16** |
+| [Qualcomm](#qualcomm) | **10** |
 | [Snowflake](#snowflake) | **4** |
 | [Stripe](#stripe) | **2** |
 | [Visa](#visa) | **1** |
@@ -73,7 +73,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition) | AI/ML | Zurich | 2026-12-18 | 2026-12-19 |
 | [Software Dev Engineer Internship, Database,  DBS Redshift](https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift) | Software | Berlin | 2026-12-17 | 2026-12-18 |
 | [Business Developer Intern - 2027 - 6 months](https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months) | Software | Munich | 2026-12-16 | 2026-12-16 |
-| [Hardware Development Intern, RIVR](https://www.amazon.jobs/en/jobs/10623064/hardware-development-intern-rivr) | Hardware/Silicon | Zurich | 2026-12-10 | 2026-12-11 |
 | [Hardware Development Intern, RIVR](https://www.amazon.jobs/en/jobs/10623039/hardware-development-intern-rivr) | Hardware/Silicon | Zurich | 2026-12-08 | 2026-12-09 |
 | [2027 Software Dev Engineer Internship, AWS EC2](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) | Software | Berlin | 2026-11-26 | 2026-11-27 |
 | [2027 Applied Scientist Internship – Masters, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10596377/2027-applied-scientist-internship-masters-amazon-university-talent-acquisition) | AI/ML | Bucharest, Romania | 2026-11-04 | 2026-11-05 |
@@ -119,8 +118,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Software Engineer Intern (Frontend)](https://careers.cisco.com/global/en/job/2034846) ✨ | Software | Krakow, Poland | 2026-12-21 | 2026-12-22 |
-| [Software Engineer Intern (Backend)](https://careers.cisco.com/global/en/job/2034845) ✨ | Software | Krakow, Poland | 2026-12-21 | 2026-12-22 |
+| [Software Engineer Intern (Frontend)](https://careers.cisco.com/global/en/job/2034846) | Software | Krakow, Poland | 2026-12-21 | 2026-12-22 |
+| [Software Engineer Intern (Backend)](https://careers.cisco.com/global/en/job/2034845) | Software | Krakow, Poland | 2026-12-21 | 2026-12-22 |
 | [Solutions Engineering Intern - Czechia](https://careers.cisco.com/global/en/job/2032943) | Software | Prague, Praha | 2026-12-01 | 2026-12-02 |
 | [Technical Intern I](https://careers.cisco.com/global/en/job/2028373) | Software | Prague, Praha | 2026-11-24 | 2026-11-25 |
 
@@ -263,21 +262,15 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France](https://careers.qualcomm.com/careers/job/446721911135?domain=qualcomm.com) | Software | Issy Les Moulineaux, France; Lannion, Cotes-D'Armor | 2026-12-23 | 2026-11-03 |
-| [FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam](https://careers.qualcomm.com/careers/job/446722813260?domain=qualcomm.com) | AI/ML | Amsterdam | 2026-12-18 | 2026-12-19 |
 | [FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg](https://careers.qualcomm.com/careers/job/446722788318?domain=qualcomm.com) | AI/ML | Salzburg, Austria | 2026-12-18 | 2026-12-19 |
-| [FY27 Intern - Product Security - 6 months, Germany](https://careers.qualcomm.com/careers/job/446722784045?domain=qualcomm.com) | Security | Berlin | 2026-12-17 | 2026-12-18 |
 | [FY27 Intern - Artificial Intelligence Internship: PhD Student Level, Barcelona](https://careers.qualcomm.com/careers/job/446722367577?domain=qualcomm.com) | AI/ML | Remote (EU) | 2026-12-16 | 2026-12-17 |
-| [FY27 Intern - Engineering Internship 2027 - 6 months, Cork](https://careers.qualcomm.com/careers/job/446718345493?domain=qualcomm.com) | Software | Cork, Ireland | 2026-12-10 | 2026-10-15 |
 | [FY27 Intern - ADAS, AD Solution, Software Engineering – 12 months, Timisoara, Romania](https://careers.qualcomm.com/careers/job/446722247054?domain=qualcomm.com) | Software | Timisoara, Romania | 2026-11-26 | 2026-11-21 |
 | [FY27 Intern - Deep Learning Researcher Internship - 4 months, Amsterdam](https://careers.qualcomm.com/careers/job/446721932621?domain=qualcomm.com) | AI/ML | Amsterdam | 2026-11-23 | 2026-11-04 |
-| [FY27 Intern - Software Engineering Internship 2027 - 6 months, Cork](https://careers.qualcomm.com/careers/job/446718630683?domain=qualcomm.com) | Software | Cork, Ireland | 2026-11-19 | 2026-10-15 |
 | [FY27 Intern - Product Validation Engineer - 6 months, Colombes](https://careers.qualcomm.com/careers/job/446722172701?domain=qualcomm.com) | QA | Colombes, France | 2026-11-18 | 2026-11-19 |
 | [FY27 Intern - ML Compiler Research Intern - 6 months, Strasbourg](https://careers.qualcomm.com/careers/job/446721901932?domain=qualcomm.com) | AI/ML | Strasbourg, France | 2026-11-05 | 2026-11-03 |
 | [FY27 Intern - HW/FW Architecture for Post-Quantum Cryptography - 6 months, Sophia](https://careers.qualcomm.com/careers/job/446721986592?domain=qualcomm.com) | Hardware/Silicon | Sophia Antipolis, France | 2026-11-05 | 2026-11-06 |
-| [FY27 Intern - CPU Engineering Internship 2027 - 6 months, Cork](https://careers.qualcomm.com/careers/job/446721979476?domain=qualcomm.com) | Software | Cork, Ireland | 2026-11-05 | 2026-11-06 |
 | [EDT - FY27 Intern - Engineering Internship 2027 - 6 months, Cork](https://careers.qualcomm.com/careers/job/446721045034?domain=qualcomm.com) | Software | Cork, Ireland | 2026-09-23 | 2026-10-15 |
 | [FY27 Intern - CPU Engineering Internship 2027 - 6 months, Cork](https://careers.qualcomm.com/careers/job/446719176184?domain=qualcomm.com) | Software | Cork, Ireland | 2026-06-23 | 2026-10-15 |
-| [FY27 Intern - Software Intern (Data Center, Cloud-AI Engineering) - Cork](https://careers.qualcomm.com/careers/job/446718947455?domain=qualcomm.com) | Software | Cork, Ireland | 2026-06-11 | 2026-10-15 |
 
 [⬆️ Back to Top](#top) · [📋 View Europe Companies](companies.md)
 

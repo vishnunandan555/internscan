@@ -2,7 +2,7 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-29 09:23:22 IST** · 📌 **52** open verified internships
+> 🕐 Last updated: **2026-12-30 07:34:06 IST** · 📌 **52** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
@@ -139,7 +139,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Research Internship - Robotics and Control](https://apply.careers.microsoft.com/careers/job/1970393557158988) ✨ | AI/ML | Cambridge / Oxford | 2026-12-24 | 2026-12-25 |
-| [Applied Scientist Intern - Multi-Person Tracking](https://apply.careers.microsoft.com/careers/job/1970393557140133) ✨ | AI/ML | Cambridge / Oxford | 2026-12-21 | 2026-12-22 |
+| [Applied Scientist Intern - Multi-Person Tracking](https://apply.careers.microsoft.com/careers/job/1970393557140133) | AI/ML | Cambridge / Oxford | 2026-12-21 | 2026-12-22 |
 | [Cambridge Research Intern - Systems for efficient LLM inference](https://apply.careers.microsoft.com/careers/job/1970393557139610) | AI/ML | Cambridge / Oxford | 2026-12-17 | 2026-12-18 |
 | [Research Intern - AI Agents, LLM Efficiency & GPU Optimization](https://apply.careers.microsoft.com/careers/job/1970393557138809) | AI/ML | Cambridge / Oxford | 2026-12-16 | 2026-12-17 |
 | [Applied Scientist Intern - AI Agent Safety](https://apply.careers.microsoft.com/careers/job/1970393557138802) | AI/ML | Cambridge / Oxford | 2026-12-16 | 2026-12-17 |
@@ -153,8 +153,8 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Cloud Service Centre Site Reliability Developer Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354954) ✨ | Backend/Infra | Reading | 2026-12-21 | 2026-12-22 |
-| [Cloud Service Centre Site Reliability Developer Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354955) ✨ | Backend/Infra | Reading | 2026-12-21 | 2026-12-22 |
+| [Cloud Service Centre Site Reliability Developer Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354954) | Backend/Infra | Reading | 2026-12-21 | 2026-12-22 |
+| [Cloud Service Centre Site Reliability Developer Intern](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354955) | Backend/Infra | Reading | 2026-12-21 | 2026-12-22 |
 
 [⬆️ Back to Top](#top) · [📋 View United Kingdom Companies](companies.md)
 

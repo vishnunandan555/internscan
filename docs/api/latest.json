@@ -1,40 +1,79 @@
 {
   "version": "2.0.0",
-  "updated_at": "2026-12-29T03:53:22Z",
-  "new_count": 2,
-  "reopened_count": 0,
-  "total_active": 671,
+  "updated_at": "2026-12-30T02:04:06Z",
+  "new_count": 1,
+  "reopened_count": 3,
+  "total_active": 667,
   "new_jobs": [
     {
-      "company": "Amazon",
-      "title": "Technical Infrastructure Program Manager Intern",
-      "url": "https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern",
+      "company": "Qualcomm",
+      "title": "Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
+      "url": "https://careers.qualcomm.com/careers/job/446723037891?domain=qualcomm.com",
       "locations": [
-        "Mumbai, Maharashtra, IND"
+        "San Diego, California, United States of America"
       ],
-      "city_tag": "Mumbai",
-      "country": "in",
-      "region": "APAC",
-      "category": "Backend/Infra",
-      "posted": "2026-12-28",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Research Intern - AI Frameworks",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
-      "locations": [
-        "United States, Washington, Redmond"
-      ],
-      "city_tag": "Seattle",
+      "city_tag": "US (Other)",
       "country": "us",
       "region": "AMER",
       "category": "AI/ML",
-      "posted": "2026-12-28",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "posted": "2026-12-29",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
     }
   ],
-  "reopened_jobs": []
+  "reopened_jobs": [
+    {
+      "company": "Qualcomm",
+      "title": "Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027",
+      "url": "https://careers.qualcomm.com/careers/job/446720740525?domain=qualcomm.com",
+      "locations": [
+        "Austin, Texas, United States of America",
+        "Boxborough, Massachusetts, United States of America",
+        "New Jersey, United States of America",
+        "New York City, New York, United States of America",
+        "Raleigh, North Carolina, United States of America",
+        "San Diego, California, United States of America",
+        "Santa Clara, California, United States of America"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "AI/ML",
+      "posted": "2026-09-18",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "Embedded Engineering Internship - Summer 2027",
+      "url": "https://careers.qualcomm.com/careers/job/446720737089?domain=qualcomm.com",
+      "locations": [
+        "Boxborough, Massachusetts, United States of America",
+        "San Diego, California, United States of America",
+        "Santa Clara, California, United States of America"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Backend/Infra",
+      "posted": "2026-09-21",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "Automotive Engineering Internship – Summer 2027",
+      "url": "https://careers.qualcomm.com/careers/job/446720740553?domain=qualcomm.com",
+      "locations": [
+        "San Diego, California, United States of America"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-09-18",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-30"
+    }
+  ]
 }
