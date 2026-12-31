@@ -2,14 +2,14 @@
 
 # 🇺🇸 United States — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-30 07:34:06 IST** · 📌 **431** open verified internships
+> 🕐 Last updated: **2026-12-31 07:21:02 IST** · 📌 **432** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (58)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/us/) · [⚡ **REST API**](https://internscan.vercel.app/us/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **United States**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (431)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (432)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -36,7 +36,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Nokia](#nokia) | **12** |
 | [PayPal](#paypal) | **6** |
 | [Pure Storage](#pure-storage) | **1** |
-| [Qualcomm](#qualcomm) | **4** |
+| [Qualcomm](#qualcomm) | **5** |
 | [Rubrik](#rubrik) | **1** |
 | [Salesforce](#salesforce) | **4** |
 | [Stripe](#stripe) | **4** |
@@ -327,7 +327,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Research Intern, Machine Perception for Input and Interaction (PhD)](https://www.metacareers.com/jobs/954075164459022) ✨ | AI/ML | SF Bay Area | 2026-12-22 | 2026-12-23 |
+| [Research Intern, Machine Perception for Input and Interaction (PhD)](https://www.metacareers.com/jobs/954075164459022) | AI/ML | SF Bay Area | 2026-12-22 | 2026-12-23 |
 | [Research Scientist Intern, Soft Materials](https://www.metacareers.com/jobs/1086502401129423) | AI/ML | Seattle | 2026-12-21 | 2026-12-22 |
 | [Research Scientist Intern, Robotics - Meta Reality Labs Research (PhD)](https://www.metacareers.com/jobs/1019098644606906) | AI/ML | SF Bay Area | 2026-12-16 | 2026-12-17 |
 | [Research Scientist Intern, Physical Foundational Model (PhD)](https://www.metacareers.com/jobs/2220426085498247) | AI/ML | Seattle | 2026-12-15 | 2026-12-15 |
@@ -610,9 +610,10 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
 | [Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship – Summer 2027 (San Diego or Boulder) \| US CITIZENSHIP REQUIRED](https://careers.qualcomm.com/careers/job/446723037891?domain=qualcomm.com) ✨ | AI/ML | San Diego, CA | 2026-12-29 | 2026-12-30 |
-| [Embedded Engineering Internship - Summer 2027](https://careers.qualcomm.com/careers/job/446720737089?domain=qualcomm.com) | Backend/Infra | SF Bay Area | 2026-09-21 | 2026-10-15 |
-| [Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027](https://careers.qualcomm.com/careers/job/446720740525?domain=qualcomm.com) | AI/ML | SF Bay Area | 2026-09-18 | 2026-10-15 |
-| [Automotive Engineering Internship – Summer 2027](https://careers.qualcomm.com/careers/job/446720740553?domain=qualcomm.com) | Software | San Diego, CA | 2026-09-18 | 2026-10-15 |
+| [Wireless Systems Engineering Internship - Summer 2027](https://careers.qualcomm.com/careers/job/446720740637?domain=qualcomm.com) | Software | SF Bay Area | 2026-09-18 | 2026-10-15 |
+| [Security (Product, Systems, Cyber) Engineering Internship - Summer 2027](https://careers.qualcomm.com/careers/job/446720740636?domain=qualcomm.com) | Security | San Diego, CA | 2026-09-18 | 2026-10-15 |
+| [Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) \| US CITIZENSHIP REQUIRED](https://careers.qualcomm.com/careers/job/446720740540?domain=qualcomm.com) | Software | San Diego, CA | 2026-09-18 | 2026-10-15 |
+| [Multimedia Engineering Internship – Summer 2027](https://careers.qualcomm.com/careers/job/446720740640?domain=qualcomm.com) | Software | SF Bay Area | 2026-09-18 | 2026-10-15 |
 
 [⬆️ Back to Top](#top) · [📋 View United States Companies](companies.md)
 
@@ -628,10 +629,10 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Summer 2027 Intern - Software Engineer (Security/Government)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) | Software | SF Bay Area | 2026-11-30 | 2026-10-20 |
-| [Summer 2027 Intern - AI Research Incubator](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655) | AI/ML | SF Bay Area | 2026-11-30 | 2026-11-11 |
-| [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1) | AI/ML | SF Bay Area | 2026-11-30 | 2026-10-21 |
-| [AI Labs Summer Internship, Emerging Talent](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248) | AI/ML | SF Bay Area | 2026-11-30 | 2026-10-31 |
+| [Summer 2027 Intern - Software Engineer (Security/Government)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) | Software | SF Bay Area | 2026-12-01 | 2026-10-20 |
+| [Summer 2027 Intern - AI Research Incubator](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655) | AI/ML | SF Bay Area | 2026-12-01 | 2026-11-11 |
+| [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1) | AI/ML | SF Bay Area | 2026-12-01 | 2026-10-21 |
+| [AI Labs Summer Internship, Emerging Talent](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248) | AI/ML | SF Bay Area | 2026-12-01 | 2026-10-31 |
 
 [⬆️ Back to Top](#top) · [📋 View United States Companies](companies.md)
 

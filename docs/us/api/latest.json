@@ -1,70 +1,16 @@
 {
   "version": "2.0.0",
   "country": "us",
-  "updated_at": "2026-12-30T02:04:06Z",
-  "new_count": 1,
-  "reopened_count": 3,
-  "total_active": 431,
-  "new_jobs": [
-    {
-      "company": "Qualcomm",
-      "title": "Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
-      "url": "https://careers.qualcomm.com/careers/job/446723037891?domain=qualcomm.com",
-      "locations": [
-        "San Diego, California, United States of America"
-      ],
-      "city_tag": "US (Other)",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-12-29",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30"
-    }
-  ],
+  "updated_at": "2026-12-31T01:51:02Z",
+  "new_count": 0,
+  "reopened_count": 4,
+  "total_active": 432,
+  "new_jobs": [],
   "reopened_jobs": [
     {
       "company": "Qualcomm",
-      "title": "Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027",
-      "url": "https://careers.qualcomm.com/careers/job/446720740525?domain=qualcomm.com",
-      "locations": [
-        "Austin, Texas, United States of America",
-        "Boxborough, Massachusetts, United States of America",
-        "New Jersey, United States of America",
-        "New York City, New York, United States of America",
-        "Raleigh, North Carolina, United States of America",
-        "San Diego, California, United States of America",
-        "Santa Clara, California, United States of America"
-      ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-09-18",
-      "first_seen": "2026-10-15",
-      "last_seen": "2026-12-30"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "Embedded Engineering Internship - Summer 2027",
-      "url": "https://careers.qualcomm.com/careers/job/446720737089?domain=qualcomm.com",
-      "locations": [
-        "Boxborough, Massachusetts, United States of America",
-        "San Diego, California, United States of America",
-        "Santa Clara, California, United States of America"
-      ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "Backend/Infra",
-      "posted": "2026-09-21",
-      "first_seen": "2026-10-15",
-      "last_seen": "2026-12-30"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "Automotive Engineering Internship – Summer 2027",
-      "url": "https://careers.qualcomm.com/careers/job/446720740553?domain=qualcomm.com",
+      "title": "Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
+      "url": "https://careers.qualcomm.com/careers/job/446720740540?domain=qualcomm.com",
       "locations": [
         "San Diego, California, United States of America"
       ],
@@ -74,7 +20,56 @@
       "category": "Software",
       "posted": "2026-09-18",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
+      "url": "https://careers.qualcomm.com/careers/job/446720740636?domain=qualcomm.com",
+      "locations": [
+        "San Diego, California, United States of America"
+      ],
+      "city_tag": "US (Other)",
+      "country": "us",
+      "region": "AMER",
+      "category": "Security",
+      "posted": "2026-09-18",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-31"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "Wireless Systems Engineering Internship - Summer 2027",
+      "url": "https://careers.qualcomm.com/careers/job/446720740637?domain=qualcomm.com",
+      "locations": [
+        "Boxborough, Massachusetts, United States of America",
+        "New Jersey, United States of America",
+        "San Diego, California, United States of America",
+        "Santa Clara, California, United States of America"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-09-18",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-31"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "Multimedia Engineering Internship – Summer 2027",
+      "url": "https://careers.qualcomm.com/careers/job/446720740640?domain=qualcomm.com",
+      "locations": [
+        "San Diego, California, United States of America",
+        "Santa Clara, California, United States of America"
+      ],
+      "city_tag": "SF Bay Area",
+      "country": "us",
+      "region": "AMER",
+      "category": "Software",
+      "posted": "2026-09-18",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-31"
     }
   ]
 }

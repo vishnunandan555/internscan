@@ -1,35 +1,27 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-30 02:01:32 UTC
+SCRAPE RUN SUMMARY — 2026-12-31 01:48:29 UTC
 ========================================================================
-Runtime:            153.8 seconds
+Runtime:            153.3 seconds
 Companies Scraped:  65 total
-  - Succeeded:      46
-  - Failed:         19
-Active India Roles: 520
+  - Succeeded:      45
+  - Failed:         20
+Active India Roles: 521
 Changes Detected:
-  - New Additions:  +1
-  - Closed Roles:   -8
-  - Reopened Roles: ~3
+  - New Additions:  +0
+  - Closed Roles:   -3
+  - Reopened Roles: ~4
 ------------------------------------------------------------------------
 
-[NEW INTERNSHIPS ADDED]
-  + Qualcomm — Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship – Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED (US (Other)) [AI/ML]
-    Apply: https://careers.qualcomm.com/careers/job/446723037891?domain=qualcomm.com
-
 [INTERNSHIPS CLOSED]
-  - Amazon — Hardware Development Intern, RIVR (Zurich)
-  - Qualcomm — FY27 Intern - Engineering Internship 2027 - 6 months, Cork (Europe (Other))
-  - Qualcomm — FY27 Intern - Software Engineering Internship 2027 - 6 months, Cork (Europe (Other))
-  - Qualcomm — FY27 Intern - Software Intern (Data Center, Cloud-AI Engineering) - Cork (Europe (Other))
-  - Qualcomm — FY27 Intern - CPU Engineering Internship 2027 - 6 months, Cork (Europe (Other))
-  - Qualcomm — FY27 Intern - Product Security - 6 months, Germany (Berlin)
-  - Qualcomm — FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam (Amsterdam)
-  - Salesforce — Summer 2027 Intern - DevOps Engineer - Security & Government (SF Bay Area)
+  - Qualcomm — Embedded Engineering Internship - Summer 2027 (SF Bay Area)
+  - Qualcomm — Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027 (SF Bay Area)
+  - Qualcomm — Automotive Engineering Internship – Summer 2027 (US (Other))
 
 [FAILED SCRAPERS]
   × AMD: request failed after 3 attempts: GET https://careers.amd.com/api/jobs (HTTPSConn
   × Accenture: request failed after 3 attempts: POST https://accenture.wd103.myworkdayjobs.com/
   × Adobe: request failed after 3 attempts: POST https://adobe.wd5.myworkdayjobs.com/wday/c
+  × Autodesk: request failed after 3 attempts: POST https://autodesk.wd1.myworkdayjobs.com/wda
   × Barclays: request failed after 3 attempts: POST https://barclays.wd3.myworkdayjobs.com/wda
   × Broadcom (VMware): request failed after 3 attempts: POST https://broadcom.wd1.myworkdayjobs.com/wda
   × CrowdStrike: request failed after 3 attempts: POST https://crowdstrike.wd5.myworkdayjobs.com/
