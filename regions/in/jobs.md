@@ -2,14 +2,14 @@
 
 # 🇮🇳 India — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-31 07:21:02 IST** · 📌 **22** open verified internships
+> 🕐 Last updated: **2027-01-01 07:30:55 IST** · 📌 **21** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (70)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/in/) · [⚡ **REST API**](https://internscan.vercel.app/in/api/active.json)
 
 Verified engineering, AI/ML, data, and systems internships across premier employers in **India**. All postings are scraped directly from official ATS portals every 24 hours.
 
-[⬇️ **Skip directly to Open Internship Postings (22)**](#open-internships)
+[⬇️ **Skip directly to Open Internship Postings (21)**](#open-internships)
 
 ## 🏢 Employers with Open Roles
 
@@ -24,7 +24,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 | [Microsoft](#microsoft) | **2** |
 | [NVIDIA](#nvidia) | **1** |
 | [PayPal](#paypal) | **1** |
-| [Qualcomm](#qualcomm) | **2** |
+| [Qualcomm](#qualcomm) | **1** |
 | [Red Hat](#red-hat) | **2** |
 | [Rubrik](#rubrik) | **1** |
 | [Walmart Global Tech](#walmart-global-tech) | **1** |
@@ -118,7 +118,6 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [Interim Engineering Intern_2027_SW](https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com) | Software | Hyderabad | 2026-12-10 | 2026-09-17 |
 | [Interim Engineering Intern_2027_HW](https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com) | Software | Bengaluru | 2026-09-09 | 2026-09-17 |
 
 [⬆️ Back to Top](#top) · [📋 View India Companies](companies.md)

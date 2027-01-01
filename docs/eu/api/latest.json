@@ -1,10 +1,26 @@
 {
   "version": "2.0.0",
   "country": "eu",
-  "updated_at": "2026-12-31T01:51:02Z",
+  "updated_at": "2027-01-01T02:00:55Z",
   "new_count": 0,
-  "reopened_count": 0,
+  "reopened_count": 1,
   "total_active": 128,
   "new_jobs": [],
-  "reopened_jobs": []
+  "reopened_jobs": [
+    {
+      "company": "Apple",
+      "title": "Software Engineering Intern, Apple Services - Dublin, Ireland",
+      "url": "https://jobs.apple.com/en-us/details/200695667/software-engineering-intern-apple-services-dublin-ireland",
+      "locations": [
+        "Dublin"
+      ],
+      "city_tag": "Dublin",
+      "country": "eu",
+      "region": "EMEA",
+      "category": "Software",
+      "posted": "2026-12-31",
+      "first_seen": "2026-11-19",
+      "last_seen": "2027-01-01"
+    }
+  ]
 }

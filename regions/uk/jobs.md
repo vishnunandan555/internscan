@@ -2,7 +2,7 @@
 
 # 🇬🇧 United Kingdom — Active Tech & Software Internship Listings
 
-> 🕐 Last updated: **2026-12-31 07:21:02 IST** · 📌 **52** open verified internships
+> 🕐 Last updated: **2027-01-01 07:30:55 IST** · 📌 **52** open verified internships
 > · ✨ = added in the last 7 days
 
 [📋 **Tracked Employers (53)**](companies.md) · [🌐 **Global Project README**](../../README.md) · [💻 **Live Web Portal**](https://internscan.vercel.app/uk/) · [⚡ **REST API**](https://internscan.vercel.app/uk/api/active.json)
@@ -162,7 +162,7 @@ Verified engineering, AI/ML, data, and systems internships across premier employ
 
 | Role | Category | Hub / Location | Posted | First seen |
 |---|---|---|---|---|
-| [FY27 Intern - V&M HW  - 3 - 6  months, Cambridge](https://careers.qualcomm.com/careers/job/446721846554?domain=qualcomm.com) ✨ | Hardware/Silicon | Cambridge / Oxford | 2026-12-23 | 2026-12-24 |
+| [FY27 Intern - V&M HW  - 3 - 6  months, Cambridge](https://careers.qualcomm.com/careers/job/446721846554?domain=qualcomm.com) | Hardware/Silicon | Cambridge / Oxford | 2026-12-23 | 2026-12-24 |
 | [FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough](https://careers.qualcomm.com/careers/job/446722197636?domain=qualcomm.com) | Software | Farnborough | 2026-11-18 | 2026-11-19 |
 | [FY27 Intern - RF Systems & Cell Validation Engineering - 6 months, Cambridge](https://careers.qualcomm.com/careers/job/446722069792?domain=qualcomm.com) | QA | Cambridge / Oxford | 2026-11-11 | 2026-11-12 |
 

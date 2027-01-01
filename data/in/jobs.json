@@ -26,7 +26,7 @@
       "country": "in",
       "external_id": "10563243",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Mumbai, Maharashtra, IND"
       ],
@@ -62,7 +62,7 @@
       "country": "in",
       "external_id": "6115382004",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Bengaluru, Karnataka, India"
       ],
@@ -97,7 +97,7 @@
       "country": "in",
       "external_id": "6251277004",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Bengaluru, Karnataka, India"
       ],
@@ -114,7 +114,7 @@
       "country": "in",
       "external_id": "6272366004",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Bengaluru, Karnataka, India"
       ],
@@ -167,7 +167,7 @@
       "country": "in",
       "external_id": "125740",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Bangalore, India",
         "Mangaluru, India"
@@ -257,7 +257,7 @@
       "country": "in",
       "external_id": "91847",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Bangalore"
       ],
@@ -274,7 +274,7 @@
       "country": "in",
       "external_id": "109375266236572358",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Bengaluru, Karnataka, India",
         "Hyderabad, Telangana, India"
@@ -292,7 +292,7 @@
       "country": "in",
       "external_id": "109976286780105414",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Bengaluru, Karnataka, India",
         "Hyderabad, Telangana, India",
@@ -311,7 +311,7 @@
       "country": "in",
       "external_id": "116926126638408390",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Hyderabad, Telangana, India"
       ],
@@ -418,7 +418,7 @@
       "country": "in",
       "external_id": "1191423",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Bengaluru, Karn\u0101taka, 560048",
         "Bengaluru, Karn\u0101taka, India"
@@ -436,7 +436,7 @@
       "country": "in",
       "external_id": "1211843",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Bengaluru, Karn\u0101taka, 560048",
         "Bengaluru, Karn\u0101taka, India"
@@ -508,7 +508,7 @@
       "country": "in",
       "external_id": "1823027662342331",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Bangalore, India"
       ],
@@ -579,7 +579,7 @@
       "country": "in",
       "external_id": "1970393556917519",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "India, Multiple Locations, Multiple Locations"
       ],
@@ -686,7 +686,7 @@
       "country": "in",
       "external_id": "1970393557022190",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "India, Multiple Locations, Multiple Locations"
       ],
@@ -794,7 +794,7 @@
       "country": "in",
       "external_id": "446719784824",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Bangalore, India",
         "Hyderabad, Telang\u0101na, India"
@@ -805,9 +805,10 @@
       "url": "https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com"
     },
     "qualcomm:446719785836": {
-      "active": true,
+      "active": false,
       "category": "Software",
       "city_tag": "Hyderabad",
+      "closed": "2027-01-01",
       "company": "Qualcomm",
       "country": "in",
       "external_id": "446719785836",
@@ -902,7 +903,7 @@
       "country": "in",
       "external_id": "8166537",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "locations": [
         "Bangalore"
       ],
@@ -1039,5 +1040,5 @@
       "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2027-Technology-Program-Intern_R-557386"
     }
   },
-  "updated_at": "2026-12-31T01:51:02Z"
+  "updated_at": "2027-01-01T02:00:55Z"
 }

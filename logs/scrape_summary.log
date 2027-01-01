@@ -1,21 +1,27 @@
 ========================================================================
-SCRAPE RUN SUMMARY — 2026-12-31 01:48:29 UTC
+SCRAPE RUN SUMMARY — 2027-01-01 01:58:22 UTC
 ========================================================================
-Runtime:            153.3 seconds
+Runtime:            152.9 seconds
 Companies Scraped:  65 total
   - Succeeded:      45
   - Failed:         20
-Active India Roles: 521
+Active India Roles: 523
 Changes Detected:
-  - New Additions:  +0
-  - Closed Roles:   -3
-  - Reopened Roles: ~4
+  - New Additions:  +1
+  - Closed Roles:   -5
+  - Reopened Roles: ~6
 ------------------------------------------------------------------------
 
+[NEW INTERNSHIPS ADDED]
+  + Amazon — Cloud Hardware Development Engineer intern, Summer 2027 (Seattle) [Backend/Infra]
+    Apply: https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027
+
 [INTERNSHIPS CLOSED]
-  - Qualcomm — Embedded Engineering Internship - Summer 2027 (SF Bay Area)
-  - Qualcomm — Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027 (SF Bay Area)
-  - Qualcomm — Automotive Engineering Internship – Summer 2027 (US (Other))
+  - Apple — Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE (Munich)
+  - Cisco — Site Reliability Engineer I (Intern) - United States (US (Other))
+  - JPMorgan Chase — 2027 Focused Analytics Solutions Team (FAST) Intern Associate Program – Analytics Solutions (New York)
+  - JPMorgan Chase — 2027 AI Research Associate Program - Internship (New York)
+  - Qualcomm — Interim Engineering Intern_2027_SW (Hyderabad)
 
 [FAILED SCRAPERS]
   × AMD: request failed after 3 attempts: GET https://careers.amd.com/api/jobs (HTTPSConn
