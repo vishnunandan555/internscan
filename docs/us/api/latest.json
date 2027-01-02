@@ -1,110 +1,33 @@
 {
   "version": "2.0.0",
   "country": "us",
-  "updated_at": "2027-01-01T02:00:55Z",
-  "new_count": 1,
-  "reopened_count": 5,
-  "total_active": 435,
-  "new_jobs": [
-    {
-      "company": "Amazon",
-      "title": "Cloud Hardware Development Engineer intern, Summer 2027",
-      "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027",
-      "locations": [
-        "Seattle, Washington, USA"
-      ],
-      "city_tag": "Seattle",
-      "country": "us",
-      "region": "AMER",
-      "category": "Backend/Infra",
-      "posted": "2026-12-31",
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01"
-    }
-  ],
+  "updated_at": "2027-01-02T02:08:48Z",
+  "new_count": 0,
+  "reopened_count": 2,
+  "total_active": 432,
+  "new_jobs": [],
   "reopened_jobs": [
     {
       "company": "Qualcomm",
-      "title": "Embedded Engineering Internship - Summer 2027",
-      "url": "https://careers.qualcomm.com/careers/job/446720737089?domain=qualcomm.com",
+      "title": "Modular Engineering Internship – Summer 2027",
+      "url": "https://careers.qualcomm.com/careers/job/446721246663?domain=qualcomm.com",
       "locations": [
-        "Boxborough, Massachusetts, United States of America",
-        "San Diego, California, United States of America",
-        "Santa Clara, California, United States of America"
-      ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "Backend/Infra",
-      "posted": "2026-09-21",
-      "first_seen": "2026-10-15",
-      "last_seen": "2027-01-01"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "Software Engineering Internship - Summer 2027",
-      "url": "https://careers.qualcomm.com/careers/job/446720740529?domain=qualcomm.com",
-      "locations": [
-        "Austin, Texas, United States of America",
-        "Boxborough, Massachusetts, United States of America",
-        "Irvine, California, United States of America",
-        "Louisville, Kentucky, United States of America",
-        "New Jersey, United States of America",
-        "New York City, New York, United States of America",
-        "San Diego, California, United States of America",
-        "Tempe, Arizona, United States of America"
-      ],
-      "city_tag": "New York",
-      "country": "us",
-      "region": "AMER",
-      "category": "Software",
-      "posted": "2026-09-18",
-      "first_seen": "2026-10-15",
-      "last_seen": "2027-01-01"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "Automotive Engineering Internship – Summer 2027",
-      "url": "https://careers.qualcomm.com/careers/job/446720740553?domain=qualcomm.com",
-      "locations": [
-        "San Diego, California, United States of America"
+        "Los Altos, California, United States of America"
       ],
       "city_tag": "US (Other)",
       "country": "us",
       "region": "AMER",
       "category": "Software",
-      "posted": "2026-09-18",
+      "posted": "2026-10-02",
       "first_seen": "2026-10-15",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     },
     {
       "company": "Qualcomm",
-      "title": "Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027",
-      "url": "https://careers.qualcomm.com/careers/job/446720740525?domain=qualcomm.com",
+      "title": "RF/Analog Design/Mixed-Signal Engineering Internship – Summer 2027",
+      "url": "https://careers.qualcomm.com/careers/job/446720740912?domain=qualcomm.com",
       "locations": [
-        "Austin, Texas, United States of America",
-        "Boxborough, Massachusetts, United States of America",
-        "New Jersey, United States of America",
-        "New York City, New York, United States of America",
-        "Raleigh, North Carolina, United States of America",
-        "San Diego, California, United States of America",
-        "Santa Clara, California, United States of America"
-      ],
-      "city_tag": "SF Bay Area",
-      "country": "us",
-      "region": "AMER",
-      "category": "AI/ML",
-      "posted": "2026-09-18",
-      "first_seen": "2026-10-15",
-      "last_seen": "2027-01-01"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship – Summer 2027",
-      "url": "https://careers.qualcomm.com/careers/job/446720740649?domain=qualcomm.com",
-      "locations": [
-        "Austin, Texas, United States of America",
-        "Boxborough, Massachusetts, United States of America",
+        "Irvine, California, United States of America",
         "San Diego, California, United States of America",
         "Santa Clara, California, United States of America",
         "Tempe, Arizona, United States of America"
@@ -112,10 +35,10 @@
       "city_tag": "SF Bay Area",
       "country": "us",
       "region": "AMER",
-      "category": "Hardware/Silicon",
+      "category": "Software",
       "posted": "2026-09-18",
       "first_seen": "2026-10-15",
-      "last_seen": "2027-01-01"
+      "last_seen": "2027-01-02"
     }
   ]
 }
